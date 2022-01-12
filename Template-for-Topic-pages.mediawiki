@@ -2,11 +2,11 @@
 == Basic Information ==
 Primary Point of Contact: 
 
-Subgroup: <link to Subgroup page>
+Subgroup: [Subgroup name](subgroup-uri)
 
-IRC channel: https://irc.w3.org/ Channel: #wcag3-
+IRC channel: [irc.w3.org channel #wcag3-channel](https://irc.w3.org/wcag3-channel)
 
-Call Information: 
+Call Information: <link to page showing call times but with protected join details>
 
 ---
 == Current Work ==
