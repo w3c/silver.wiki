@@ -40,7 +40,9 @@ All documentation is organized the same way:
 * Writing Process / templates
 * WCAG 2.2 Migration Plan
 * Holistic cost of WCAG 3 approach
+
 == Scoring == 
+''' [https://github.com/w3c/silver/projects/8 Scoring Github Project]''' - status and milestones of each of the following topics: 
 * Measurement: Pass/Fail, Scale, Points, Percentage
 * Critical errors
 * Scoring in Aggregate
