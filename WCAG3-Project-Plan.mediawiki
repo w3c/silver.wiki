@@ -1,14 +1,18 @@
-= WCAG3 Project =
+= WCAG3 Project Plan =
 
 This wiki provides project planning topics and milestones for the W3C Accessibility Guidelines (WCAG) 3.0.  
 
 == Documents ==
-* WCAG 3.0 Process
-* WCAG 3.0 Schedule (does not include guidelines yet)
-* Github
-* Wiki
+* [https://www.w3.org/WAI/GL/wiki/AG_process WCAG 3.0 Process]
+* [https://docs.google.com/spreadsheets/d/1yzR1H0SnNFRELGchb_BJr4Necsrj6xVjDF1n7Tc0kTc/edit#gid=1414406908 WCAG 3.0 Schedule] (does not include guidelines yet)
+* [https://github.com/w3c/silver Github repository]
+* This Wiki
 All documentation is organized the same way:
-# Project (Foundational Work, Scoring, Content Creation, Guidelines)
+# Project 
+#* Foundational Work
+#* Scoring
+#* Content Creation
+#* Guidelines
 # Projects are divided into Milestones and organized by stage in the process
 # Each Milestone has an associated wiki page, irc channel, milestone label in github to group issues,and row on the schedule. These should all have the same name.
 
