@@ -12,6 +12,27 @@ All documentation is organized the same way:
 # Projects are divided into Milestones and organized by stage in the process
 # Each Milestone has an associated wiki page, irc channel, milestone label in github to group issues,and row on the schedule. These should all have the same name.
 
+== Foundational Work ==
+* Requirements
+* Structure and terminology
+* Rework Methods
+* Reduce ambiguity in Outcomes (new template, definition, measure, interrater reliability)
+* Define Conformance
+* Protocols and Assertions
+* Scoping: Paths/Tasks/Workflows/Components/Views
+* Third Party Content
+* Representative Sampling
+* Reporting
+* Accessibility Supported
+* Test types and terminology
+* Alternate Versions
+* Proposal for Maturity Model
+* Metrics for validating the scoring proposals and developing test data
+* Conformance Levels
+* Functional Needs
+* Writing Process / templates
+* WCAG 2.2 Migration Plan
+* Holistic cost of WCAG 3 approach
 
 
 
