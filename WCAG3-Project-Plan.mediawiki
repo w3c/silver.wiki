@@ -9,7 +9,7 @@ This wiki provides project planning topics and milestones for the W3C Accessibil
 * This Wiki
 All documentation is organized the same way:
 # Project 
-#* Foundational Work
+#* [https://github.com/w3c/silver/wiki/WCAG3-Project-Plan#foundational-work Foundational Work]
 #* Scoring
 #* Content Creation
 #* Guidelines
