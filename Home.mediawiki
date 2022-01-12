@@ -50,14 +50,18 @@ All documentation is organized the same way:
 * Weighting by Success Criteria vs. setting a minimum score
 * Scoring Protocols
 * Update current guidelines
+
 == Content Creation and Migration ==
+''' [https://github.com/w3c/silver/projects/10 Content Creation and Migration Github Project]''' - status and milestones of each of the following topics: 
 * Placeholder guidelines
 * Migration plan Discussion (Needs driven, includes adding missing content)
 * Approach to ATAG (How and when to include this)
 * Approach to UAAG (How and when to include this)
 * Finalize templates and style guide (CSS, etc)
 * Content migration with some new content along with quarterly publications (Needs driven, includes adding missing content, Add ACT rules) - This needs to be broken out into milestones when we get closer
+
 == Guidelines ==
+''' [https://github.com/w3c/silver/projects/9 Guidelines Github Project]''' - status and milestones of each of the following topics: 
 Note that these are placeholder guidelines.  They were developed by the Silver Task Force in 2018 based on common user needs of WCAG 2.1 success criteria. '''They have not been approved or finalized.''' They are included for project planning purposes.  
 * Additional Content
 * Alternatives for Audio
