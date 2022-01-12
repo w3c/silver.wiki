@@ -17,6 +17,7 @@ All documentation is organized the same way:
 # Each Milestone has an associated wiki page, irc channel, milestone label in github to group issues,and row on the schedule. These should all have the same name.
 
 == Foundational Work ==
+''' [https://github.com/w3c/silver/projects/7 Foundational Work Github Project]'''
 * Requirements
 * Structure and terminology
 * Rework Methods
