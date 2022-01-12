@@ -8,7 +8,7 @@ This wiki provides project planning topics and milestones for the W3C Accessibil
 * [https://github.com/w3c/silver Github repository]
 * This Wiki
 All documentation is organized the same way:
-# Project 
+# Projects 
 #* [https://github.com/w3c/silver/wiki/WCAG3-Project-Plan#foundational-work Foundational Work]
 #* Scoring
 #* Content Creation
@@ -38,6 +38,22 @@ All documentation is organized the same way:
 * Writing Process / templates
 * WCAG 2.2 Migration Plan
 * Holistic cost of WCAG 3 approach
+== Scoring == 
+* Measurement: Pass/Fail, Scale, Points, Percentage
+* Critical errors
+* Scoring in Aggregate
+* Role of user and usability testing
+* Weighting by Success Criteria vs. setting a minimum score
+* Scoring Protocols
+* Update current guidelines
+== Content Creation and Migration ==
+* Placeholder guidelines
+* Migration plan Discussion (Needs driven, includes adding missing content)
+* Approach to ATAG (How and when to include this)
+* Approach to UAAG (How and when to include this)
+* Finalize templates and style guide (CSS, etc)
+* Content migration with some new content along with quarterly publications (Needs driven, includes adding missing content, Add ACT rules) - This needs to be broken out into milestones when we get closer
+
 
 
 
