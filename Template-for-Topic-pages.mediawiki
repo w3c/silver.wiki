@@ -2,7 +2,7 @@
 == Basic Information ==
 Primary Point of Contact: 
 
-Subgroup: 
+Subgroup: <link to Subgroup page>
 
 IRC channel: https://irc.w3.org/ Channel: #wcag3-
 
