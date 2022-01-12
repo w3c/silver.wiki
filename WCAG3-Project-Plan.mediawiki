@@ -53,6 +53,40 @@ All documentation is organized the same way:
 * Approach to UAAG (How and when to include this)
 * Finalize templates and style guide (CSS, etc)
 * Content migration with some new content along with quarterly publications (Needs driven, includes adding missing content, Add ACT rules) - This needs to be broken out into milestones when we get closer
+== Guidelines ==
+Note that these are placeholder guidelines.  They were developed by the Silver Task Force in 2018 based on common user needs of WCAG 2.1 success criteria. '''They have not been approved or finalized.''' They are included for project planning purposes.  
+* Additional Content
+* Alternatives for Audio
+* Alternatives for Video
+* Assistive Technology Access
+* Augment Text
+* Avoid Interruptions
+* Avoid Movement
+* Captions
+* Clear Words
+* Color Contrast
+* Complementary Information Conveyed
+* Consistent Paths and Interactions
+* Context of Interactions
+* Error Prevention
+* Give Users Time
+* In-context Navigation
+* Input Mechanisms
+* Interaction Customizations
+* Motor Control
+* Multi-part Interactions
+* Multiple Modalities
+* Multiple Ways
+* Name-based Interactions
+* Physical Reactions
+* Predictable Context
+* Structured Content
+* Switching Input Modalities
+* Text Alternatives
+* Text Rendering Customization
+* Use Technologies Correctly
+* Viewport Rendering Customization
+* Visual Contrast of Text
 
 
 
