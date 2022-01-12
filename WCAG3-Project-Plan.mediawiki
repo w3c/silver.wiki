@@ -12,7 +12,7 @@ All documentation is organized the same way:
 #* [https://github.com/w3c/silver/wiki/WCAG3-Project-Plan#foundational-work Foundational Work] - basic topics: requirements, structure, and conformance
 #* [https://github.com/w3c/silver/wiki/WCAG3-Project-Plan#scoring Scoring] - measurement, critical errors, weighting
 #* [https://github.com/w3c/silver/wiki/WCAG3-Project-Plan#content-creation-and-migration Content Creation] - migrating WCAG 2 content and writing new guidelines
-#* Guidelines
+#* [https://github.com/w3c/silver/wiki/WCAG3-Project-Plan#Guidelines Guidelines] - placeholder groupings of WCAG 2.1 success criteria for planning purposes. Not approved by AGWG.  
 # Projects are divided into Milestones and organized by stage in the process
 # Each Milestone has an associated wiki page, irc channel, milestone label in github to group issues,and row on the schedule. These should all have the same name.
 
