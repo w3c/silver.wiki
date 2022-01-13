@@ -1,10 +1,10 @@
 = Protocols =
 == Basic Information ==
-Primary Point of Contact: John Foliot <john@foliot.ca>
+Primary Point of Contact: John Foliot [mailto:john@foliot.ca]
 
 Subgroup: [https://www.w3.org/WAI/GL/task-forces/silver/wiki/Protocols#Meeting_Minutes Protocols]
 
-IRC channel: [irc.w3.org channel #wcag3-protocols](https://irc.w3.org/wcag3-protocols)
+IRC channel: [https://irc.w3.org/ irc.w3.org channel #wcag3-protocols]
 
 Call Information: https://www.w3.org/events/meetings/3c845aec-dab5-49c4-8294-86cc0d1b5aac/
 
