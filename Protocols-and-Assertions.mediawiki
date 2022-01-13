@@ -2,7 +2,7 @@
 == Basic Information ==
 Primary Point of Contact: John Foliot <john@foliot.ca>
 
-Subgroup: [Protocols](subgroup-uri)
+Subgroup: [https://www.w3.org/WAI/GL/task-forces/silver/wiki/Protocols#Meeting_Minutes Protocols]
 
 IRC channel: [irc.w3.org channel #wcag3-protocols](https://irc.w3.org/wcag3-protocols)
 
@@ -10,14 +10,24 @@ Call Information: https://www.w3.org/events/meetings/3c845aec-dab5-49c4-8294-86c
 
 ---
 == Current Work ==
-* 
+* [https://www.w3.org/WAI/GL/task-forces/silver/wiki/Protocols/Protocols_Proposal_2022-01|Protocols Proposal 2022-01] (MC)
+* [https://docs.google.com/document/d/1JK1UMfSDh0-dVEDuj5xswRU4XwlP50iuTSz8l1VFf-A/ Proposal to get started with Protocols]
+* [https://jamboard.google.com/d/1U17jOitr4CyCrmaQtv6KU93thhHLzSVQAHUqb9HUDeE/ Protocols Jamboard for brainstorming]
 
 == Minutes == 
-
+* [https://www.w3.org/2021/12/10-silver-protocols-minutes.html 7 January 2022]
+* [https://www.w3.org/WAI/GL/task-forces/silver/wiki/Protocols#Meeting_Minutes Minutes prior to January 2022]
 == Issues and Comments ==
+TBD
 
 == Referenced Research ==
+TBD
 
 == Key Decisions Agreed On with Date == 
+* '''Decision:''' Protocols measures inputs and not outcomes. 7 January 2022
+* '''Decision:''' Accountability mechanisms are necessary. 7 January 2022
+* '''Decision:''' For measurement, accountability mechanism of protocols corresponds to measurement mechanism of outcome statement. 7 January 2022
+* '''Undecided:''' Accountability of protocols has same visibility as conformance statement, or is part of conformance claim. 7 January 2022
 
 == Working Document History ==
+* [https://www.w3.org/WAI/GL/task-forces/silver/wiki/Protocols Archive work on the Silver wiki]
