@@ -1,0 +1,27 @@
+= Rework Methods =
+== Basic Information ==
+Primary Point of Contact: Wilco Fiers [mailto:wilco.fiers@deque.com] 
+
+Assigned to: [https://www.w3.org/WAI/GL/task-forces/silver/wiki/Test_Reliability Test Reliability] 
+
+IRC channel: [https://irc.w3.org/ irc.w3.org] channel: #wcag3-(subgroup) 
+
+[link to page showing call times but with protected join details Call Information] 
+
+---
+== Current Work ==
+* [https://docs.google.com/document/d/1l8iM8QSfzSkeRwJ6X9iArakrlYRc7oPKVfg1GxvCJ6Y/ Revised Template for Methods] - Approved by [https://lists.w3.org/Archives/Public/w3c-wai-gl/2021JulSep/0064.html AGWG Call For Consensus on 3 August 2021]
+* An example of the revised structure is at: [https://raw.githack.com/w3c/silver/ACT_Method_proposal/methods/decorative-images/index.html Decorative Images] 
+
+== Minutes == 
+
+== Issues and Comments ==
+
+== Referenced Research ==
+
+== Key Decisions Agreed On with Date == 
+
+== Working Document History ==
+
+== Participants ==
+
