@@ -22,7 +22,7 @@ All documentation is organized the same way:
 ''' [https://github.com/w3c/silver/projects/7 Foundational Work Github Project]''' - status and milestones of each of the following topics: 
 * Requirements
 * Structure and terminology
-* Rework Methods
+* [[Rework Methods]]
 * Reduce ambiguity in Outcomes (new template, definition, measure, interrater reliability)
 * Define Conformance
 * [[Protocols]]
