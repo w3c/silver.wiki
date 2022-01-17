@@ -11,10 +11,10 @@ Thursdays at Noon Boston Time (currently 1700Z). Please consult this link to get
 
 ----
 == Current Work ==
-* [https://www.w3.org/WAI/GL/task-forces/silver/wiki/Deliverables Deliverables]
-* [https://docs.google.com/document/d/1YgiOg3CZz-LAVxRT0CWUTWHzyVa3UrjqdU4NvoyUZ_8/ Sampling & Reporting]
+''' Note on User Generated Third Party Content''': On request of [https://www.w3.org/2021/07/13-ag-minutes.html#item02 AGWG (minutes) on 13 July 2021], the User Generated Content was separated from the Third Party work.  The User Generated Content proposal was accepted by [https://lists.w3.org/Archives/Public/w3c-wai-gl/2021JulSep/0136.html AGWG CfC on 3 September 2021] and was published in the [https://www.w3.org/TR/2021/WD-wcag-3.0-20211207/#user-generated-content Working Draft of 7 December 2021 in section 6.2 User Generated Content]. The group is currently taking up examples of the remainder of Third Party content.  
 * [https://www.w3.org/WAI/GL/task-forces/silver/wiki/Substantial_Conformance/Example_Scenarios Substantial Conformance/Example Scenarios]
 * [https://www.w3.org/2002/09/wbs/94845/conf-3rd_party/ WBS on Example Scenarios]
+* [https://www.w3.org/WAI/GL/task-forces/silver/wiki/Deliverables Deliverables]
 
 == Minutes == 
 * [https://www.w3.org/WAI/GL/task-forces/silver/wiki/Meeting_Minutes_Archive Meeting Minute Archive] - from the subgroup page on the Silver wiki
@@ -25,8 +25,13 @@ Thursdays at Noon Boston Time (currently 1700Z). Please consult this link to get
 == Referenced Research ==
 
 == Key Decisions Agreed On with Date == 
-
+* Split off User Generated Content from Third Party [https://www.w3.org/2021/07/13-ag-minutes.html#item02 AGWG (minutes) on 13 July 2021]
+* User Generated Content proposal accepted for publication [https://lists.w3.org/Archives/Public/w3c-wai-gl/2021JulSep/0136.html AGWG CfC on 3 September 2021] 
+* User Generated Content published in the [https://www.w3.org/TR/2021/WD-wcag-3.0-20211207/#user-generated-content Working Draft of 7 December 2021 in section 6.2 User Generated Content]
+* Definitions of types of Third Party Content discussed in the [https://www.w3.org/2021/06/29-ag-minutes.html#item03 AGWG meeting (minutes) of 29 June 2021]
+ 
 == Working Document History ==
+* [https://www.w3.org/WAI/GL/task-forces/silver/wiki/Proposal_on_Third_Party_Content Conformance Options Subgroup 3rd Party Content Proposal] - presented to [https://www.w3.org/2021/06/22-ag-minutes.html#item02 AGWG on 22 June 2021 (minutes)]
 * [https://docs.google.com/document/d/1GyUYTnZp0HIMdsKqCiISCSCvL0su692dnW34P81kbbw/ Problem Statement, Guiding Principles, Use Cases, and Open Questions (Working Google Doc)]
 * [https://www.w3.org/WAI/GL/task-forces/silver/wiki/March_Report_to_the_Silver_TF March Report to the Silver TF]
 * [https://www.w3.org/WAI/GL/task-forces/silver/wiki/April_Report_to_the_Silver_TF April Report to the Silver TF]
