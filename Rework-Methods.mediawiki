@@ -6,7 +6,7 @@ Assigned to: [https://www.w3.org/WAI/GL/task-forces/silver/wiki/Test_Reliability
 
 IRC channel: [https://irc.w3.org/ irc.w3.org] channel: #wcag3-(subgroup) 
 
-[link to page showing call times but with protected join details Call Information] 
+''' To Do: Find the password-protected call link ''' 
 
 ---
 == Current Work ==
@@ -14,6 +14,7 @@ IRC channel: [https://irc.w3.org/ irc.w3.org] channel: #wcag3-(subgroup)
 * An example of the revised structure is at: [https://raw.githack.com/w3c/silver/ACT_Method_proposal/methods/decorative-images/index.html Decorative Images] 
 
 == Minutes == 
+[https://www.w3.org/Search/Mail/Public/advanced_search?keywords=Reliability&hdr-1-name=subject&hdr-1-query=&hdr-2-name=from&hdr-2-query=&hdr-3-name=message-id&hdr-3-query=&period_month=&period_year=2021&index-grp=Public__FULL&index-type=t&type-index=public-silver&resultsperpage=20&sortby=date Test Reliability minutes] - search of the Silver Email Archive for minutes in 2021
 
 == Issues and Comments ==
 
@@ -21,7 +22,14 @@ IRC channel: [https://irc.w3.org/ irc.w3.org] channel: #wcag3-(subgroup)
 
 == Key Decisions Agreed On with Date == 
 
+[https://lists.w3.org/Archives/Public/w3c-wai-gl/2021JulSep/0064.html AGWG Call For Consensus on 3 August 2021]
+
 == Working Document History ==
 
 == Participants ==
-
+* Wilco Fiers (lead)
+* Francis Storr
+* Jeanne Spellman
+* Detlev Fischer
+Former Participants (active in developing this topic) 
+* Anne Thyme Nørregaard 
