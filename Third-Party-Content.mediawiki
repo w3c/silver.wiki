@@ -20,6 +20,7 @@ Thursdays at Noon Boston Time (currently 1700Z). Please consult this link to get
 * [https://www.w3.org/WAI/GL/task-forces/silver/wiki/Meeting_Minutes_Archive Meeting Minute Archive] - from the subgroup page on the Silver wiki
 
 == Issues and Comments ==
+* [https://github.com/w3c/silver/issues/450 450] 3rd Party Content Status: Ready for survey
 
 == Referenced Research ==
 
