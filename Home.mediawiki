@@ -28,7 +28,7 @@ All documentation is organized the same way:
 * [[Protocols]]
 * Scoping: Paths/Tasks/Workflows/Components/Views
 * [[Third Party Content]]
-* Representative Sampling
+* [[Representative Sampling]]
 * Reporting
 * Accessibility Supported
 * Test types and terminology
