@@ -31,3 +31,15 @@ TBD
 
 == Working Document History ==
 * [https://www.w3.org/WAI/GL/task-forces/silver/wiki/Protocols Archive work on the Silver wiki]
+
+== Participants ==
+* John Foliot (lead)
+* Gregg Vanderheiden
+* Jake Abma
+* Jeanne Spellman
+* Suzanne Taylor
+* Juanita George
+* Jen Strickland
+* Chuck Adams
+* Rachael Bradley-Montgomery
+* Michael Cooper
