@@ -2,7 +2,7 @@
 == Basic Information ==
 Primary Point of Contact: John Foliot [mailto:john@foliot.ca]
 
-Subgroup: [https://www.w3.org/WAI/GL/task-forces/silver/wiki/Protocols#Meeting_Minutes Protocols]
+Assigned to: [https://www.w3.org/WAI/GL/task-forces/silver/wiki/Protocols#Meeting_Minutes Protocols] Subgroup
 
 IRC channel: [https://irc.w3.org/ irc.w3.org channel #wcag3-protocols]
 
