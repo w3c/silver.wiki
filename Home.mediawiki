@@ -23,7 +23,7 @@ All documentation is organized the same way:
 * Requirements
 * Structure and terminology
 * [[Rework Methods]]
-* Reduce ambiguity in Outcomes (new template, definition, measure, interrater reliability)
+* [[Reduce ambiguity in Outcomes]] (new template, definition, measure, interrater reliability)
 * Define Conformance
 * [[Protocols]]
 * Scoping: Paths/Tasks/Workflows/Components/Views
