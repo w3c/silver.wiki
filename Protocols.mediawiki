@@ -8,7 +8,7 @@ IRC channel: [https://irc.w3.org/ irc.w3.org] channel: #wcag3-protocols
 
 [https://www.w3.org/events/meetings/3c845aec-dab5-49c4-8294-86cc0d1b5aac/ Call Information]
 
----
+----
 == Current Work ==
 * [https://www.w3.org/WAI/GL/task-forces/silver/wiki/Protocols/Protocols_Proposal_2022-01 Protocols Proposal 2022-01] (MC)
 * [https://docs.google.com/document/d/1JK1UMfSDh0-dVEDuj5xswRU4XwlP50iuTSz8l1VFf-A/ Proposal to get started with Protocols]
