@@ -1,0 +1,25 @@
+= Third Party Content =
+== Basic Information ==
+Primary Point of Contact: Janina Sajka [mailto:janina@rednote.net] 
+
+Assigned to: [https://www.w3.org/WAI/GL/task-forces/silver/wiki/Substantial_Conformance Conformance Solutions] - aka Conformance Options
+
+
+IRC channel: [https://irc.w3.org/ irc.w3.org] channel: #silver-conf 
+
+[https://www.w3.org/2017/08/telecon-info_silver-conf Call Information] 
+
+----
+== Current Work ==
+
+== Minutes == 
+
+== Issues and Comments ==
+
+== Referenced Research ==
+
+== Key Decisions Agreed On with Date == 
+
+== Working Document History ==
+
+== Participants ==
