@@ -1,8 +1,8 @@
 = Topic Name =
 == Basic Information ==
-Primary Point of Contact: 
+Primary Point of Contact: Name [mailto:email@address]
 
-Assigned to: [Subgroup name](subgroup-uri) 
+Assigned to: [subgroup-uri Subgroup name] 
 
 
 IRC channel: [https://irc.w3.org/ irc.w3.org] channel: #wcag3-(subgroup) 
@@ -21,3 +21,5 @@ IRC channel: [https://irc.w3.org/ irc.w3.org] channel: #wcag3-(subgroup)
 == Key Decisions Agreed On with Date == 
 
 == Working Document History ==
+
+== Participants ==
