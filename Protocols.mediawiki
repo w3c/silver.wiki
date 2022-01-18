@@ -18,7 +18,7 @@ Friday at 9:00am US Eastern Time [https://www.w3.org/events/meetings/3c845aec-da
 * [https://www.w3.org/2021/12/10-silver-protocols-minutes.html 7 January 2022]
 * [https://www.w3.org/WAI/GL/task-forces/silver/wiki/Protocols#Meeting_Minutes Minutes prior to January 2022]
 == Issues and Comments ==
-TBD
+* [https://github.com/w3c/silver/milestone/11 Issues relating to Protocols]
 
 == Referenced Research ==
 TBD
