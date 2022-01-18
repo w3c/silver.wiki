@@ -6,7 +6,7 @@ Assigned to: [https://www.w3.org/WAI/GL/task-forces/silver/wiki/Protocols#Meetin
 
 IRC channel: [https://irc.w3.org/ irc.w3.org] channel: #wcag3-protocols
 
-[https://www.w3.org/events/meetings/3c845aec-dab5-49c4-8294-86cc0d1b5aac/ Call Information]
+Friday at 9:00am US Eastern Time [https://www.w3.org/events/meetings/3c845aec-dab5-49c4-8294-86cc0d1b5aac/ Call Information]
 
 ----
 == Current Work ==
