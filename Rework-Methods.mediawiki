@@ -17,9 +17,7 @@ Tuesday at 9:00am US Eastern ''' To Do: Find the password-protected call link ''
 [https://www.w3.org/Search/Mail/Public/advanced_search?keywords=Reliability&hdr-1-name=subject&hdr-1-query=&hdr-2-name=from&hdr-2-query=&hdr-3-name=message-id&hdr-3-query=&period_month=&period_year=2021&index-grp=Public__FULL&index-type=t&type-index=public-silver&resultsperpage=20&sortby=date Test Reliability minutes] - search of the Silver Email Archive for minutes in 2021
 
 == Issues and Comments ==
-* [https://github.com/w3c/silver/issues/509 509] Conformance Testing is difficult to carry out in reliably and in a reproducible manner
-* [https://github.com/w3c/silver/issues/508 508] Testing is difficult to carry out efficently
-* [https://github.com/w3c/silver/issues/275 275] VPATs and ACRs
+[https://github.com/w3c/silver/milestone/6 Issues relating to Rework Methods]
 
 == Referenced Research ==
 
