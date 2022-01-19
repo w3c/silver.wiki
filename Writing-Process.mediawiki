@@ -1,0 +1,26 @@
+= Writing Process =
+== Basic Information ==
+Primary Point of Contact: Angela Hooker or Jeanne Spellman [mailto:jspellman@spellmanconsulting.com]  and Accessibility Guidelines Working Group Planing (Chairs, Project Manager, Task Force Facilitators) [mailto:group-ag-plan@w3.org]
+
+Assigned to: Silver Task Force - (this work was mostly done in 2019-2020 with an informal small group)
+
+
+IRC channel: [https://irc.w3.org/ irc.w3.org] channel: #silver 
+
+Friday at 9:00 am US Eastern Time [https://www.w3.org/2017/08/telecon-info_silver-fri Call Information] 
+
+----
+== Current Work ==
+
+== Minutes == 
+
+== Issues and Comments ==
+[https://github.com/w3c/silver/milestone/(topic number) Issues relating to (Topic)]
+
+== Referenced Research ==
+
+== Key Decisions Agreed On with Date == 
+
+== Working Document History ==
+
+== Participants ==
