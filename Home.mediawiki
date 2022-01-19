@@ -56,7 +56,7 @@ All documentation is organized the same way:
 * Migration plan Discussion (Needs driven, includes adding missing content)
 * Approach to ATAG (How and when to include this)
 * Approach to UAAG (How and when to include this)
-* Writing Process
+* [[Writing Process]]
 
 == Guidelines ==
 ''' [https://github.com/w3c/silver/projects/9 Guidelines Github Project]''' - status and milestones of each of the following topics: 
