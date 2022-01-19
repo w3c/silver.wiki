@@ -39,8 +39,6 @@ All documentation is organized the same way:
 * Metrics for validating the scoring proposals and developing test data
 * Conformance Levels
 * Functional Needs
-* Writing Process / templates
-* WCAG 2.2 Migration Plan
 * Holistic cost of WCAG 3 approach
 
 == Scoring == 
@@ -59,8 +57,7 @@ All documentation is organized the same way:
 * Migration plan Discussion (Needs driven, includes adding missing content)
 * Approach to ATAG (How and when to include this)
 * Approach to UAAG (How and when to include this)
-* Finalize templates and style guide (CSS, etc)
-* Content migration with some new content along with quarterly publications (Needs driven, includes adding missing content, Add ACT rules) - This needs to be broken out into milestones when we get closer
+* Writing Process
 
 == Guidelines ==
 ''' [https://github.com/w3c/silver/projects/9 Guidelines Github Project]''' - status and milestones of each of the following topics: 
@@ -75,7 +72,7 @@ Note that these are placeholder guidelines.  They were developed by the Silver T
 * Captions
 * Clear Words
 * Color Contrast
-* Complementary Information Conveyed
+* Complimentary Information Conveyed
 * Consistent Paths and Interactions
 * Context of Interactions
 * Error Prevention
