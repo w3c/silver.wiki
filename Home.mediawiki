@@ -49,7 +49,6 @@ All documentation is organized the same way:
 * Role of user and usability testing
 * Weighting by Success Criteria vs. setting a minimum score
 * Scoring Protocols
-* Update current guidelines
 
 == Content Creation and Migration ==
 ''' [https://github.com/w3c/silver/projects/10 Content Creation and Migration Github Project]''' - status and milestones of each of the following topics: 
