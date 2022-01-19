@@ -1,6 +1,6 @@
 = Topic Name =
 == Basic Information ==
-Primary Point of Contact: Name [mailto:email@address] and Accessibility Guidelines Working Group Planing (Chairs, Project Manager, Task Force Facilitators) [mailto:
+Primary Point of Contact: Name [mailto:email@address] and Accessibility Guidelines Working Group Planing (Chairs, Project Manager, Task Force Facilitators) [mailto:group-ag-plan@w3.org]
 
 Assigned to: [subgroup-uri Subgroup name] 
 
