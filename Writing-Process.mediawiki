@@ -1,6 +1,6 @@
 = Writing Process =
 == Basic Information ==
-Primary Point of Contact: Angela Hooker or Jeanne Spellman [mailto:jspellman@spellmanconsulting.com]  and Accessibility Guidelines Working Group Planing (Chairs, Project Manager, Task Force Facilitators) [mailto:group-ag-plan@w3.org]
+Primary Point of Contact: Angela Hooker or Jeanne Spellman [mailto:jspellman@spellmanconsulting.com]  and Accessibility Guidelines Working Group Planning [mailto:group-ag-plan@w3.org]
 
 Assigned to: Silver Task Force & Community Group - (this work was mostly done in 2019-2020 with an informal small group)
 
