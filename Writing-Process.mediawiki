@@ -26,7 +26,9 @@ This group is no longer meeting.
 == Referenced Research ==
 
 == Key Decisions Agreed On with Date == 
-* Writing process presented to AGWG in 2019
+* Writing process presented to AGWG in December 2019
+* Method Template was revised by joint ACT-Silver-AGWG group and accepted by [https://lists.w3.org/Archives/Public/w3c-wai-gl/2021JulSep/0064.html CfC in AGWG 3 August 2021]
+* New Outcomes document being developed by Test Reliability (formerly Joint ACT group) 
 
 == Working Document History ==
 * [https://docs.google.com/document/d/1KP6A9TmSkhgHvsTxu4FFGC9duzHKU-OBM_tcULC5Mew/ Method Template and Example - superceded] 
