@@ -14,7 +14,7 @@ Friday at 9:00 am US Eastern Time [https://www.w3.org/2017/08/telecon-info_silve
 * Draft [https://docs.google.com/presentation/d/1-V6svcPVxBve3_5lBeDvks7xOMJCFSNcuSUpnmBTzws/ How to Write Guidelines for Silver] - presentation.  
 * '''[https://docs.google.com/document/d/1Smly4XDxfzfXHa7AoUxoLXLy_3PdOXMkh0ZwtgksSPk/edit#heading=h.8j6pwbsnl608 Guideline & How-To Template]''' - In draft with updates from the Content Process. Start a new guideline by making a copy of this document.  Please follow the naming and saving instructions.  Contact [mailto://jspellman@spellmanconsulting.com,lauriat@google.com Jeanne & Shawn] if you need permissions. 
 * '''[https://docs.google.com/document/d/1sugAtqie_x1XqHDZo1Im7ftDNllWeRV_ty4PULeoTV0/ Writing Testable WCAG 3.0 Outcomes]''' (in process in the Test Reliability group
-* '''[https://docs.google.com/document/d/1l8iM8QSfzSkeRwJ6X9iArakrlYRc7oPKVfg1GxvCJ6Y/ Revised Method Template]''' from the work done in Test Reliability group with ACT in Fall 2021. 
+* '''[https://docs.google.com/document/d/1l8iM8QSfzSkeRwJ6X9iArakrlYRc7oPKVfg1GxvCJ6Y/ Revised Method Template]''' from the work done in Test Reliability group with ACT approved by AG 3 August 2021. 
 * [https://docs.google.com/document/d/1sInhvjkvq5WASlOrEMfshAZSVQB8kM1clRWfGXfVEFI/ Draft WCAG Style Guide] - google doc merging three older documents related to style guide. This is where to go for the little questions on styling, plain language, grammar, and how to decide where to put information.  
 * [https://drive.google.com/drive/folders/15u5P_VwQUu--1NXSzu2Wwsj-QalDCt_W Google drive folder with drafts of Silver content]
 
