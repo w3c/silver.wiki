@@ -4,21 +4,21 @@ This wiki provides project planning milestones for the W3C Accessibility Guideli
 
 == Documents ==
 * [https://www.w3.org/WAI/GL/wiki/AG_process WCAG 3.0 Process] - decision policy for approving and publishing parts of WCAG3
-* [https://docs.google.com/spreadsheets/d/1yzR1H0SnNFRELGchb_BJr4Necsrj6xVjDF1n7Tc0kTc/edit#gid=1414406908 WCAG 3.0 Schedule]  - spreadsheet of these topics and milestones (does not include guidelines yet)
+* [https://docs.google.com/spreadsheets/d/1yzR1H0SnNFRELGchb_BJr4Necsrj6xVjDF1n7Tc0kTc/edit#gid=1414406908 WCAG 3.0 Schedule]  - spreadsheet of the milestones
 * [https://w3c.github.io/silver/guidelines/ WCAG3 Editors Draft]
 * [https://www.w3.org/TR/wcag-3.0/ WCAG3 Latest Working Draft]
 * [https://github.com/w3c/silver Github repository] - the main Github repository for WCAG3 documents and archival prototypes
-* This Wiki - the information for each topic including point of contact, IRC channel, minutes, issues, research, key decisions, and archival documents
+* This Wiki - the information for each milestone including point of contact, IRC channel, minutes, issues, research, key decisions, and archival documents
 All documentation is organized the same way:
 # Projects 
 #* [https://github.com/w3c/silver/wiki/WCAG3-Project-Plan#foundational-work Foundational Work] - basic topics: requirements, structure, and conformance
 #* [https://github.com/w3c/silver/wiki/WCAG3-Project-Plan#scoring Scoring] - measurement, critical errors, weighting
 #* [https://github.com/w3c/silver/wiki/WCAG3-Project-Plan#content-creation-and-migration Content Creation] - migrating WCAG 2 content and writing new guidelines
 #* [https://github.com/w3c/silver/wiki/WCAG3-Project-Plan#Guidelines Guidelines] - placeholder groupings of WCAG 2.1 success criteria for planning purposes. 
-# Projects are divided into Milestones and organized by stage in the process. 
+# Projects are divided into milestones and organized by stage in the process. 
 #* "Milestones" are a selection of topics that need to be completed in a specific order. 
 #* Milestones provide a way to organize our work but are not permanent. Milestones may be added, closed, reorganized, or renamed when needed.
-# Each Milestone has an associated wiki page, irc channel, milestone label in github to group issues,and row on the schedule. These should all have the same name.
+# Each Milestone has an associated wiki page, irc channel or Topic name, milestone label in github to group issues, and row on the schedule. These should all have the same name.
 
 == Foundational Work ==
 ''' [https://github.com/w3c/silver/projects/7 Foundational Work Github Project]''' - Information pages for each of the following milestones: 
@@ -54,8 +54,8 @@ All documentation is organized the same way:
 ''' [https://github.com/w3c/silver/projects/10 Content Creation and Migration Github Project]''' - Information pages for each of the following milestones: 
 * Placeholder guidelines
 * Migration plan Discussion (Needs driven, includes adding missing content)
-* [[Approach to ATAG]] (How and when to include this)
-* [[Approach to UAAG]] (How and when to include this)
+* [[ATAG]] (How and when to include this)
+* [[UAAG]] (How and when to include this)
 * [[Writing Process]]
 
 == Guidelines ==
