@@ -15,8 +15,8 @@ Friday at 10:00am US Eastern [https://www.w3.org/2017/08/telecon-info_silver-fri
 [https://docs.google.com/document/d/1MCQG_MIaEyC3nfwkWGoDWS6XQzMykXeC7qOOjj8AG8M/edit#heading=h.1sd1g56hzw5j Initial ATAG and UAAG Integration Discussion]
 
 == Minutes == 
-[https://www.w3.org/2022/01/21-silver-minutes.html#item02 21 January 2022]
-[https://www.w3.org/2022/01/07-silver-minutes.html#t02 07 January 2022]
+* [https://www.w3.org/2022/01/21-silver-minutes.html#item02 21 January 2022]
+* [https://www.w3.org/2022/01/07-silver-minutes.html#t02 07 January 2022]
 
 
 == Issues and Comments ==
