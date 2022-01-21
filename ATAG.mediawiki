@@ -19,6 +19,12 @@ Friday at 10:00am US Eastern [https://www.w3.org/2017/08/telecon-info_silver-fri
 
 == Issues and Comments ==
 [https://github.com/w3c/silver/milestone/29 ATAG Issues]
+Additional Issues:
+* 41
+* 224
+* 128
+* 405
+* 503
 
 == Referenced Research ==
 
