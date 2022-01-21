@@ -33,7 +33,6 @@ Additional Issues:
 
 == Working Document History ==
 * [https://www.w3.org/TR/ATAG20/ ATAG 2.0]
-* [https://www.w3.org/TR/UAAG20/ UAAG 2.0] 
 
 == Participants ==
 [https://www.w3.org/groups/wg/ag/participants Silver Taskforce Participants]
