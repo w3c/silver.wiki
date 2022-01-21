@@ -17,7 +17,7 @@ Tuesdays 11:00am-1:00pm US Eastern [https://www.w3.org/2017/08/telecon-info_ag C
 * [https://www.w3.org/2021/11/16-ag-minutes.html#item04 November 16, 2021]
 
 == Issues and Comments ==
-[https://github.com/w3c/silver/milestone/Requirements Requirements Issues]
+[https://github.com/w3c/silver/milestone/9 Requirements Issues]
 
 == Referenced Research ==
 
