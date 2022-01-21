@@ -22,7 +22,7 @@ All documentation is organized the same way:
 
 == Foundational Work ==
 ''' [https://github.com/w3c/silver/projects/7 Foundational Work Github Project]''' - Information pages for each of the following milestones: 
-* Requirements
+* [[Requirements]]
 * Structure and terminology
 * [[Rework Methods]]
 * [[Reduce ambiguity in Outcomes]] (new template, definition, measure, interrater reliability)
