@@ -1,6 +1,6 @@
 = Topic Name =
 == Basic Information ==
-Primary Point of Contact: Name [mailto:email@address] and Accessibility Guidelines Working Group Planning [mailto:group-ag-plan@w3.org]
+Primary Point of Contact: Name Jeanne Spellman [mailto:jspellman@spellmanconsulting.com] and Accessibility Guidelines Working Group Planning [mailto:group-ag-plan@w3.org]
 
 Assigned to: [https://www.w3.org/WAI/GL/task-forces/silver/ Silver Task Force] 
 
