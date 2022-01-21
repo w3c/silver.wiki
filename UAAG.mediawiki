@@ -25,7 +25,6 @@ Friday at 10:00am US Eastern [https://www.w3.org/2017/08/telecon-info_silver-fri
 == Key Decisions Agreed On with Date == 
 
 == Working Document History ==
-* [https://www.w3.org/TR/ATAG20/ ATAG 2.0]
 * [https://www.w3.org/TR/UAAG20/ UAAG 2.0] 
 
 == Participants ==
