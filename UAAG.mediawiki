@@ -20,7 +20,7 @@ Friday at 10:00am US Eastern [https://www.w3.org/2017/08/telecon-info_silver-fri
 
 
 == Issues and Comments ==
-[https://github.com/w3c/silver/milestone/ATAG ATAG Issues]
+[https://github.com/w3c/silver/milestone/30 UAAG Issues]
 
 == Referenced Research ==
 
