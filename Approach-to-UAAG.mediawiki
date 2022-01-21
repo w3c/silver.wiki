@@ -1,6 +1,6 @@
 = Topic Name =
 == Basic Information ==
-NOTE: Currently UAAG and ATAG are combined under the ATAG Milestone
+NOTE: Currently UAAG and ATAG are combined under the [https://github.com/w3c/silver/wiki/Approach-to-ATAG Approach to ATAG] Milestone
 
 Primary Point of Contact: Jeanne Spellman [mailto:jspellman@spellmanconsulting.com] and Accessibility Guidelines Working Group Planning [mailto:group-ag-plan@w3.org]
 
