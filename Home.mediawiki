@@ -28,7 +28,7 @@ All documentation is organized the same way:
 * [[Reduce ambiguity in Outcomes]] (new template, definition, measure, interrater reliability)
 * Define Conformance
 * [[Protocols]]
-* Scoping: Paths/Tasks/Workflows/Components/Views
+* [[Scoping]] Paths/Tasks/Workflows/Components/Views
 * [[Third Party Content]]
 * [[Representative Sampling]]
 * Reporting
