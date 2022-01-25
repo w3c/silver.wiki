@@ -39,6 +39,7 @@ All documentation is organized the same way:
 * Metrics for validating the scoring proposals and developing test data
 * Conformance Levels
 * Functional Needs
+* Transition Plan
 * Holistic cost of WCAG 3 approach
 
 == Scoring == 
