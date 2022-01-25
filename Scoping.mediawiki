@@ -1,0 +1,29 @@
+= Scoping =
+== Basic Information ==
+Primary Point of Contact: Michael Gower [mailto:rmichael.gower@ca.ibm.com] and Accessibility Guidelines Working Group Planning [mailto:group-ag-plan@w3.org]
+
+Assigned to: Informal group (see participant list below)
+
+IRC channel: [https://irc.w3.org/ irc.w3.org] channel: #wcag3-scoping
+
+Every other Wednesday at 1 Eastern (email Rachael for invitation) [mailto:rmontgomery@loc.gov]
+
+----
+== Current Work ==
+
+== Minutes == 
+
+== Issues and Comments ==
+[https://github.com/w3c/silver/milestone/12 Scoping Milestone]
+
+== Referenced Research ==
+
+== Key Decisions Agreed On with Date == 
+
+== Working Document History ==
+* [https://docs.google.com/document/d/1B6mCxY0tQ-TfYoOeLVpoI23Xf9EYV5xkKG5KwTcyXaE/edit Initial Scoping Conversation]
+
+== Participants ==
+* Mike Gower
+* Shawn Lauriat
+* Rachael Bradley Montgomery
