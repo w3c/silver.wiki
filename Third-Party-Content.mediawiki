@@ -5,7 +5,7 @@ Primary Point of Contact: Janina Sajka [mailto:janina@rednote.net]
 Assigned to: [https://www.w3.org/WAI/GL/task-forces/silver/wiki/Substantial_Conformance Conformance Solutions] - aka Conformance Options
 
 
-IRC channel: [https://irc.w3.org/ irc.w3.org] channel: #silver-conf 
+IRC channel: [https://irc.w3.org/ irc.w3.org] channel: #silver-conf, changing to #wcag3-conf
 
 Thursdays at Noon Boston Time (currently 1700Z). Please consult this link to get the meeting time in your local timezone. [https://www.w3.org/2017/08/telecon-info_silver-conf Call Information] 
 
@@ -17,6 +17,7 @@ Thursdays at Noon Boston Time (currently 1700Z). Please consult this link to get
 * [https://www.w3.org/WAI/GL/task-forces/silver/wiki/Deliverables Deliverables]
 
 == Minutes == 
+* [https://www.w3.org/WAI/GL/WCAG3/minutes/?group_id=wcag3-conformance Minutes of the Conformance sub-group]
 * [https://www.w3.org/WAI/GL/task-forces/silver/wiki/Meeting_Minutes_Archive Meeting Minute Archive] - from the subgroup page on the Silver wiki
 
 == Issues and Comments ==
