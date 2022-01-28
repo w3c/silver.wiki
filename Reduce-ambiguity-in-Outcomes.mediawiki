@@ -4,7 +4,7 @@ Primary Point of Contact: Wilco Fiers [mailto:wilco.fiers@deque.com]
 
 Assigned to: [https://www.w3.org/WAI/GL/task-forces/silver/wiki/Test_Reliability Test Reliability] 
 
-IRC channel: [https://irc.w3.org/ irc.w3.org] channel: #silver-reliability 
+IRC channel: [https://irc.w3.org/ irc.w3.org] channel: #silver-reliability, changing to #wcag3-reliability
 
 ''' To Do: Find the password-protected call link ''' 
 
@@ -14,7 +14,9 @@ IRC channel: [https://irc.w3.org/ irc.w3.org] channel: #silver-reliability
 * [https://docs.google.com/document/d/1onytB133NRc1EXEOVPizcOqeTi70r2JUcba-LgUyKEY/ WCAG3.0: Programmatic Language] - a proposal for Outcome structure
 
 == Minutes == 
-[https://www.w3.org/Search/Mail/Public/advanced_search?keywords=Reliability&hdr-1-name=subject&hdr-1-query=&hdr-2-name=from&hdr-2-query=&hdr-3-name=message-id&hdr-3-query=&period_month=&period_year=2021&index-grp=Public__FULL&index-type=t&type-index=public-silver&resultsperpage=20&sortby=date Test Reliability minutes] - search of the Silver Email Archive for minutes in 2021
+
+* [https://www.w3.org/WAI/GL/WCAG3/minutes/?group_id=wcag3-test-reliability Minutes for the Test Reliability sub-group]
+* [https://www.w3.org/Search/Mail/Public/advanced_search?keywords=Reliability&hdr-1-name=subject&hdr-1-query=&hdr-2-name=from&hdr-2-query=&hdr-3-name=message-id&hdr-3-query=&period_month=&period_year=2021&index-grp=Public__FULL&index-type=t&type-index=public-silver&resultsperpage=20&sortby=date Test Reliability minutes] - search of the Silver Email Archive for minutes in 2021
 
 == Issues and Comments ==
 * [https://github.com/w3c/silver/issues/509 509] Conformance Testing is difficult to carry out in reliably and in a reproducible manner
