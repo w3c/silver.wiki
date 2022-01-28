@@ -13,6 +13,8 @@ Every other Wednesday at 12 Eastern (email Rachael for invitation [mailto:rmontg
 
 == Minutes == 
 
+* [https://www.w3.org/WAI/GL/WCAG3/minutes/?group_id=wcag3-scoping Minutes for Scoping sub-group]
+
 == Issues and Comments ==
 [https://github.com/w3c/silver/milestone/12 Scoping Milestone]
 
