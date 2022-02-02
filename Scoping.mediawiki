@@ -10,10 +10,12 @@ Every other Wednesday at 12 Eastern (email Rachael for invitation [mailto:rmontg
 
 ----
 == Current Work ==
+* [https://docs.google.com/document/d/1B6mCxY0tQ-TfYoOeLVpoI23Xf9EYV5xkKG5KwTcyXaE/edit Initial Conversation about Scoping]
 
 == Minutes == 
 
 * [https://www.w3.org/WAI/GL/WCAG3/minutes/?group_id=wcag3-scoping Minutes for Scoping sub-group]
+* [https://www.w3.org/2022/01/25-ag-minutes.html#item01 Minutes from 25 January]
 
 == Issues and Comments ==
 [https://github.com/w3c/silver/milestone/12 Scoping Milestone]
@@ -23,9 +25,12 @@ Every other Wednesday at 12 Eastern (email Rachael for invitation [mailto:rmontg
 == Key Decisions Agreed On with Date == 
 
 == Working Document History ==
-* [https://docs.google.com/document/d/1B6mCxY0tQ-TfYoOeLVpoI23Xf9EYV5xkKG5KwTcyXaE/edit Initial Scoping Conversation]
+* [https://docs.google.com/document/d/1u36GPGOojvUOLrt8F0b4imgcVIB-lUgdLabZrbiJckM/edit# Working Notes Document]
+* [https://docs.google.com/presentation/d/1xi6yp4eXSlhIONFVeCqiq7jVbif8yP1w/edit#slide=id.p3 Scoping Conformance Presentation]
+
 
 == Participants ==
 * Mike Gower
 * Shawn Lauriat
 * Rachael Bradley Montgomery
+* Shadi Abou-Zahra
