@@ -36,6 +36,7 @@ TBD
 
 == Participants ==
 * John Foliot (lead)
+* Juanita George (lead)
 * Gregg Vanderheiden
 * Jake Abma
 * Jeanne Spellman
