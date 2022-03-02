@@ -22,7 +22,8 @@ Every other Wednesday at 12 Eastern (email Rachael for invitation [mailto:rmontg
 
 == Referenced Research ==
 
-== Key Decisions Agreed On with Date == 
+== Key Decisions Agreed On with Date ==
+* [https://www.w3.org/2022/03/01-ag-minutes#r01 Group agrees to explore this direction, working on the next steps from the presentation] 
 
 == Working Document History ==
 * [https://docs.google.com/document/d/1u36GPGOojvUOLrt8F0b4imgcVIB-lUgdLabZrbiJckM/edit# Working Notes Document]
