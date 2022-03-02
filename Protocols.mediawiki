@@ -30,7 +30,7 @@ TBD
 * '''Decision:''' Accountability mechanisms are necessary. 7 January 2022 Subgroup?
 * '''Decision:''' For measurement, accountability mechanism of protocols corresponds to measurement mechanism of outcome statement. 7 January 2022 Subgroup?
 * '''Undecided:''' Accountability of protocols has same visibility as conformance statement, or is part of conformance claim. 7 January 2022 Subgroup?
-* [https://www.w3.org/2022/03/01-ag-minutes#r01 Group agrees to explore this direction, working on the next steps from the presentation] 
+* [https://www.w3.org/2022/03/01-ag-minutes#r01 AG agrees to explore this direction, working on the next steps from the presentation] 
 
 == Working Document History ==
 * [https://www.w3.org/WAI/GL/task-forces/silver/wiki/Protocols Archive work on the Silver wiki]
