@@ -10,6 +10,7 @@ Friday at 9:00am US Eastern Time [https://www.w3.org/events/meetings/3c845aec-da
 
 ----
 == Current Work ==
+* [https://docs.google.com/document/d/1gT2DV8x5Y_m_j3TwoM8VaIMRmS5biAyGUTgJLtMDW64/edit# Thought Exercise]
 * [https://www.w3.org/WAI/GL/task-forces/silver/wiki/Protocols/Protocols_Proposal_2022-01 Protocols Proposal 2022-01] (MC)
 * [https://docs.google.com/document/d/1JK1UMfSDh0-dVEDuj5xswRU4XwlP50iuTSz8l1VFf-A/ Proposal to get started with Protocols]
 * [https://jamboard.google.com/d/1U17jOitr4CyCrmaQtv6KU93thhHLzSVQAHUqb9HUDeE/ Protocols Jamboard for brainstorming]
