@@ -2,17 +2,20 @@
 == Basic Information ==
 Primary Point of Contact: Name [mailto:email@address] and Accessibility Guidelines Working Group Planning [mailto:group-ag-plan@w3.org]
 
-Assigned to: [subgroup-uri Subgroup name] 
+Assigned to: [https://www.w3.org/WAI/GL/task-forces/silver/wiki/Guideline_Placeholders#Schedule Placeholder] 
 
 
-IRC channel: [https://irc.w3.org/ irc.w3.org] channel: #wcag3-(subgroup) 
+IRC channel: [https://irc.w3.org/ irc.w3.org] channel: #wcag3-placeholder
 
-Call Day and Time [link to page showing call times but with protected join details Call Information] 
+Call Day and Time - Ad Hoc 
 
 ----
 == Current Work ==
+[https://www.w3.org/WAI/GL/task-forces/silver/wiki/Guideline_Placeholders#Schedule Wiki Page]
 
 == Minutes == 
+
+
 
 == Issues and Comments ==
 [https://github.com/w3c/silver/milestone/(topic number) Issues relating to (Topic)]
