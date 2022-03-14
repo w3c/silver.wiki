@@ -53,7 +53,7 @@ All documentation is organized the same way:
 
 == Content Creation and Migration ==
 ''' [https://github.com/w3c/silver/projects/10 Content Creation and Migration Github Project]''' - Information pages for each of the following milestones: 
-* Placeholder guidelines
+* [[Placeholder guidelines]]
 * Migration plan Discussion (Needs driven, includes adding missing content)
 * [[ATAG]] (How and when to include this)
 * [[UAAG]] (How and when to include this)
