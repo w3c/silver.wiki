@@ -14,7 +14,7 @@ Call Day and Time - Ad Hoc
 [https://www.w3.org/WAI/GL/task-forces/silver/wiki/Guideline_Placeholders#Schedule Wiki Page]
 
 == Minutes == 
-
+[https://www.w3.org/WAI/GL/WCAG3/minutes/?group_id=wcag3-protocols Minutes]
 
 
 == Issues and Comments ==
