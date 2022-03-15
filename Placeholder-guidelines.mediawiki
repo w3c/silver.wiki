@@ -14,9 +14,9 @@ Call Day and Time - Ad Hoc
 [https://www.w3.org/WAI/GL/task-forces/silver/wiki/Guideline_Placeholders#Schedule Wiki Page]
 
 == Minutes == 
-[https://www.w3.org/WAI/GL/WCAG3/minutes/?group_id=wcag3-protocols Protocols Minutes]
+* [https://www.w3.org/WAI/GL/WCAG3/minutes/?group_id=wcag3-protocols Protocols Minutes]
 
-[https://www.w3.org/WAI/GL/task-forces/silver/wiki/Guideline_Placeholders - info on the 14 March 2022 all-day meeting] - includes links to resources and output 
+* [https://www.w3.org/WAI/GL/task-forces/silver/wiki/Guideline_Placeholders info on the 14 March 2022 all-day meeting] - includes links to resources and output 
 
 
 == Issues and Comments ==
