@@ -1,6 +1,8 @@
 = Protocols =
 == Basic Information ==
-Primary Point of Contact: John Foliot [mailto:john@foliot.ca]
+Point of Contact 1: John Foliot [mailto:john@foliot.ca]
+
+Point of Contact 2: Jaunita George [mailto:jaunita_george@navyfederal.org]
 
 Assigned to: [https://www.w3.org/WAI/GL/task-forces/silver/wiki/Protocols#Meeting_Minutes Protocols Subgroup]
 
