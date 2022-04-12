@@ -10,6 +10,7 @@ Tuesday at 9:00am US Eastern ''' To Do: Find the password-protected call link ''
 
 ----
 == Current Work ==
+* [https://docs.google.com/document/d/1MjmGLfmqcfLgauqg0C3dRZG6KYT2dy5BQ69sz4xet6Q/ Method: HTML lang attribute] an example of a method developed using the Reliable Outcome & Method process
 * [https://docs.google.com/document/d/1l8iM8QSfzSkeRwJ6X9iArakrlYRc7oPKVfg1GxvCJ6Y/ Revised Template for Methods] - Approved by [https://lists.w3.org/Archives/Public/w3c-wai-gl/2021JulSep/0064.html AGWG Call For Consensus on 3 August 2021]
 * An example of the revised structure is at: [https://raw.githack.com/w3c/silver/ACT_Method_proposal/methods/decorative-images/index.html Decorative Images] 
 
