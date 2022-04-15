@@ -30,8 +30,8 @@ TBD
 
 == Key Decisions Agreed On with Date == 
 * '''Decision:''' There are two views about how Protocols can be used (4/15):
-      1.	Protocols can evaluate guidance where the outcomes cannot be measured, such as evaluating whether a process has been followed.
-      2.	Protocols are above or beyond any type of conformance, aka “extra credit”
+   1.	Protocols can evaluate guidance where the outcomes cannot be measured, such as evaluating whether a process has been followed.
+   2.	Protocols are above or beyond any type of conformance, aka “extra credit”
 * '''Decision:''' Work will continue on both areas of consensus. (4/15)
 * '''Decision:''' Meetings will alternate between 8am and 12pm EST. (4/15)
 * '''Decision:''' Table discussion of splitting discussion during meetings until we have mechanics worked out but can split the time to both theories next week to keep discussion and work moving. (4/15)
