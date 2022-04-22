@@ -43,6 +43,9 @@ TBD
 
 == Working Document History ==
 * [https://www.w3.org/WAI/GL/task-forces/silver/wiki/Protocols Archive work on the Silver wiki]
+* Team Conversations
+** [https://docs.google.com/document/d/1W_5H0MCoKzGaD9XCxgzdqZ-1TiVCXHVipE_vNnG2DOQ/ Evaluating Procedures]
+** Points for Protocol
 
 == Participants ==
 * John Foliot (lead)
