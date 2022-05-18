@@ -1,5 +1,3 @@
-# Chairing approach to Foundational Topics
-
 ## References
 * [Foundational Work](https://github.com/w3c/silver/wiki#user-content-foundational_work)
 * [WCAG 3 Process](https://www.w3.org/WAI/GL/wiki/AG_process)
