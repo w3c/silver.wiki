@@ -58,6 +58,7 @@ All documentation is organized the same way:
 * [[ATAG]] (How and when to include this)
 * [[UAAG]] (How and when to include this)
 * [[Writing Process]]
+* [[Tagging]]
 
 == Guidelines ==
 ''' [https://github.com/w3c/silver/projects/9 Guidelines Github Project]''' - Information pages for each of the following milestones: 
