@@ -13,3 +13,8 @@
 3. Timebox activity
  * Group must report progress back in 2 weeks
  * Bring initial proposal(s) back in 1 month or group reforms
+
+## Document Technical Structure
+ * Set up folder structure with markdown files
+ * Yml files for metadata and relationships
+ * 1 file per view
