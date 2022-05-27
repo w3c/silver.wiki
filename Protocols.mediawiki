@@ -12,6 +12,7 @@ Fridays alternating between 8:00am and 12:00pm US Eastern Time [https://www.w3.o
 
 ----
 == Current Work ==
+* [https://docs.google.com/document/d/1gQ8k6Dkaxnl9fSY3hTbRzTGgdr-FTdlO5fmU5wPSI5E/ Comparison of Proposals]
 * [https://docs.google.com/document/d/1UgoMz3OPyoEVLbU4uCU5F5K6aEM7E1rii6oCaWqQy50/ Points for Protocols proposal]
 * [https://docs.google.com/document/d/1W_5H0MCoKzGaD9XCxgzdqZ-1TiVCXHVipE_vNnG2DOQ/ Evaluating Procedures proposal]
 * [https://docs.google.com/document/d/1gT2DV8x5Y_m_j3TwoM8VaIMRmS5biAyGUTgJLtMDW64/edit# Thought Exercise]
