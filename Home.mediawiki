@@ -3,7 +3,7 @@
 This wiki provides project planning milestones for the W3C Accessibility Guidelines (WCAG) 3.0.  
 
 == Documents ==
-* [https://www.w3.org/WAI/GL/wiki/AG_process WCAG 3.0 Process] - decision policy for approving and publishing parts of WCAG3
+* [https://www.w3.org/WAI/GL/wiki/Maturity_Labeling_Process WCAG 3.0 Maturity Labelling Process] - decision policy for approving and publishing parts of WCAG3
 * [https://docs.google.com/spreadsheets/d/1yzR1H0SnNFRELGchb_BJr4Necsrj6xVjDF1n7Tc0kTc/edit#gid=1414406908 WCAG 3.0 Schedule]  - spreadsheet of the milestones
 * [https://w3c.github.io/silver/guidelines/ WCAG3 Editors Draft]
 * [https://www.w3.org/TR/wcag-3.0/ WCAG3 Latest Working Draft]
