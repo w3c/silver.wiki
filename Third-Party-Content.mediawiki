@@ -13,7 +13,7 @@ Thursdays at Noon Boston Time (currently 1700Z). Please consult this link to get
 == Current Work ==
 * [https://docs.google.com/document/d/1G9q082IFl4Rj4o07qMx8Y_5oFoDN7Lmx-5i3ViROpD8/ Summary of Use Cases for WCAG 3.0 Conformance]
 * [https://w3c.github.io/silver/use-cases/index.html Use Cases for WCAG 3.0 Conformance] 
-* [https://docs.google.com/document/d/119Gv7cvKPP9TLjEtR1cD1yPyPvtX_lAdAeqfwv3NoOs/ Laws and Policies with an impact on Conformance]
+* [https://docs.google.com/document/d/119Gv7cvKPP9TLjEtR1cD1yPyPvtX_lAdAeqfwv3NoOs/ Policies related to conformance]
 * [https://docs.google.com/document/d/1YgiOg3CZz-LAVxRT0CWUTWHzyVa3UrjqdU4NvoyUZ_8/ Sampling & Reporting]
 * [https://raw.githack.com/w3c/silver/use-cases-apr22-js/use-cases/index.html Moving the Example Scenarios into Github] - temporary link.
 * [https://www.w3.org/WAI/GL/task-forces/silver/wiki/Substantial_Conformance/Example_Scenarios First draft of Use Case (Example Scenarios)]
