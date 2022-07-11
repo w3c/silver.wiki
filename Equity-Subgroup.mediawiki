@@ -11,12 +11,17 @@
 ! Meeting info || TBD
 |}
 
-
 Members:
 * ... (facilitator)
 * ...
 
-
 == Core Questions ==
 
 * How do we improve the equity of the guidance between different disability types, now and in the future, while preserving a reasonable effort bar for conformance?
+
+== Meeting Minutes ==
+
+None, group has not yet met.
+<!-- 
+* Minutes for {date}. Scribe; {name}
+-->
