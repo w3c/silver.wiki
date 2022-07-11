@@ -1,0 +1,22 @@
+{|
+|-
+! Milestone || [https://github.com/w3c/silver/milestone/12 Foundation: Scoping]
+|-
+! Start Date || Not started
+|-
+! End Date || 8 Weeks after start date
+|-
+! Meeting Time || TBD
+|-
+! Meeting info || TBD
+|}
+
+
+Members:
+* ... (facilitator)
+* ...
+
+
+== Core Questions ==
+
+* Can SEO user intents be adapted to better define user process?
