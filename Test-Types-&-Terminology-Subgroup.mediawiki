@@ -11,14 +11,19 @@
 ! Meeting info || TBD
 |}
 
-
 Members:
 * ... (facilitator)
 * ...
-
 
 == Core Questions ==
 
 * How do we increase testability of guidance?
 * How do we provide guidance that depends on certain contexts (e.g., human language, design differences)?
 * If metadata outside the content itself is needed to validate a test, how is that reported?
+
+== Meeting Minutes ==
+
+None, group has not yet met.
+<!-- 
+* Minutes for {date}. Scribe; {name}
+-->
