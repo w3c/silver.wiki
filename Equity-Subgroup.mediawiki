@@ -1,0 +1,22 @@
+{|
+|-
+! Milestone || [https://github.com/w3c/silver/milestone/20 Foundation: Functional Needs]
+|-
+! Start Date || Not started
+|-
+! End Date || 8 Weeks after start date
+|-
+! Meeting Time || TBD
+|-
+! Meeting info || TBD
+|}
+
+
+Members:
+* ... (facilitator)
+* ...
+
+
+== Core Questions ==
+
+* How do we improve the equity of the guidance between different disability types, now and in the future, while preserving a reasonable effort bar for conformance?
