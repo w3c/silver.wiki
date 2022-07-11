@@ -1,0 +1,24 @@
+{|
+|-
+! Milestone || [https://github.com/w3c/silver/milestone/16 Foundation: Test types and terminology]
+|-
+! Start Date || Not started
+|-
+! End Date || 8 Weeks after start date
+|-
+! Meeting Time || TBD
+|-
+! Meeting info || TBD
+|}
+
+
+Members:
+* ... (facilitator)
+* ...
+
+
+== Core Questions ==
+
+* How do we increase testability of guidance?
+* How do we provide guidance that depends on certain contexts (e.g., human language, design differences)?
+* If metadata outside the content itself is needed to validate a test, how is that reported?
