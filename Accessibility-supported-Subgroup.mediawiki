@@ -1,0 +1,23 @@
+{|
+|-
+! Milestone || [https://github.com/w3c/silver/milestone/15 Foundation: Accessibility Supported]
+|-
+! Start Date || July 19, 2022
+|-
+! End Date || September 13, 2022
+|-
+! Meeting Time || TBD
+|-
+! Meeting info || TBD
+|}
+
+
+Members:
+* ... (facilitator)
+* ...
+
+
+== Core Questions ==
+
+* How comprehensive (across language, OS, browser, etc) does support need to be before guidance is not needed?
+* How do we write the standards so that as coverage increases or when coverage is universal within a closed ecosystem, the user agent and AT support can be claimed as conforming even if the author did nothing?
