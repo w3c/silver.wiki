@@ -20,3 +20,10 @@ Members:
 == Core Questions ==
 
 * Can SEO user intents be adapted to better define user process?
+
+== Meeting Minutes ==
+
+None, group has not yet met.
+<!-- 
+* Minutes for {date}. Scribe; {name}
+-->
