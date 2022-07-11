@@ -11,11 +11,9 @@
 ! Meeting info || TBD
 |}
 
-
 Members:
 * ... (facilitator)
 * ...
-
 
 == Core Questions ==
 
@@ -25,3 +23,10 @@ Members:
 * How do we avoid requiring pages pass 100% of the tests but still ensure accessibility?
 * How do we improve the equity of the guidance between different disability types, now and in the future, while preserving a reasonable effort bar for conformance?
 How do we ensure that with issue tolerance, we do not allow conformance with critical / blocking errors?"
+
+== Meeting Minutes ==
+
+None, group has not yet met.
+<!-- 
+* Minutes for {date}. Scribe; {name}
+-->
