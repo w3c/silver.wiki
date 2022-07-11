@@ -1,0 +1,27 @@
+{|
+|-
+! Milestone || [https://github.com/w3c/silver/milestone/25 Scoring: Aggregate]
+|-
+! Start Date || Not started
+|-
+! End Date || 8 Weeks after start date
+|-
+! Meeting Time || TBD
+|-
+! Meeting info || TBD
+|}
+
+
+Members:
+* ... (facilitator)
+* ...
+
+
+== Core Questions ==
+
+* How can we make conformance apply to larger / fast changing web sites and applications?
+* How can we ensure WCAG 3 conformance is achievable for smaller organisations and individuals, without setting the bar too low for larger organisations?
+* How can we ensure WCAG 3 better reflects the "lived experience" of people with disabilities on the web?
+* How do we avoid requiring pages pass 100% of the tests but still ensure accessibility?
+* How do we improve the equity of the guidance between different disability types, now and in the future, while preserving a reasonable effort bar for conformance?
+How do we ensure that with issue tolerance, we do not allow conformance with critical / blocking errors?"
