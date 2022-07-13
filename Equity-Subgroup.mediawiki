@@ -2,18 +2,18 @@
 |-
 ! Milestone || [https://github.com/w3c/silver/milestone/20 Foundation: Functional Needs]
 |-
-! Start Date || Not started
+! Start Date || July 18, 2022
 |-
-! End Date || 8 Weeks after start date
+! End Date || September 5, 2022
 |-
-! Meeting Time || TBD
-|-
-! Meeting info || TBD
+! Meeting Time || Monday, 8 ET
 |}
 
 Members:
-* ... (facilitator)
-* ...
+* Jeanne F Spellman (facilitator)
+* Janina Sajka (facilitator)
+* Michael Cooper
+* Laura Carlson
 
 == Core Questions ==
 
