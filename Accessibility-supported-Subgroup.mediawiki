@@ -2,19 +2,21 @@
 |-
 ! Milestone || [https://github.com/w3c/silver/milestone/15 Foundation: Accessibility Supported]
 |-
-! Start Date || July 5, 2022
+! Start Date || July 18, 2022
 |-
-! End Date || August 30, 2022
+! End Date || September 5, 2022
 |-
-! Meeting Time || TBD
-|-
-! Meeting info || TBD
+! Meeting Time || Tuesday, 8 ET
 |}
 
 
 Members:
-* ... (facilitator)
-* ...
+* Makoto Ueki (facilitator)
+* Laura Miller
+* Bruce Bailey
+* Andrew Kirkpatrick
+* Ben Tiller
+* Poornima
 
 == Core Questions ==
 
