@@ -2,18 +2,21 @@
 |-
 ! Milestone || [https://github.com/w3c/silver/milestone/25 Scoring: Aggregate]
 |-
-! Start Date || Not started
+! Start Date || July 18, 2022
 |-
-! End Date || 8 Weeks after start date
+! End Date || September 5th, 2022
 |-
-! Meeting Time || TBD
+! Meeting Time || Wednesday, 11 ET
 |-
 ! Meeting info || TBD
 |}
 
 Members:
-* ... (facilitator)
-* ...
+* Alastair Campbell (facilitator)
+* Francis Storr
+* Todd Libby
+* Sarah Horton
+* Shawn Thompson
 
 == Core Questions ==
 
