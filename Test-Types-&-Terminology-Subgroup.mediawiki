@@ -21,6 +21,18 @@ Members:
 * How do we provide guidance that depends on certain contexts (e.g., human language, design differences)?
 * If metadata outside the content itself is needed to validate a test, how is that reported?
 
+== Background Reading ==
+
+* [https://w3c.github.io/silver/guidelines/#testing WCAG 3.0, Section 4: Testing]
+* [https://github.com/w3c/silver/milestone/16 Issues on the Foundation: Test types and terminology milestone]
+* [https://docs.google.com/document/d/1W_5H0MCoKzGaD9XCxgzdqZ-1TiVCXHVipE_vNnG2DOQ/ Evaluation Procedures]
+* [https://docs.google.com/document/d/1B6mCxY0tQ-TfYoOeLVpoI23Xf9EYV5xkKG5KwTcyXaE/ Previous efforts of the Scoping subgroup]
+* [https://docs.google.com/document/d/1sugAtqie_x1XqHDZo1Im7ftDNllWeRV_ty4PULeoTV0/ Writing Testable WCAG 3 Outcomes]
+
+== Collaboration ==
+
+A [https://docs.google.com/document/d/1crGP5tfsVj_CTgWsImrLqPHsNvrIH9m5bBVmW7Vt8W4/edit# Google Doc page] is set up for shared collaboration.
+
 == Meeting Minutes ==
 
 None, group has not yet met.
