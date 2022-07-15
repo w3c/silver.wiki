@@ -32,7 +32,7 @@ All documentation is organized the same way:
 * [[Third Party Content]]
 * [[Representative Sampling]]
 * Reporting
-* Accessibility Supported
+* [https://github.com/w3c/silver/wiki/Accessibility-supported-Subgroup Accessibility Supported]
 * Test types and terminology (see scoping and protocols)
 * Alternate Versions
 * Proposal for Maturity Model
