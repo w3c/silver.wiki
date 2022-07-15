@@ -15,6 +15,7 @@ Make sure you are logged in on those pages to see teleconference information det
 
 ----
 == Current Work ==
+* [https://raw.githack.com/w3c/silver/evaluating-procedures-proposal/guidelines/index.html#outcome-implementation-procedures Proposed text Outcome Implementation Procedures for Editor's Draft] - temporary link. If broken, see the main editor's draft. 
 * [https://docs.google.com/presentation/d/1rpayaGqxZ4qguhWWhuLSPPUU6tew3ODZ/edit#slide=id.p1 Proposal Presentation (Both) to AGWG on June 28th]
 * [https://docs.google.com/document/d/1twjaSude_5-1VdpFKPX1Bw_hA09cIvyzeP1h8PowSxo/ Consensus Proposal]
 * [https://docs.google.com/document/d/1gQ8k6Dkaxnl9fSY3hTbRzTGgdr-FTdlO5fmU5wPSI5E/ Comparison of Proposals]
