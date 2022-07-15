@@ -1,0 +1,26 @@
+= Topic Name =
+
+== Basic Information ==
+
+IRC channel: [https://irc.w3.org/ irc.w3.org] channel: #wcag3-equity
+
+Current Subgroup: [https://github.com/w3c/silver/wiki/Equity-Subgroup July 18 - September 5, 2022]
+Previous Subgroups: None
+----
+== Current Work ==
+
+
+== Minutes == 
+* [https://www.w3.org/WAI/GL/WCAG3/minutes/?group_id=wcag3-equity Minutes for Equity Subgroups]
+
+
+== Issues and Comments ==
+[https://github.com/w3c/silver/milestone/20 Equity Issues]
+
+
+
+== Referenced Research ==
+
+== Key Decisions Agreed On with Date == 
+
+== Working Document History ==
