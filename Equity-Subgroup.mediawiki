@@ -1,6 +1,8 @@
 {|
 |-
-! Milestone || [https://github.com/w3c/silver/milestone/20 Foundation: Functional Needs]
+! Milestone || [https://github.com/w3c/silver/milestone/20 Equity Main Page]
+|-
+! Issues || [https://github.com/w3c/silver/milestone/20 Foundation: Equity]
 |-
 ! Start Date || July 18, 2022
 |-
