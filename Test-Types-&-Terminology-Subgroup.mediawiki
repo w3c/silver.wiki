@@ -1,6 +1,8 @@
 {|
 |-
-! Milestone || [https://github.com/w3c/silver/milestone/16 Foundation: Test types and terminology]
+! Milestone || [https://github.com/w3c/silver/wiki/Test-types-and-terminology Test Types and Terminology Main Page]
+|-
+! Issues || [https://github.com/w3c/silver/milestone/16 Foundation: Test types and terminology]
 |-
 ! Start Date || July 18, 2022
 |-
