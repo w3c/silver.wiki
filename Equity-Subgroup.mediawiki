@@ -1,6 +1,6 @@
 {|
 |-
-! Milestone || [https://github.com/w3c/silver/milestone/20 Equity Main Page]
+! Milestone || [https://github.com/w3c/silver/wiki/Equity Equity Main Page]
 |-
 ! Issues || [https://github.com/w3c/silver/milestone/20 Foundation: Equity]
 |-
