@@ -11,7 +11,7 @@ Previous Subgroups: [[Protocols]]
 
 == Minutes == 
 * [https://www.w3.org/WAI/GL/WCAG3/minutes/?group_id=wcag3-test Minutes for Test types and temrinology]
-* Historic [https://www.w3.org/WAI/GL/WCAG3/minutes/?group_id=wcag3-test Minutes for protocols subgroup]
+* Historic [https://www.w3.org/WAI/GL/WCAG3/minutes/?group_id=wcag3-protocols Minutes for protocols subgroup]
 
 == Issues and Comments ==
 [https://github.com/w3c/silver/milestone/15 Test types and terminology issues]
