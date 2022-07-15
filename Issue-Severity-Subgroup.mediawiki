@@ -1,6 +1,8 @@
 {|
 |-
-! Milestone || [https://github.com/w3c/silver/milestone/25 Scoring: Aggregate]
+! Milestone || [https://github.com/w3c/silver/wiki/Scoring-in-Aggregate Scoring in Aggregate Main Page]
+|-
+! Issues || [https://github.com/w3c/silver/milestone/25 Scoring: Aggregate]
 |-
 ! Start Date || July 18, 2022
 |-
