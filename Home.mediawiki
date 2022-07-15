@@ -22,22 +22,28 @@ All documentation is organized the same way:
 
 == Foundational Work ==
 ''' [https://github.com/w3c/silver/projects/7 Foundational Work Github Project]''' - Information pages for each of the following milestones: 
+* [[Accessibility Supported]]
+* [[Alternate Versions]]
+* [[ATAG]] (How and when to include this)
+* [[Continued Improvement]]
 * [[Requirements]]
-* Structure and terminology
+* [[Structure and terminology]]
 * [[Rework Methods]]
 * [[Reduce ambiguity in Outcomes]] (new template, definition, measure, interrater reliability)
 * Define Conformance
+* Policy Updake
 * [[Protocols]]
 * [[Scoping]] Paths/Tasks/Workflows/Components/Views
 * [[Third Party Content]]
+* [[UAAG]] (How and when to include this)
 * [[Representative Sampling]]
 * Reporting
-* [https://github.com/w3c/silver/wiki/Accessibility-supported-Subgroup Accessibility Supported]
+
 * Test types and terminology (see scoping and protocols)
-* Alternate Versions
+
 * Proposal for Maturity Model
 * Metrics for validating the scoring proposals and developing test data
-* Conformance Levels
+
 * Functional Needs
 * Transition Plan
 * Holistic cost of WCAG 3 approach
@@ -55,8 +61,6 @@ All documentation is organized the same way:
 ''' [https://github.com/w3c/silver/projects/10 Content Creation and Migration Github Project]''' - Information pages for each of the following milestones: 
 * [[Placeholder guidelines]]
 * Migration plan Discussion (Needs driven, includes adding missing content)
-* [[ATAG]] (How and when to include this)
-* [[UAAG]] (How and when to include this)
 * [[Writing Process]]
 * [[Tagging]]
 
