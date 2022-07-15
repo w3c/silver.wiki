@@ -16,7 +16,7 @@ Members:
 * Bruce Bailey
 * Andrew Kirkpatrick
 * Ben Tiller
-* Poornima
+* Poornima Badhan Subramanian
 
 == Core Questions ==
 
