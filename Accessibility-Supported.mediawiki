@@ -15,7 +15,7 @@ Previous Subgroups: None
 
 
 == Issues and Comments ==
-[https://github.com/w3c/silver/milestone/29 ATAG Issues]
+[https://github.com/w3c/silver/milestone/15 Accessibilty Supported Issues]
 
 
 
