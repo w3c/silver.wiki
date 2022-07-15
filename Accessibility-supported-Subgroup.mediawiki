@@ -1,6 +1,8 @@
 {|
 |-
-! Milestone || [https://github.com/w3c/silver/milestone/15 Foundation: Accessibility Supported]
+! Milestone || [https://github.com/w3c/silver/wiki/Accessibility-Supported Accessibility Supported Main Page]
+|-
+! Issues || [https://github.com/w3c/silver/milestone/15 Foundation: Accessibility Supported]
 |-
 ! Start Date || July 18, 2022
 |-
