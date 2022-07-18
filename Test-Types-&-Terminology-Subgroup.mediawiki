@@ -9,6 +9,8 @@
 ! End Date || September 5, 2022
 |-
 ! Meeting Time || Monday, 8 ET
+|-
+! IRC || #silver-test-types
 |}
 
 Members:
