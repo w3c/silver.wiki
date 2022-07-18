@@ -10,7 +10,7 @@
 |-
 ! Meeting Time || Monday, 8 ET
 |-
-! IRC || #silver-test-types
+! IRC || silver-test-types
 |}
 
 Members:
