@@ -15,10 +15,11 @@
 
 Members:
 * Alastair Campbell (facilitator)
-* Francis Storr
+* Francis Storr (facilitator)
 * Todd Libby
 * Sarah Horton
 * Shawn Thompson
+* Shadi Abou-Zahra
 
 == Core Questions ==
 
