@@ -20,10 +20,38 @@ Members:
 == Core Questions ==
 
 * How do we improve the equity of the guidance between different disability types, now and in the future, while preserving a reasonable effort bar for conformance?
+== Goals ==
+# Define equity
+#* Tempting to set percentages, but can’t be  too formulaic
+#* May be contextual - needs may be different in different kinds of sites
+#* Need to consider language equity as well - we can’t write for every language  so people have to write their own outcomes
+#* Inclusion in writing standards
+#* Nothing About Us Without Us
+#* Equity is different from equal
+# How to evaluate the level of equity supported by the guidelines
+#* Conformance model enabling / restricting equity
+#* Set of defined outcomes
+#* Use or not of protocols
+# Identify the Challenges to equity
+#* Testability of guidelines
+#* Addressing situations where we have less expertise / lived experience
+#* Large set of contexts in which guidelines would be used
+#* Technology limitations
+#* Effort level to meet outcomes
+# Where the challenges are raised and might be addressed
+#* In conformance
+#* In outcomes
+#* In what others write as outcomes
+# Structural ability to address issues raised on guidelines equity in a reasonable time frame
+#* When people point out needed guidance, shouldn’t take 20 years for a new version to address it
+#* Some issues belong with functional needs group, around “what is a disability” that we address
+# Look at processes and how to  minimize bias in processes
+#* In the writing process for the guidelines 
+#* In the AGWG decision policy
+#* Inclusion in writing the guidelines
+#* Nothing About Us Without Us
 
 == Meeting Minutes ==
 
-None, group has not yet met.
-<!-- 
-* Minutes for {date}. Scribe; {name}
--->
+* [https://www.w3.org/2022/07/18-wcag3-equity-minutes.html Minutes for 18 July 2022]. Scribe; jeanne
+
