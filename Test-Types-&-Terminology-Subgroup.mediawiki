@@ -39,7 +39,4 @@ A [https://docs.google.com/document/d/1crGP5tfsVj_CTgWsImrLqPHsNvrIH9m5bBVmW7Vt8
 
 == Meeting Minutes ==
 
-None, group has not yet met.
-<!-- 
-* Minutes for {date}. Scribe; {name}
--->
+* [https://lists.w3.org/Archives/Public/w3c-wai-gl/2022JulSep/0075.html Minutes from July 18 2022]
