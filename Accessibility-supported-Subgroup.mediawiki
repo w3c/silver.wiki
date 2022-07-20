@@ -31,11 +31,11 @@ To be finalized at Week 2 meeting on the 26th July.
 
 == Documents ==
 
-* [early DRAFT: "Accessibility Supported" in WCAG 2](https://docs.google.com/document/d/1XxzwsgWZSDh2EDqTag-nYfrqAT3b6Glpu8DGbVpTd9M/)
+* [https://docs.google.com/document/d/1XxzwsgWZSDh2EDqTag-nYfrqAT3b6Glpu8DGbVpTd9M/ early DRAFT: Accessibility Supported in WCAG 2]
 
 == Meeting Minutes ==
 
-* [Minutes for 19th July 2022](https://www.w3.org/2022/07/19-wcag3-supported-minutes.html). Scribe; Bruce Bailey
+* [https://www.w3.org/2022/07/19-wcag3-supported-minutes.html Minutes for 19th July 2022]. Scribe; Bruce Bailey
 <!-- 
 * Minutes for {date}. Scribe; {name}
 -->
