@@ -31,7 +31,7 @@ To be finalized at Week 2 meeting on the 26th July.
 
 == Documents ==
 
-* [(early DRAFT)"Accessibility Supported" in WCAG 2](https://docs.google.com/document/d/1XxzwsgWZSDh2EDqTag-nYfrqAT3b6Glpu8DGbVpTd9M/)
+* [early DRAFT: "Accessibility Supported" in WCAG 2](https://docs.google.com/document/d/1XxzwsgWZSDh2EDqTag-nYfrqAT3b6Glpu8DGbVpTd9M/)
 
 == Meeting Minutes ==
 
