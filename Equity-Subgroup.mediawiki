@@ -31,6 +31,7 @@ Members:
 # Look at processes and how to  minimize bias in processes
 
 == Documents ==
+* [[Equity-Framework]]
 * [https://github.com/w3c/silver/wiki/Equity-Subgroup Wiki page]
 * [https://docs.google.com/document/d/1esfSksGbTYTwdk0QI3fR5wsd7_9Boa9Gkv5dY-rj7pM/ Agenda & notes]
 * [https://docs.google.com/presentation/d/1hm68EMWdL3KT85vy3VoJ_w7f5mWeAwfeON8ZFgghpvY/ Slide Deck of Silver Research and Prototypes]
