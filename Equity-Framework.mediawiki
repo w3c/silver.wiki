@@ -21,6 +21,6 @@ This is the draft document.  It is just a placeholder at the moment.  We will fi
 * Music site that offers audio recordings that aren’t meaningfully captionable
 
 == Known Challenges ==
-
+* Differing needs within the same community. [[Caption Key https://dcmp.org/learn/captioningkey]] notes the following, which will need to be decided upon: "A re-occurring question about captioning is whether captions should be verbatim or edited. Among the advocates for verbatim are organizations of deaf and hard of hearing persons who do not believe that their right for equal access to information and dialogue is served by any deletion or change of words. Supporters of edited captions include parents and teachers who call for the editing of captions on the grounds that the reading rates necessitated by verbatim captions can be so high that captions are almost impossible to follow."
 == Outstanding Questions == 
 
