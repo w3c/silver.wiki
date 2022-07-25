@@ -11,7 +11,7 @@ This is the draft document.  It is just a placeholder at the moment.  We will fi
 * Groups are not “forgotten about” during the development process
 * Awareness of and efforts to resolve issues caused by barriers to participation in the AG, such as culture, language, and time zone.
 * Guidance is not omitted because of measurability concerns, instead we come up with realistic ways to measure all guidance
-* Equivalent in english is not the same as equal.  = vs ≈  It allows more concepts to be addressed.  Math symbol is called asymptote
+* Equivalent in English is not the same as equal.  = vs ≈  It allows more concepts to be addressed.  Math symbol is called asymptote
 
 
 == Use Cases ==
