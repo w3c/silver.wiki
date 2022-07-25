@@ -5,6 +5,11 @@ This is the draft document.  It is just a placeholder at the moment.  We will fi
 
 == Research and Prototypes ==
 
-== Key Issues ==
+== Definitions ==
+* Disability groups are not differentially disadvantaged by the conformance model, e.g., some groups relegated to AAA or Gold or whatever we call it
+* Usability for a site at a given conformance level is approximately equivalent across disability groups, though not sure how to measure that
+* Groups are not “forgotten about” during the development process
+* Awareness of and efforts to resolve issues caused by barriers to participation in the AG, such as culture, language, and time zone.
+* Guidance is not omitted because of measurability concerns, instead we come up with realistic ways to measure all guidance
 
 == ?? ==
