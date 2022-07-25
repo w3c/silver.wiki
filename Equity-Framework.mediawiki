@@ -12,6 +12,7 @@ This is the draft document.  It is just a placeholder at the moment.  We will fi
 * Awareness of and efforts to resolve issues caused by barriers to participation in the AG, such as culture, language, and time zone.
 * Guidance is not omitted because of measurability concerns, instead we come up with realistic ways to measure all guidance
 * Equivalent in English is not the same as equal.  = vs ≈  It allows more concepts to be addressed.  Math symbol is called asymptote
+* Consider equity not so much as an outcome but as a process a that we consistently engage in to ensure that people with marginalized disabilities are not left out. 
 
 
 == Use Cases ==
