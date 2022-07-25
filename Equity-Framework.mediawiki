@@ -20,3 +20,7 @@ This is the draft document.  It is just a placeholder at the moment.  We will fi
 * A site that teaches ASL being accessible to screen readers. 
 * Music site that offers audio recordings that aren’t meaningfully captionable
 
+== Known Challenges ==
+
+== Outstanding Questions == 
+
