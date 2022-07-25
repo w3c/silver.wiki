@@ -14,4 +14,9 @@ This is the draft document.  It is just a placeholder at the moment.  We will fi
 * Equivalent in english is not the same as equal.  = vs ≈  It allows more concepts to be addressed.  Math symbol is called asymptote
 
 
-== ?? ==
+== Use Cases ==
+* Cognitive and Deaf needs having many of their needs be optional
+* The company being sued by a hearing disability that wants to prioritize hearing
+* A site that teaches ASL being accessible to screen readers. 
+* Music site that offers audio recordings that aren’t meaningfully captionable
+
