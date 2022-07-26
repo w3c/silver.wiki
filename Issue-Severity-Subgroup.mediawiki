@@ -32,7 +32,5 @@ Members:
 
 == Meeting Minutes ==
 
-None, group has not yet met.
-
 * [https://www.w3.org/2022/07/20-wcag3-scoring-minutes.html Minutes for July 20th, 2022]. Scribe: Alastair
 
