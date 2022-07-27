@@ -31,7 +31,7 @@ Members:
 # How do we ensure that with issue tolerance, we do not allow conformance with critical / blocking errors?"
 
 == Working documents ==
-* [https://docs.google.com/spreadsheets/d/1MEdnI4CvrTlq1843MZfWLaIBGmoGXXQPpUOhEY1NgV4/edit#gid=0 Issue Severity Worksheet]
+* [https://docs.google.com/document/d/138l-fn_JuKl_lOX90JhywLbz9BK1KmjlLLyUjkoouyM/edit?usp=sharing Issue Severity Worksheet]
 
 == Meeting Minutes ==
 
