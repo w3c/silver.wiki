@@ -30,6 +30,9 @@ Members:
 # How do we improve the equity of the guidance between different disability types, now and in the future, while preserving a reasonable effort bar for conformance?
 # How do we ensure that with issue tolerance, we do not allow conformance with critical / blocking errors?"
 
+== Working documents ==
+* [https://docs.google.com/spreadsheets/d/1MEdnI4CvrTlq1843MZfWLaIBGmoGXXQPpUOhEY1NgV4/edit#gid=0 Issue Severity Worksheet]
+
 == Meeting Minutes ==
 
 * [https://www.w3.org/2022/07/20-wcag3-scoring-minutes.html Minutes for July 20th, 2022]. Scribe: Alastair
