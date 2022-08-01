@@ -7,7 +7,8 @@ This is the draft document.  It is just a placeholder at the moment.  We will fi
 
 == Definitions ==
 * Disability groups are not differentially disadvantaged by the conformance model, e.g., some groups relegated to AAA or Gold or whatever we call it
-* Usability for a site at a given conformance level is approximately equivalent across disability groups, though not sure how to measure that
+* Usability for a site at a given conformance level is approximately equivalent across disability groups
+** NOTE: not sure how to measure that from a technological point of view
 * Groups are not “forgotten about” during the development process
 * Awareness of and efforts to resolve issues caused by barriers to participation in the AG, such as culture, language, and time zone.
 * Guidance is not omitted because of measurability concerns, instead we come up with realistic ways to measure all guidance
@@ -27,6 +28,9 @@ This is the draft document.  It is just a placeholder at the moment.  We will fi
 == Known Challenges ==
 * Differing needs within the same community. [[Caption Key https://dcmp.org/learn/captioningkey]] notes the following, which will need to be decided upon: "A re-occurring question about captioning is whether captions should be verbatim or edited. Among the advocates for verbatim are organizations of deaf and hard of hearing persons who do not believe that their right for equal access to information and dialogue is served by any deletion or change of words. Supporters of edited captions include parents and teachers who call for the editing of captions on the grounds that the reading rates necessitated by verbatim captions can be so high that captions are almost impossible to follow."
 * Complexity in scoring and the conformance model. Not as easy to score as WCAG2x pass/fail.
+* Usability for a site at a given conformance level is approximately equivalent across disability groups
+** NOTE: not sure how to measure that from a technological point of view.  User Journey project and testing across functional needs could be a path forward. 
+
 
 == Outstanding Questions == 
-
+* Should Equity assist in uptake of WCAG3 by regulators
