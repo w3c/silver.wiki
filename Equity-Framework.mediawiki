@@ -36,6 +36,13 @@ This is the draft document.  It is just a placeholder at the moment.  We will fi
 * Usability for a site at a given conformance level is approximately equivalent across disability groups.
 ** NOTE: not sure how to measure that from a technological point of view.  User Journey project and testing across functional needs could be a path forward. 
 
-
 == Outstanding Questions == 
-* Should Equity assist in uptake of WCAG3 by regulators
+* Should Equity assist in uptake of WCAG3 by regulators?
+* How do we incorporate guidance for functional needs for which we lack expertise in the group?
+* How can we add guidance for technological solutions that don't yet exist? 
+* How do we make WCAG conformance realistically adoptable for various organization types?
+* How do we address circumstances where user groups have conflicting needs? (Again the example of captioning exactly)
+* Could including more functional categories could get a better score and less functional categories would get a poorer score? Would that improve equity or reduce it in practice? 
+* How can we make the usability of the guidelines equitable across user needs (a blind person being able to caption or judge color contrast).  Guidelines should be implementable by people with disabilities.  (A variant of "Nothing About Us Without Us)
+
+
