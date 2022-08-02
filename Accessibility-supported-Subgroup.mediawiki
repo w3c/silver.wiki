@@ -23,7 +23,9 @@ Members:
 == Core Questions ==
 
 * How comprehensive (across language, OS, browser, etc) does support need to be before guidance is not needed?
+** What do we mean by "before guidance is not needed" in the first item? (Question f
 * How do we write the standards so that as coverage increases or when coverage is universal within a closed ecosystem, the user agent and AT support can be claimed as conforming even if the author did nothing?
+** What do we mean by "the user agent and AT support can be claimed as conforming"?
 
 == Goals (DRAFT) ==
 
@@ -39,6 +41,7 @@ Present pros and cons on
 
 * [https://www.w3.org/2022/07/19-wcag3-supported-minutes.html Minutes for 19th July 2022]. Scribe; Bruce Bailey
 * [https://www.w3.org/2022/07/26-wcag3-supported-minutes.html Minutes for 26th July 2022]. Scribe; Makoto Ueki
+* [https://www.w3.org/2022/08/02-wcag3-supported-minutes.html Minutes for 2nd August 2022].  Scribe; Bruce Bailey
 <!-- 
 * Minutes for {date}. Scribe; {name}
 -->
