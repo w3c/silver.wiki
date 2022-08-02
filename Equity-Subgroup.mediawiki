@@ -40,4 +40,5 @@ Members:
 == Meeting Minutes ==
 
 * [https://www.w3.org/2022/07/18-wcag3-equity-minutes.html Minutes for 18 July 2022]. Scribe; jeanne
-
+* [https://www.w3.org/2022/07/25-wcag3-equity-minutes.html Minutes for 25 July 2022]. Scribe; jeanne
+* [https://www.w3.org/2022/08/01-wcag3-equity-minutes.html Minutes for 1 August 2022]. Scribe; jeanne
