@@ -1,9 +1,20 @@
 == 2020 ==
+=== 2020 Conformance Support documents ===
 * [https://www.w3.org/WAI/GL/task-forces/silver/wiki/Conformance_Issues_and_Decisions Conformance Issues and Decisions] - a summary of open questions and decision breaking down all the issues and discussions in one place. 
 * [https://docs.google.com/drawings/d/16OF5F72Sv3B6GvEiAOWPRqwI7WN8nCE-_mNXrJXbYJA/ Diagram of Functional User Needs in the Silver Architecture]
 * [https://docs.google.com/drawings/d/1hYzmiqrvNo_ymuXbtV5P5oKiyKIJRpevkHQ-KDD8l4o/ Diagram of Silver Architecture] showing some proposals for Conformance
 * [https://lists.w3.org/Archives/Public/public-silver/2020Apr/0035.html Walkthrough of task-based testing (email from ShawnL)]
 * [https://docs.google.com/document/d/1LfzTd_8WgTi0IUOOjUCRfRQ7e7__FRcnZow4w7zLlkY/ Scoring Example February 2020] - outdated, but has useful components that could be adapted to testing evolved proposal.
+
+=== 2020 Conformance Proposals ===
+* [https://docs.google.com/document/d/1LfzTd_8WgTi0IUOOjUCRfRQ7e7__FRcnZow4w7zLlkY/ Scoring Example] draft of content requested by AGWG.
+** older [http://docs.google.com/spreadsheets/d/1G0KLv1Nfvy5QWN7t9jPxyE6UEcTHE5A8tKYiDOhuZRY Sample Scoring example] spreadsheet for clear language.  Includes tab with [http://docs.google.com/spreadsheets/d/1G0KLv1Nfvy5QWN7t9jPxyE6UEcTHE5A8tKYiDOhuZRY/edit#gid=1833982643 Draft Adjectival Ratings].  
+* [https://docs.google.com/document/d/1QF5Olq8880_OmP0Eyr7CmFti5O1VIFUXPhguA6DFzlE/ Normative Informative Pros and Cons] - this document explores what sections of WCAG3 could and should be normative or informative.
+* [https://docs.google.com/document/d/1D18qg5pvne94jNvUwvj_Of36E8re6AB4tubdLpmhWOw/edit# Rachael's proposal building adjectival ratings proposal]
+* [https://john.foliot.ca/demos/HeadingsTest1.html Partial scoring of Headings guideline from John Foliot]
+* [https://docs.google.com/document/d/18saMLdtaVlwuVodpZX2-AcIQ8fCvDRxYdZw4VpB2qKo/edit# Proposal to Combine Adjective and Task Completion Scoring]
+* [https://docs.google.com/document/d/15i3eW2USEctoZtWkhTzpzJEm1zRSckgHPM8J4Wo0Wzc/ Edge Cases for Conformance]
+
 === Q2 2020 Proposals ===
 * [https://docs.google.com/presentation/d/1yZLF29X3SoDyn1ph8KSTn5nYCC_P4E6fw1zbrUo35uA/ Merged Conformance Proposal] - from the discussion of the Silver Deep Dive meeting of 11 August 2020
 * [https://docs.google.com/presentation/d/1zUqVZnSKEmQuRpd7aTLvVeI_A-IV0ly3qt3glqqpNBc/ Conformance Proposal - Alternative Approach] (29 July 2020)
@@ -34,6 +45,7 @@ This is so we don't lose them.
 * [https://john.foliot.ca/demos/HeadingsTest1.html Partial scoring of Headings guideline from John Foliot]
 * [https://docs.google.com/document/d/18saMLdtaVlwuVodpZX2-AcIQ8fCvDRxYdZw4VpB2qKo/edit# Proposal to Combine Adjective and Task Completion Scoring]
 * [https://docs.google.com/document/d/15i3eW2USEctoZtWkhTzpzJEm1zRSckgHPM8J4Wo0Wzc/ Edge Cases for Conformance]
+
 == 2019 ==
 * [https://docs.google.com/document/d/1II0MP6l_Xn8GaRhxGSJPIbCto7xTLww3zpSjr6k57g4/ Silver Conformance Issues and Exceptions]
 * [https://docs.google.com/document/d/1PsMDJ4MLmTv8WeIhtFsGj-nJDwJhuzI8ATMAS2UuWa4/edit?ts=5db83f59#heading=h.ywxwuch4lj7t User Scenarios or Use Cases for Silver Conformance] - [working document]
