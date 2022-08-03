@@ -38,7 +38,7 @@ This is so we don't lose them.
 * [https://docs.google.com/document/d/1II0MP6l_Xn8GaRhxGSJPIbCto7xTLww3zpSjr6k57g4/ Silver Conformance Issues and Exceptions]
 * [https://docs.google.com/document/d/1PsMDJ4MLmTv8WeIhtFsGj-nJDwJhuzI8ATMAS2UuWa4/edit?ts=5db83f59#heading=h.ywxwuch4lj7t User Scenarios or Use Cases for Silver Conformance] - [working document]
 * [https://docs.google.com/document/d/1y_HOyuMKltOQoZr0Gk7hMQXi3Jd8Mc5fyr-XkH7kZQY/ Sampling for Large Projects] - a proposal summarizing relevant research
-* [[How to evaluate Conformance Proposals]] - List of tests for conformance model prototype based on the Silver Requirements from (last updated September 2019)
+* [https://www.w3.org/WAI/GL/task-forces/silver/wiki/How_to_evaluate_Conformance_Proposals How to evaluate Conformance Proposals] - List of tests for conformance model prototype based on the Silver Requirements from (last updated September 2019)
 * [https://docs.google.com/document/d/13A8mGMnQujfEVqcw_LmAUYT8DDq_qW0TNcHxmCHd0io/edit#heading=h.4c2v4xktzeh How to evaluate Conformance Proposals (working doc)] - The process to use to evaluate the different Conformance proposals.  It includes the goals for Silver Conformance. 
 * [https://docs.google.com/document/d/1IK83Gfxz01zFWgNtaCWCL0LeBqhu9DudyWp_IwovWc0/edit#heading=h.gbpelxi718we Conformance Example for Images Need Alternative Text] - a snippet of prototype showing how a heuristic walkthrough could be used to evaluate alternative text. 
 * [https://docs.google.com/document/d/1wklZRJAIPzdp2RmRKZcVsyRdXpgFbqFF6i7gzCRqldc/ Silver Conformance Design (May 2019)] gives an overview of the current status of the Conformance Prototype and a list of issues to be resolved. 
@@ -62,6 +62,6 @@ This is so we don't lose them.
 * [https://docs.google.com/document/d/1aBoQ1HDindVnFk_7Ljp-whpK3zAiqAdgJxsgpqsNpgU/edit Conformance: Examples of how Silver Conformance can work] - brainstorming document with a lot of rough edges
 * [https://drive.google.com/open?id=1NlgycSkw_fpdDPHpzhovni6eeMHDCHpCSZCeXt3sm_g Conformance: How to determine the points in the point system] A document experimenting with how Silver could develop the point system in a transparent manner. It takes existing WCAG 2.1 SCs and plays around with different formulas and criteria for weighting the scoring.  It is NOT intended for users to score their product.
 * [https://www.w3.org/2019/01/08-ag-minutes.html#item02 Minutes from AGWG meeting  of 8 January 2019 discussing Silver Conformance]
-* [[Measurement Resources]]
+* [https://www.w3.org/WAI/GL/task-forces/silver/wiki/Measurement_Resources Measurement Resources]
 * [https://drive.google.com/drive/folders/1iUs9gvsOkVVZZNMUYx_yOIb_50oRVN6J Google Drive folder of Conformance-related documents]
 
