@@ -1,4 +1,4 @@
-=== 2020 ===
+== 2020 ==
 * [https://www.w3.org/WAI/GL/task-forces/silver/wiki/Conformance_Issues_and_Decisions Conformance Issues and Decisions] - a summary of open questions and decision breaking down all the issues and discussions in one place. 
 * [https://docs.google.com/drawings/d/16OF5F72Sv3B6GvEiAOWPRqwI7WN8nCE-_mNXrJXbYJA/ Diagram of Functional User Needs in the Silver Architecture]
 * [https://docs.google.com/drawings/d/1hYzmiqrvNo_ymuXbtV5P5oKiyKIJRpevkHQ-KDD8l4o/ Diagram of Silver Architecture] showing some proposals for Conformance
@@ -23,10 +23,10 @@ This is so we don't lose them.
 === WCAG3 Architecture (Jake's) Proposal ===
 * [https://docs.google.com/drawings/d/1EGYo6USlDwB1LAMT2aEIv9vtfJr-kkE1_6ITMwQLe-s/ Overview Flow Chart] - graphic that accompanies the revised Content Migration Process document.  It is currently not described, although we have plans to do that. 
 * [https://docs.google.com/drawings/d/1BvgdjJGvv9mgscTKX4JJrbBCsl4SClKnILfNtd3EHoo/ Conformance in WCAG3 Architecture]
-==== Inaccessible Pages for Testing Purposes ====
+== Inaccessible Pages for Testing Purposes ==
 * [https://raw.githack.com/w3c/silver/TestingPages-May20-js/prototypes/TestingDummyExamples/login.html Login]
 * [https://raw.githack.com/w3c/silver/TestingPages-May20-js/prototypes/TestingDummyExamples/RegistrationForm.html Registration Form]
-=== 2020 Conformance Proposals ===
+== 2020 Conformance Proposals ==
 * [https://docs.google.com/document/d/1LfzTd_8WgTi0IUOOjUCRfRQ7e7__FRcnZow4w7zLlkY/ Scoring Example] draft of content requested by AGWG.
 ** older [http://docs.google.com/spreadsheets/d/1G0KLv1Nfvy5QWN7t9jPxyE6UEcTHE5A8tKYiDOhuZRY Sample Scoring example] spreadsheet for clear language.  Includes tab with [http://docs.google.com/spreadsheets/d/1G0KLv1Nfvy5QWN7t9jPxyE6UEcTHE5A8tKYiDOhuZRY/edit#gid=1833982643 Draft Adjectival Ratings].  
 * [https://docs.google.com/document/d/1QF5Olq8880_OmP0Eyr7CmFti5O1VIFUXPhguA6DFzlE/ Normative Informative Pros and Cons] - this document explores what sections of WCAG3 could and should be normative or informative.
@@ -34,7 +34,7 @@ This is so we don't lose them.
 * [https://john.foliot.ca/demos/HeadingsTest1.html Partial scoring of Headings guideline from John Foliot]
 * [https://docs.google.com/document/d/18saMLdtaVlwuVodpZX2-AcIQ8fCvDRxYdZw4VpB2qKo/edit# Proposal to Combine Adjective and Task Completion Scoring]
 * [https://docs.google.com/document/d/15i3eW2USEctoZtWkhTzpzJEm1zRSckgHPM8J4Wo0Wzc/ Edge Cases for Conformance]
-=== 2019 ===
+== 2019 ==
 * [https://docs.google.com/document/d/1II0MP6l_Xn8GaRhxGSJPIbCto7xTLww3zpSjr6k57g4/ Silver Conformance Issues and Exceptions]
 * [https://docs.google.com/document/d/1PsMDJ4MLmTv8WeIhtFsGj-nJDwJhuzI8ATMAS2UuWa4/edit?ts=5db83f59#heading=h.ywxwuch4lj7t User Scenarios or Use Cases for Silver Conformance] - [working document]
 * [https://docs.google.com/document/d/1y_HOyuMKltOQoZr0Gk7hMQXi3Jd8Mc5fyr-XkH7kZQY/ Sampling for Large Projects] - a proposal summarizing relevant research
@@ -56,7 +56,7 @@ This is so we don't lose them.
 ** [http://lists.w3.org/Archives/Public/public-silver/2019Jun/0045.html Multiple scoring "currencies"] - email to list
 ** [https://team-usability.de/en/teamu-blog-post/simplified-monitoring.html What could "Simplified Monitoring" of Web Accessibility Directive mean]
 
-=== 2018 ===  
+== 2018 == 
 * [https://docs.google.com/document/d/18JyGF-AK8Qgq7DPyVlDYmxoj6814rORxuCf0l0oSb7U/edit#heading=h.6aa9aegss0ly Methods Prototype] for Language of the Page.  This is a prototype of how a guideline can be designed starting from the user need -> tests -> methods -> guideline.  It uses tests developed by the [https://www.w3.org/community/auto-wcag/ W3C Auto-WCAG Community Group] using test rule standards developed by the [https://www.w3.org/WAI/GL/task-forces/conformance-testing/ Accessibility Conformance Testing Task Force].  
 * [https://w3c.github.io/silver/prototypes/ConformancePrototype/index.html Conformance Proposal] (last updated 10 August)
 * [https://docs.google.com/document/d/1aBoQ1HDindVnFk_7Ljp-whpK3zAiqAdgJxsgpqsNpgU/edit Conformance: Examples of how Silver Conformance can work] - brainstorming document with a lot of rough edges
