@@ -30,8 +30,10 @@ We are looking at definitions of "equity" that are accepted in different areas. 
 * Guidance is not omitted because of measurability concerns, instead we come up with realistic ways to measure all guidance
 ** NOTE: There has been concern how that can fit in a regulatory environment. We may not be able to do all of it, but can help regulators make choices with more guidance. 
 * Equity is more than fairness and justice in the way people are treated. It describes something deeper and more complex. It is about people getting what they need to succeed: access to opportunity, resources, and support, etc.  
-** NOTE: In the past, there has been a resistance to scope broadening of talking about "access to opportunity, resources, and support"
-Draft Definition from Janina:
+** **NOTE:** In the past, there has been a resistance to scope broadening of talking about "access to opportunity, resources, and support"
+* For people with disabilities and other socio-economic characteristics, marginalization becomes even more impactful. Consider Veterans with disabilities on tribal lands, People of Color sexual assault survivors that develop PTSD or TBI.
+
+### Draft Definition from Janina:
 
 Equity is the continual process of providing and enhancing the web technologies people need to succeed
 
