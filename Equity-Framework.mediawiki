@@ -6,30 +6,32 @@ This is the draft document.  It is just a placeholder at the moment.  We will fi
 == Research and Prototypes ==
 
 == Definitions ==
-* Disability groups are not differentially disadvantaged by the conformance model, e.g., some groups relegated to AAA or Gold or whatever we call it
+We are looking at definitions of "equity" that are accepted in different areas. "Equity" and "equal" are similar, but not the same concepts. We want to look at what "equity" means specifically to WCAG2 and WCAG3.  These are some of the ideas we had:  
+* In English, equivalent is not the same as equal.  = vs ≅  It allows more concepts to be addressed.  Math symbol is called “congruent” or “approximately equal”
+** [https://www.merriam-webster.com/words-at-play/equality-vs-equity-difference 'Equity' and 'Equality'] - Merriam-Webster
+** [https://www.aaron-gustafson.com/notebook/equality-vs-equity/ Equality vs. Equity] - Aaron Gustafson
+* Consider equity not so much as an outcome but as a process that we consistently engage in to ensure that people with marginalized disabilities are not left out. 
+* Disability groups are not disadvantaged by the conformance model, e.g., some groups relegated to AAA or Gold or whatever we call it
 * Usability for a site at a given conformance level is approximately equivalent across disability groups
 ** NOTE: not sure how to measure that and added it to the Known Challenges section. 
 * Groups are not “forgotten about” during the development process
 * Awareness of and efforts to resolve issues caused by barriers to participation in the AG, such as culture, language, and time zone.
 * Guidance is not omitted because of measurability concerns, instead we come up with realistic ways to measure all guidance
 ** NOTE: There has been concern how that can fit in a regulatory environment. We may not be able to do all of it, but can help regulators make choices with more guidance. 
-* Equivalent in English is not the same as equal.  = vs ≅  It allows more concepts to be addressed.  Math symbol is called “congruent” or “approximately equal”
-** [https://www.merriam-webster.com/words-at-play/equality-vs-equity-difference 'Equity' and 'Equality'] - Merriam-Webster
-** [https://www.aaron-gustafson.com/notebook/equality-vs-equity/ Equality vs. Equity] - Aaron Gustafson
-* Consider equity not so much as an outcome but as a process that we consistently engage in to ensure that people with marginalized disabilities are not left out. 
 * Equity is more than fairness and justice in the way people are treated. It describes something deeper and more complex. It is about people getting what they need to succeed: access to opportunity, resources, and support, etc.  
 ** NOTE: In the past, there has been a resistance to scope broadening of talking about "access to opportunity, resources, and support"
 
 
 == Use Cases ==
+As we discussed, we wanted to capture some of the edge cases that need to be considered as part of equity.  This is a parking area for the ideas, they are not developed.  
 * Cognitive and Deaf needs having many of their needs be optional
-* The company being sued by a hearing disability that wants to prioritize hearing
+* The company being sued by a person with a hearing disability that wants to prioritize remediation for hearing barriers.
 * A site that teaches ASL being accessible to screen readers. 
-* Music site that offers audio recordings that aren’t meaningfully captionable
+* Music site that offers audio recordings that aren’t meaningfully captionable. 
 
 == Known Challenges ==
 * Because some guidelines are more resource intensive than others, there is a natural tendency to want to remove the most resource intensive guidelines, which decreases equity.  Support for Sign Language, Plain Language, and Good Design are examples of this. 
-* Absent Personalization, technical solutions that support one group make things harder for another group. 
+* Absent Personalization, a known challenge is technical solutions that support one group but make things harder for another group. 
 * How do we incorporate normative guidelines content that we don´t ourselves have expertise on?
 * Differing needs within the same community. [https://dcmp.org/learn/captioningkey Caption Key] notes the following, which will need to be decided upon: "A re-occurring question about captioning is whether captions should be verbatim or edited. Among the advocates for verbatim are organizations of deaf and hard of hearing persons who do not believe that their right for equal access to information and dialogue is served by any deletion or change of words. Supporters of edited captions include parents and teachers who call for the editing of captions on the grounds that the reading rates necessitated by verbatim captions can be so high that captions are almost impossible to follow."
 ** Comprehension is more important for understandable for what remains available over time.  
