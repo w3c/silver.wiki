@@ -15,11 +15,12 @@ We are looking at definitions of "equity" that are accepted in different areas. 
 * In English, equivalent is not the same as equal.  = vs ≅  It allows more concepts to be addressed.  Math symbol is called “congruent” or “approximately equal”
 ** [https://www.merriam-webster.com/words-at-play/equality-vs-equity-difference 'Equity' and 'Equality'] - Merriam-Webster
 ** [https://www.aaron-gustafson.com/notebook/equality-vs-equity/ Equality vs. Equity] - Aaron Gustafson
-** 2017 graphic from Robert J. Wood on Health Equity
-![Equality versus Equity graphic of people with different characteristics receive the same bike in Equality, whereas in Equity each person receives a bike they can use](https://user-images.githubusercontent.com/57469/183420612-07c8efb7-e293-46e4-b5b2-e3c93274ca55.png)
 ** "Equality is equal access, while 'equity' is equal outcomes." - Antoinette Carroll, Creative Reaction Lab [https://crxlab.org] Founder 
-** [https://designjustice.org/read-the-principles 10 Principles of Design Justice]
+** [10 Principles of Design Justice](https://designjustice.org/read-the-principles) originating from Sasha Costanza-Chock author of [Design Justice](https://design-justice.pubpub.org)
+** 2017 graphic from Robert J. Wood on Health Equity 
+![Equality versus Equity graphic of people with different characteristics (tall, short, wheelchair user) receiving bikes. In Equality all get the same bike and the short person can't reach the pedals, tall person is scrunched, and wheelchair user can't use. In Equity they all get a bike they can use.](https://user-images.githubusercontent.com/57469/183420612-07c8efb7-e293-46e4-b5b2-e3c93274ca55.png)
 
+* Related: In the U.S. there is a new [Digital Equity Act](https://www.digitalequityact.org) to address the digital divide in the U.S.
 * Consider equity not so much as an outcome but as a process that we consistently engage in to ensure that people with marginalized disabilities are not left out. It is a lens and filter. 
 * Disability groups are not disadvantaged by the conformance model, e.g., some groups relegated to AAA or Gold or whatever we call it
 * Usability for a site at a given conformance level is approximately equivalent across disability groups
