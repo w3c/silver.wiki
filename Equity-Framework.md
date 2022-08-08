@@ -21,7 +21,7 @@ We are looking at definitions of "equity" that are accepted in different areas. 
 ![Equality versus Equity graphic showing four people receiving bikes. Under Equality all get the same bike, even though the tall person is too scrunched too ride, the short person can't reach the pedals, and the wheelchair user can't use the bike at all. Under Equity, each gets a bike they can use.](https://www.rwjf.org/en/library/infographics/visualizing-health-equity/_jcr_content/infographics/infographics.infographic.img.jpg/1503346670255.jpg)
 
 * **Related:** In the U.S. there is a new [Digital Equity Act](https://www.digitalequityact.org) to address the digital divide in the U.S.
-* Consider equity not so much as an outcome but as a process that we consistently engage in to ensure that people with marginalized disabilities are not left out. It is a lens and filter. 
+* Consider equity not so much as an outcome but as a process that we consistently engage in to ensure that people with disabilities are not marginalized and left out. It is a lens and filter. 
 * Disability groups are not disadvantaged by the conformance model, e.g., some groups relegated to AAA or Gold or whatever we call it
 * Usability for a site at a given conformance level is approximately equivalent across disability groups
 ** NOTE: not sure how to measure that and added it to the Known Challenges section. 
