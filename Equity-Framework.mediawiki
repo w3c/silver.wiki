@@ -6,6 +6,8 @@ This is the draft document.  It is just a placeholder at the moment.  We will fi
 == Research and Prototypes ==
 * [https://docs.google.com/presentation/d/1hm68EMWdL3KT85vy3VoJ_w7f5mWeAwfeON8ZFgghpvY/ Improving Equity Research Summary] slide deck summarizing the research and prototypes as of Q3 2022
 * Meaningful Involvement research and proposals
+* Maturity Model
+* Evaluating Procedures proposal is a way of addressing equity
 
 == Definitions ==
 We are looking at definitions of "equity" that are accepted in different areas. "Equity" and "equal" are similar, but not the same concepts. We want to look at what "equity" means specifically to WCAG2 and WCAG3.  These are some of the ideas we had:  
