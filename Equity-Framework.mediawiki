@@ -4,7 +4,7 @@ Return to [[Equity Subgroup]]
 This is the draft document.  It is just a placeholder at the moment.  We will figure out an outline and where we are going with it.  
 
 == Research and Prototypes ==
-* [https://docs.google.com/presentation/d/1hm68EMWdL3KT85vy3VoJ_w7f5mWeAwfeON8ZFgghpvY/ Improving Equity Research Summary] slide deck summarizing the research and prototypes as of Q3 2022]
+* [https://docs.google.com/presentation/d/1hm68EMWdL3KT85vy3VoJ_w7f5mWeAwfeON8ZFgghpvY/ Improving Equity Research Summary] slide deck summarizing the research and prototypes as of Q3 2022
 
 == Definitions ==
 We are looking at definitions of "equity" that are accepted in different areas. "Equity" and "equal" are similar, but not the same concepts. We want to look at what "equity" means specifically to WCAG2 and WCAG3.  These are some of the ideas we had:  
