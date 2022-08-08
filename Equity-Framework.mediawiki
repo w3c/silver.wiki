@@ -8,6 +8,7 @@ This is the draft document.  It is just a placeholder at the moment.  We will fi
 * Meaningful Involvement research and proposals
 * Maturity Model
 * Evaluating Procedures proposal is a way of addressing equity
+* [https://designjustice.org/read-the-principles 10 Principles of Design Justice]
 
 == Definitions ==
 We are looking at definitions of "equity" that are accepted in different areas. "Equity" and "equal" are similar, but not the same concepts. We want to look at what "equity" means specifically to WCAG2 and WCAG3.  These are some of the ideas we had:  
@@ -17,7 +18,7 @@ We are looking at definitions of "equity" that are accepted in different areas. 
 ** 2017 graphic from Robert J. Wood on Health Equity
 ![Equality versus Equity graphic of people with different characteristics receive the same bike in Equality, whereas in Equity each person receives a bike they can use](https://user-images.githubusercontent.com/57469/183420612-07c8efb7-e293-46e4-b5b2-e3c93274ca55.png)
 ** "Equality is equal access, while 'equity' is equal outcomes." - Antoinette Carroll, Creative Reaction Lab [https://crxlab.org] Founder 
-** Design Justice https://designjustice.org
+** [https://designjustice.org/read-the-principles 10 Principles of Design Justice]
 
 * Consider equity not so much as an outcome but as a process that we consistently engage in to ensure that people with marginalized disabilities are not left out. It is a lens and filter. 
 * Disability groups are not disadvantaged by the conformance model, e.g., some groups relegated to AAA or Gold or whatever we call it
