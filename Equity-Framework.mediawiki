@@ -30,7 +30,11 @@ We are looking at definitions of "equity" that are accepted in different areas. 
 ** NOTE: There has been concern how that can fit in a regulatory environment. We may not be able to do all of it, but can help regulators make choices with more guidance. 
 * Equity is more than fairness and justice in the way people are treated. It describes something deeper and more complex. It is about people getting what they need to succeed: access to opportunity, resources, and support, etc.  
 ** NOTE: In the past, there has been a resistance to scope broadening of talking about "access to opportunity, resources, and support"
+Draft Definition from Janina:
 
+Equity is the continual process of providing and enhancing the web technologies people need to succeed
+
+It is not requiring all content providers to implement every known accessibility markup, because some of these will be edge cases inappropriate to certain user groups. It does require that basic functional needs will be met so that any user with average web skills can interact successfully with content. Also, it requires that any user requiring additional content for those edge cases will have a clear mechanism to obtain that additional markup in a timely manner.
 
 == Use Cases ==
 As we discussed, we wanted to capture some of the edge cases that need to be considered as part of equity.  This is a parking area for the ideas, they are not developed.  
