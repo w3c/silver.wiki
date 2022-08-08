@@ -17,8 +17,8 @@ We are looking at definitions of "equity" that are accepted in different areas. 
 ** [https://www.aaron-gustafson.com/notebook/equality-vs-equity/ Equality vs. Equity] - Aaron Gustafson
 ** "Equality is equal access, while 'equity' is equal outcomes." - Antoinette Carroll, Creative Reaction Lab [https://crxlab.org] Founder 
 ** [10 Principles of Design Justice](https://designjustice.org/read-the-principles) originating from Sasha Costanza-Chock author of [Design Justice](https://design-justice.pubpub.org)
-** 2017 graphic from Robert J. Wood on Health Equity 
-![Equality versus Equity graphic of people with different characteristics (tall, short, wheelchair user) receiving bikes. In Equality all get the same bike and the short person can't reach the pedals, tall person is scrunched, and wheelchair user can't use. In Equity they all get a bike they can use.](https://user-images.githubusercontent.com/57469/183420612-07c8efb7-e293-46e4-b5b2-e3c93274ca55.png)
+** [2017 graphic from Robert J. Wood on Health Equity](https://www.rwjf.org/en/library/infographics/visualizing-health-equity.html)
+![Equality versus Equity graphic showing four people receiving bikes. Under Equality all get the same bike, even though the tall person is too scrunched too ride, the short person can't reach the pedals, and the wheelchair user can't use the bike at all. Under Equity, each gets a bike they can use.](https://www.rwjf.org/en/library/infographics/visualizing-health-equity/_jcr_content/infographics/infographics.infographic.img.jpg/1503346670255.jpg)
 
 * Related: In the U.S. there is a new [Digital Equity Act](https://www.digitalequityact.org) to address the digital divide in the U.S.
 * Consider equity not so much as an outcome but as a process that we consistently engage in to ensure that people with marginalized disabilities are not left out. It is a lens and filter. 
