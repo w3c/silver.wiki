@@ -28,12 +28,12 @@
 * How do we improve the equity of the guidance between different disability types, now and in the future, while preserving a reasonable effort bar for conformance?
 
 ## Goals
-# Define equity
-# How to evaluate the level of equity supported by the guidelines
-# Identify the Challenges to equity
-# Where the challenges are raised and might be addressed
-# Structural ability to address issues raised on guidelines equity in a reasonable time frame
-# Look at processes and how to  minimize bias in processes
+* Define equity
+* How to evaluate the level of equity supported by the guidelines
+* Identify the Challenges to equity
+* Where the challenges are raised and might be addressed
+* Structural ability to address issues raised on guidelines equity in a reasonable time frame
+* Look at processes and how to  minimize bias in processes
 
 ## Documents
 * [[Equity-Framework]]
