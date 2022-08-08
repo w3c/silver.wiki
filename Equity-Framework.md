@@ -1,26 +1,26 @@
-= Equity Framework Draft =
+# Equity Framework Draft
 Return to [[Equity Subgroup]]
 
 This is the draft document.  It is just a placeholder at the moment.  We will figure out an outline and where we are going with it.  
 
-== Research and Prototypes ==
+## Research and Prototypes
 * [https://docs.google.com/presentation/d/1hm68EMWdL3KT85vy3VoJ_w7f5mWeAwfeON8ZFgghpvY/ Improving Equity Research Summary] slide deck summarizing the research and prototypes as of Q3 2022
 * Meaningful Involvement research and proposals
 * Maturity Model
 * Evaluating Procedures proposal is a way of addressing equity
 * [https://designjustice.org/read-the-principles 10 Principles of Design Justice]
 
-== Definitions ==
+## Definitions
 We are looking at definitions of "equity" that are accepted in different areas. "Equity" and "equal" are similar, but not the same concepts. We want to look at what "equity" means specifically to WCAG2 and WCAG3.  These are some of the ideas we had:  
 * In English, equivalent is not the same as equal.  = vs ≅  It allows more concepts to be addressed.  Math symbol is called “congruent” or “approximately equal”
-** [https://www.merriam-webster.com/words-at-play/equality-vs-equity-difference 'Equity' and 'Equality'] - Merriam-Webster
-** [https://www.aaron-gustafson.com/notebook/equality-vs-equity/ Equality vs. Equity] - Aaron Gustafson
-** "Equality is equal access, while 'equity' is equal outcomes." - Antoinette Carroll, Creative Reaction Lab [https://crxlab.org] Founder 
-** [10 Principles of Design Justice](https://designjustice.org/read-the-principles) originating from Sasha Costanza-Chock author of [Design Justice](https://design-justice.pubpub.org)
-** [2017 graphic from Robert J. Wood on Health Equity](https://www.rwjf.org/en/library/infographics/visualizing-health-equity.html)
+* [https://www.merriam-webster.com/words-at-play/equality-vs-equity-difference 'Equity' and 'Equality'] - Merriam-Webster
+* [https://www.aaron-gustafson.com/notebook/equality-vs-equity/ Equality vs. Equity] - Aaron Gustafson
+* "Equality is equal access, while 'equity' is equal outcomes." - Antoinette Carroll, Creative Reaction Lab [https://crxlab.org] Founder 
+* [10 Principles of Design Justice](https://designjustice.org/read-the-principles) originating from Sasha Costanza-Chock author of [Design Justice](https://design-justice.pubpub.org)
+* [2017 graphic from Robert J. Wood on Health Equity](https://www.rwjf.org/en/library/infographics/visualizing-health-equity.html)
 ![Equality versus Equity graphic showing four people receiving bikes. Under Equality all get the same bike, even though the tall person is too scrunched too ride, the short person can't reach the pedals, and the wheelchair user can't use the bike at all. Under Equity, each gets a bike they can use.](https://www.rwjf.org/en/library/infographics/visualizing-health-equity/_jcr_content/infographics/infographics.infographic.img.jpg/1503346670255.jpg)
 
-* Related: In the U.S. there is a new [Digital Equity Act](https://www.digitalequityact.org) to address the digital divide in the U.S.
+* **Related:** In the U.S. there is a new [Digital Equity Act](https://www.digitalequityact.org) to address the digital divide in the U.S.
 * Consider equity not so much as an outcome but as a process that we consistently engage in to ensure that people with marginalized disabilities are not left out. It is a lens and filter. 
 * Disability groups are not disadvantaged by the conformance model, e.g., some groups relegated to AAA or Gold or whatever we call it
 * Usability for a site at a given conformance level is approximately equivalent across disability groups
@@ -37,14 +37,14 @@ Equity is the continual process of providing and enhancing the web technologies 
 
 It is not requiring all content providers to implement every known accessibility markup, because some of these will be edge cases inappropriate to certain user groups. It does require that basic functional needs will be met so that any user with average web skills can interact successfully with content. Also, it requires that any user requiring additional content for those edge cases will have a clear mechanism to obtain that additional markup in a timely manner.
 
-== Use Cases ==
+## Use Cases
 As we discussed, we wanted to capture some of the edge cases that need to be considered as part of equity.  This is a parking area for the ideas, they are not developed.  
 * Cognitive and Deaf needs having many of their needs be optional
 * The company being sued by a person with a hearing disability that wants to prioritize remediation for hearing barriers.
 * A site that teaches ASL being accessible to screen readers. 
 * Music site that offers audio recordings that aren’t meaningfully captionable. 
 
-== Known Challenges ==
+## Known Challenges
 * Because some guidelines are more resource intensive than others, there is a natural tendency to want to remove the most resource intensive guidelines, which decreases equity.  Support for Sign Language, Plain Language, and Good Design are examples of this. 
 * Absent Personalization, a known challenge is technical solutions that support one group but make things harder for another group. 
 * How do we incorporate normative guidelines content that we don´t ourselves have expertise on?
@@ -55,7 +55,7 @@ As we discussed, we wanted to capture some of the edge cases that need to be con
 * Usability for a site at a given conformance level is approximately equivalent across disability groups.
 ** NOTE: not sure how to measure that from a technological point of view.  User Journey project and testing across functional needs could be a path forward. 
 
-== Outstanding Questions == 
+## Outstanding Questions
 * Should Equity assist in uptake of WCAG3 by regulators?
 * How do we incorporate guidance for functional needs for which we lack expertise in the group?
 * How can we add guidance for technological solutions that don't yet exist? 
