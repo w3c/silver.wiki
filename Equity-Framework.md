@@ -10,7 +10,7 @@ This is the draft document.  It is just a placeholder at the moment.  We will fi
 * Evaluating Procedures proposal is a way of addressing equity
 * [10 Principles of Design Justice](https://designjustice.org/read-the-principles)
 
-## Definitions
+## Definition Description
 We are looking at definitions of "equity" that are accepted in different areas. "Equity" and "equal" are similar, but not the same concepts. We want to look at what "equity" means specifically to WCAG2 and WCAG3.  These are some of the ideas we had:  
 * In English, equivalent is not the same as equal.  = vs ≅  It allows more concepts to be addressed.  Math symbol is called “congruent” or “approximately equal”
 * [https://www.merriam-webster.com/words-at-play/equality-vs-equity-difference 'Equity' and 'Equality'] - Merriam-Webster
