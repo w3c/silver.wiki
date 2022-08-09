@@ -44,6 +44,7 @@ As we discussed, we wanted to capture some of the edge cases that need to be con
 * The company being sued by a person with a hearing disability that wants to prioritize remediation for hearing barriers.
 * A site that teaches ASL being accessible to screen readers. 
 * Music site that offers audio recordings that aren’t meaningfully captionable. 
+* Many people with disabilities also have socioeconomic challenges that result in slower older equipment and bandwidth. Progressive enhancement is a technical solution that could potentially be included in guidelines.  
 
 ## Known Challenges
 * Because some guidelines are more resource intensive than others, there is a natural tendency to want to remove the most resource intensive guidelines, which decreases equity.  Support for Sign Language, Plain Language, and Good Design are examples of this. 
@@ -55,6 +56,8 @@ As we discussed, we wanted to capture some of the edge cases that need to be con
 ** The problem of small sites with small resources can have an impact on uptake. A potential solution is to have different conformance models for different groups. For example, small business should meet Easy Checks and have an accessible framework.  This has implications across different subgroups working on solutions.  
 * Usability for a site at a given conformance level is approximately equivalent across disability groups.
 ** NOTE: not sure how to measure that from a technological point of view.  User Journey project and testing across functional needs could be a path forward. 
+* How to include use cases for including Intersectional Usability in Guidelines, for example, recognizing that many people with disabilities also have socioeconomic challenges that result in slower older equipment and bandwidth. Progressive enhancement is a technical solution that could potentially be included in guidelines.  
+
 
 ## Outstanding Questions
 * Should Equity assist in uptake of WCAG3 by regulators?
@@ -64,5 +67,5 @@ As we discussed, we wanted to capture some of the edge cases that need to be con
 * How do we address circumstances where user groups have conflicting needs? (Again the example of captioning exactly)
 * Could including more functional categories could get a better score and less functional categories would get a poorer score? Would that improve equity or reduce it in practice? 
 * How can we make the usability of the guidelines equitable across user needs (a blind person being able to caption or judge color contrast).  Guidelines should be implementable by people with disabilities.  (A variant of "Nothing About Us Without Us)
-
+* In a guideline specification, how far can we go to support socioeconomic impact on people with disabilities? 
 
