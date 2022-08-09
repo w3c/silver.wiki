@@ -28,11 +28,8 @@ Members:
 ** What do we mean by "the user agent and AT support can be claimed as conforming"?
 
 == Goals ==
-- Document use cases of the "Accessibility Supported".
-- Present pros and cons on:
-
-1) Keep "Accessibility Supported" 
-2) NOT keeping "Accessibility Supported" for WCAG 3.
+* Document use cases of the "Accessibility Supported".
+* Present pros and cons on both 1) Keep "Accessibility Supported" and 2) NOT keeping "Accessibility Supported" for WCAG 3.
 
 == Documents ==
 
