@@ -5,22 +5,20 @@ This is the draft document.  It is just a placeholder at the moment.  We will fi
 
 ## Research and Prototypes
 * [Improving Equity research summary slide deck](https://docs.google.com/presentation/d/1hm68EMWdL3KT85vy3VoJ_w7f5mWeAwfeON8ZFgghpvY) slide deck summarizing the research and prototypes as of Q3 2022
-* Meaningful Involvement research and proposals
-* Maturity Model
+* [Meaningful Involvement research and proposals](https://docs.google.com/document/d/1gO18asnYpl-Ue4cA_-v7NVKM9bZC8QEux-HpSiIr09Y/) - Proposal to extend Silver to cover requirements for involving people with disabilities in the digital authoring process. Based on 11 September 2018 meeting.
+* [Maturity Model](https://w3c.github.io/maturity-model/) - link to the Editor's Draft
 * Evaluating Procedures proposal is a way of addressing equity
-* [10 Principles of Design Justice](https://designjustice.org/read-the-principles)
+* [10 Principles of Design Justice](https://designjustice.org/read-the-principles) originating from Sasha Costanza-Chock author of [Design Justice](https://design-justice.pubpub.org)
+* [2017 graphic from Robert J. Wood on Health Equity](https://www.rwjf.org/en/library/infographics/visualizing-health-equity.html)
+![Equality versus Equity graphic showing four people receiving bikes. Under Equality all get the same bike, even though the tall person is too scrunched too ride, the short person can't reach the pedals, and the wheelchair user can't use the bike at all. Under Equity, each gets a bike they can use.](https://www.rwjf.org/en/library/infographics/visualizing-health-equity/_jcr_content/infographics/infographics.infographic.img.jpg/1503346670255.jpg)
+* [Equality vs. Equity](https://www.aaron-gustafson.com/notebook/equality-vs-equity/) - Aaron Gustafson
+* In the U.S. there is a new [Digital Equity Act](https://www.digitalequityact.org) to address the digital divide in the U.S.
 
 ## Definition Description
 We are looking at definitions of "equity" that are accepted in different areas. "Equity" and "equal" are similar, but not the same concepts. We want to look at what "equity" means specifically to WCAG2 and WCAG3.  These are some of the ideas we had:  
 * In English, equivalent is not the same as equal.  = vs ≅  It allows more concepts to be addressed.  Math symbol is called “congruent” or “approximately equal”
-* [https://www.merriam-webster.com/words-at-play/equality-vs-equity-difference 'Equity' and 'Equality'] - Merriam-Webster
-* [https://www.aaron-gustafson.com/notebook/equality-vs-equity/ Equality vs. Equity] - Aaron Gustafson
+* [Merriam-Webster 'Equity' and 'Equality'](https://www.merriam-webster.com/words-at-play/equality-vs-equity-difference)
 * "Equality is equal access, while 'equity' is equal outcomes." - Antoinette Carroll, Creative Reaction Lab [https://crxlab.org] Founder 
-* [10 Principles of Design Justice](https://designjustice.org/read-the-principles) originating from Sasha Costanza-Chock author of [Design Justice](https://design-justice.pubpub.org)
-* [2017 graphic from Robert J. Wood on Health Equity](https://www.rwjf.org/en/library/infographics/visualizing-health-equity.html)
-![Equality versus Equity graphic showing four people receiving bikes. Under Equality all get the same bike, even though the tall person is too scrunched too ride, the short person can't reach the pedals, and the wheelchair user can't use the bike at all. Under Equity, each gets a bike they can use.](https://www.rwjf.org/en/library/infographics/visualizing-health-equity/_jcr_content/infographics/infographics.infographic.img.jpg/1503346670255.jpg)
-
-* **Related:** In the U.S. there is a new [Digital Equity Act](https://www.digitalequityact.org) to address the digital divide in the U.S.
 * Consider equity not so much as an outcome but as a process that we consistently engage in to ensure that people with disabilities are not marginalized and left out. It is a lens and filter. 
 * Disability groups are not disadvantaged by the conformance model, e.g., some groups relegated to AAA or Gold or whatever we call it
 * Usability for a site at a given conformance level is approximately equivalent across disability groups
@@ -32,6 +30,7 @@ We are looking at definitions of "equity" that are accepted in different areas. 
 * Equity is more than fairness and justice in the way people are treated. It describes something deeper and more complex. It is about people getting what they need to succeed: access to opportunity, resources, and support, etc.  
 ** **NOTE:** In the past, there has been a resistance to scope broadening of talking about "access to opportunity, resources, and support"
 * For people with disabilities and other socio-economic characteristics, marginalization becomes even more impactful. Consider Veterans with disabilities on tribal lands, People of Color sexual assault survivors that develop PTSD or TBI.
+
 
 ### Draft Definition from Janina:
 
