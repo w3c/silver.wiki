@@ -18,7 +18,7 @@ This is the draft document.  It is just a placeholder at the moment.  We will fi
 We are looking at definitions of "equity" that are accepted in different areas. "Equity" and "equal" are similar, but not the same concepts. We want to look at what "equity" means specifically to WCAG2 and WCAG3.  These are some of the ideas we had:  
 * In English, equivalent is not the same as equal.  = vs ≅  It allows more concepts to be addressed.  Math symbol is called “congruent” or “approximately equal”
 * [Merriam-Webster 'Equity' and 'Equality'](https://www.merriam-webster.com/words-at-play/equality-vs-equity-difference) — "Sameness or equal distribution are the principal denotations of equality." This aligns with the working definition of accessibility, that those have access. Equity adds "justice, fairness, and impartiality, the principal denotations of equity." With equity we aim to restore justice.
-* "Equality is equal access, while 'equity' is equal outcomes." - Antoinette Carroll, Creative Reaction Lab [https://crxlab.org] Founder 
+* "Equality is equal access, while 'equity' is equal outcomes." - Antoinette Carroll, [Creative Reaction Lab](https://crxlab.org) Founder 
 * Consider equity not so much as an outcome but as a process that we consistently engage in to ensure that people with disabilities are not marginalized and left out. It is a lens and filter. 
 * Disability groups are not disadvantaged by the conformance model, e.g., some groups relegated to AAA or Gold or whatever we call it
 * Usability for a site at a given conformance level is approximately equivalent across disability groups
