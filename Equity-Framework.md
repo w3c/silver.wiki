@@ -49,7 +49,7 @@ As we discussed, we wanted to capture some of the edge cases that need to be con
 * The company being sued by a person with a hearing disability that wants to prioritize remediation for hearing barriers.
 * A site that teaches ASL being accessible to screen readers. 
 * Music site that offers audio recordings that aren’t meaningfully captionable. 
-* Many people with disabilities also have socioeconomic challenges that result in slower older equipment and bandwidth. Progressive enhancement is a technical solution that could potentially be included in guidelines.  
+* **Intersectionality**: Many people with disabilities also have socioeconomic challenges that result in slower older equipment and bandwidth. Progressive enhancement is a technical solution that could potentially be included in guidelines.  
 
 ## Known Challenges
 * Because some guidelines are more resource intensive than others, there is a natural tendency to want to remove the most resource intensive guidelines, which decreases equity.  Support for Sign Language, Plain Language, and Good Design are examples of this. 
