@@ -11,7 +11,8 @@ This is the draft document.  It is just a placeholder at the moment.  We will fi
 * [10 Principles of Design Justice](https://designjustice.org/read-the-principles) originating from Sasha Costanza-Chock author of [Design Justice](https://design-justice.pubpub.org)
 * [2017 graphic from Robert J. Wood on Health Equity](https://www.rwjf.org/en/library/infographics/visualizing-health-equity.html)
 ![Equality versus Equity graphic showing four people receiving bikes. Under Equality all get the same bike, even though the tall person is too scrunched too ride, the short person can't reach the pedals, and the wheelchair user can't use the bike at all. Under Equity, each gets a bike they can use.](https://www.rwjf.org/en/library/infographics/visualizing-health-equity/_jcr_content/infographics/infographics.infographic.img.jpg/1503346670255.jpg)
-* [Equality vs. Equity](https://www.aaron-gustafson.com/notebook/equality-vs-equity/) - Aaron Gustafson
+* [Equality vs. Equity](https://www.aaron-gustafson.com/notebook/equality-vs-equity/) - Aaron Gustafson Specifically:
+> "Though I didn’t make the connection until much later, the philosophy of progressive enhancement in web design, which I’ve been advocating for nearly two decades now, is very much the embodiment of equity. It’s concerned with building interfaces that adapt to a wide range of circumstances, both tied to an individual user’s capabilities as well as those of the devices, networks, and environment in which they are accessing our creations."
 * In the U.S. there is a new [Digital Equity Act](https://www.digitalequityact.org) to address the digital divide in the U.S.
 
 ## Definition Description
@@ -20,23 +21,27 @@ We are looking at definitions of "equity" that are accepted in different areas. 
 * [Merriam-Webster 'Equity' and 'Equality'](https://www.merriam-webster.com/words-at-play/equality-vs-equity-difference) — "Sameness or equal distribution are the principal denotations of equality." This aligns with the working definition of accessibility, that those have access. Equity adds "justice, fairness, and impartiality, the principal denotations of equity." With equity we aim to restore justice.
 * "Equality is equal access, while 'equity' is equal outcomes." - Antoinette Carroll, [Creative Reaction Lab](https://crxlab.org) Founder 
 * Consider **equity** not so much as an outcome but as a process that we consistently engage in to ensure that people with disabilities are not marginalized, excluded, or deprived from an equitable outcome. It is a lens and filter. 
-* Disability groups are not disadvantaged by the conformance model, e.g., some groups relegated to AAA or Gold or whatever we call it
-* Usability for a site at a given conformance level is approximately equivalent across disability groups
+* Disability groups are not disadvantaged by the conformance model, e.g., some groups relegated to AAA or Gold or whatever we call it.
+* Usability for a site at a given conformance level is approximately **equivalent** across disability groups.
 ** NOTE: not sure how to measure that and added it to the Known Challenges section. 
-* Groups are not “forgotten about” during the development process
-* Awareness of and efforts to resolve issues caused by barriers to participation in the AG, such as culture, language, and time zone.
-* Guidance is not omitted because of measurability concerns, instead we come up with realistic ways to measure all guidance
+* Groups are not “forgotten about” during the development process.
+* Awareness of and efforts to resolve issues caused by barriers to participation in the AG, such as culture, language, tools, and time zone.
+* Guidance is not omitted because of measurability concerns, instead we come up with realistic ways to measure all guidance.
 ** NOTE: There has been concern how that can fit in a regulatory environment. We may not be able to do all of it, but can help regulators make choices with more guidance. 
-* Equity is more than fairness and justice in the way people are treated. It describes something deeper and more complex. It is about people getting what they need to succeed: access to opportunity, resources, and support, etc.  
+* **Equity** is more than fairness and justice in the way people are treated. It describes something deeper and more complex. It is about people getting what they need to succeed: beyond just access, but to comparable opportunity, resources, and support, etc.  
 ** **NOTE:** In the past, there has been a resistance to scope broadening of talking about "access to opportunity, resources, and support"
-* For people with disabilities and other socio-economic characteristics, marginalization becomes even more impactful. Consider Veterans with disabilities on tribal lands, People of Color sexual assault survivors that develop PTSD or TBI.
+* For people with disabilities paired with other socio-economic characteristics, marginalization becomes even more impactful. Consider Veterans with disabilities on tribal lands, People of Color sexual assault survivors that develop PTSD or TBI.
 
 
 ### Draft Definition from Janina:
 
-Equity is the continual process of providing and enhancing the web technologies people need to succeed
+**Equity** is the continual process of providing and enhancing the web technologies people need to succeed.
 
 It is not requiring all content providers to implement every known accessibility markup, because some of these will be edge cases inappropriate to certain user groups. It does require that basic functional needs will be met so that any user with average web skills can interact successfully with content. Also, it requires that any user requiring additional content for those edge cases will have a clear mechanism to obtain that additional markup in a timely manner.
+
+### Equity note from Jennifer:
+
+Equity is the goal as the W3C evaluates documented guidelines. This requires evaluating through a variety of lenses from disability through socio-economic characteristics to consider impact on equity. Equity is the "perfect" and we are unlikely to fully attain it since technology is introduced and evolves so quickly, though that should not stop our efforts to deliver equitable outcomes.
 
 ## Use Cases
 As we discussed, we wanted to capture some of the edge cases that need to be considered as part of equity.  This is a parking area for the ideas, they are not developed.  
