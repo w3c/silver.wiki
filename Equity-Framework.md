@@ -30,7 +30,7 @@ We are looking at definitions of "equity" that are accepted in different areas. 
 ** NOTE: There has been concern how that can fit in a regulatory environment. We may not be able to do all of it, but can help regulators make choices with more guidance. 
 * **Equity** is more than fairness and justice in the way people are treated. It describes something deeper and more complex. It is about people getting what they need to succeed: beyond just access, but to comparable opportunity, resources, and support, etc.  
 ** **NOTE:** In the past, there has been a resistance to scope broadening of talking about "access to opportunity, resources, and support"
-* For people with disabilities paired with other socio-economic characteristics, marginalization becomes even more impactful. Consider Veterans with disabilities on tribal lands, People of Color sexual assault survivors that develop PTSD or TBI.
+* For people with disabilities paired with other socio-economic characteristics, marginalization's effect on the intersectional becomes even more impactful. Consider Veterans with disabilities on tribal lands, People of Color sexual assault survivors that develop PTSD or TBI.
 
 
 ### Draft Definition from Janina:
