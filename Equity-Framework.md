@@ -7,7 +7,7 @@ This is the draft document.  It is just a placeholder at the moment.  We will fi
 * [Improving Equity research summary slide deck](https://docs.google.com/presentation/d/1hm68EMWdL3KT85vy3VoJ_w7f5mWeAwfeON8ZFgghpvY) slide deck summarizing the research and prototypes as of Q3 2022
 * [Meaningful Involvement research and proposals](https://docs.google.com/document/d/1gO18asnYpl-Ue4cA_-v7NVKM9bZC8QEux-HpSiIr09Y/) - Proposal to extend Silver to cover requirements for involving people with disabilities in the digital authoring process. Based on 11 September 2018 meeting.
 * [Maturity Model](https://w3c.github.io/maturity-model/) - link to the Editor's Draft
-* Evaluating Procedures proposal is a way of addressing equity
+* [Evaluating Procedures proposal (from Protocols sub-group)](https://docs.google.com/document/d/1W_5H0MCoKzGaD9XCxgzdqZ-1TiVCXHVipE_vNnG2DOQ/edit) is a way of addressing equity
 * [10 Principles of Design Justice](https://designjustice.org/read-the-principles) originating from Sasha Costanza-Chock author of [Design Justice](https://design-justice.pubpub.org)
 * [2017 graphic from Robert J. Wood on Health Equity](https://www.rwjf.org/en/library/infographics/visualizing-health-equity.html)
 ![Equality versus Equity graphic showing four people receiving bikes. Under Equality all get the same bike, even though the tall person is too scrunched too ride, the short person can't reach the pedals, and the wheelchair user can't use the bike at all. Under Equity, each gets a bike they can use.](https://www.rwjf.org/en/library/infographics/visualizing-health-equity/_jcr_content/infographics/infographics.infographic.img.jpg/1503346670255.jpg)
@@ -17,7 +17,7 @@ This is the draft document.  It is just a placeholder at the moment.  We will fi
 ## Definition Description
 We are looking at definitions of "equity" that are accepted in different areas. "Equity" and "equal" are similar, but not the same concepts. We want to look at what "equity" means specifically to WCAG2 and WCAG3.  These are some of the ideas we had:  
 * In English, equivalent is not the same as equal.  = vs ≅  It allows more concepts to be addressed.  Math symbol is called “congruent” or “approximately equal”
-* [Merriam-Webster 'Equity' and 'Equality'](https://www.merriam-webster.com/words-at-play/equality-vs-equity-difference)
+* [Merriam-Webster 'Equity' and 'Equality'](https://www.merriam-webster.com/words-at-play/equality-vs-equity-difference) — "Sameness or equal distribution are the principal denotations of equality." This aligns with the working definition of accessibility, that those have access. Equity adds "justice, fairness, and impartiality, the principal denotations of equity." With equity we aim to restore justice.
 * "Equality is equal access, while 'equity' is equal outcomes." - Antoinette Carroll, Creative Reaction Lab [https://crxlab.org] Founder 
 * Consider equity not so much as an outcome but as a process that we consistently engage in to ensure that people with disabilities are not marginalized and left out. It is a lens and filter. 
 * Disability groups are not disadvantaged by the conformance model, e.g., some groups relegated to AAA or Gold or whatever we call it
