@@ -45,9 +45,9 @@ Equity is the goal as the W3C evaluates documented guidelines. This requires eva
 
 ## Use Cases
 As we discussed, we wanted to capture some of the edge cases that need to be considered as part of equity.  This is a parking area for the ideas, they are not developed.  
-* Cognitive and Deaf needs having many of their needs be optional
+* Cognitive and Deaf needs having many of their needs be optional.
 * The company being sued by a person with a hearing disability that wants to prioritize remediation for hearing barriers.
-* A site that teaches ASL being accessible to screen readers. 
+* A site that teaches ASL being accessible to screen readers. The site should not assume that screen reader users cannot see, for example. Providing descriptions can support learning ASL for those who have vision considerations.
 * Music site that offers audio recordings that aren’t meaningfully captionable. 
 * **Intersectionality**: Many people with disabilities also have socioeconomic challenges that result in slower older equipment and bandwidth. Progressive enhancement is a technical solution that could potentially be included in guidelines.  
 
@@ -67,10 +67,11 @@ As we discussed, we wanted to capture some of the edge cases that need to be con
 ## Outstanding Questions
 * Should Equity assist in uptake of WCAG3 by regulators?
 * How do we incorporate guidance for functional needs for which we lack expertise in the group?
+  - Recommend W3C reach out to include those with lived expertise, which is an equitable design practice.
 * How can we add guidance for technological solutions that don't yet exist? 
 * How do we make WCAG conformance realistically adoptable for various organization types?
 * How do we address circumstances where user groups have conflicting needs? (Again the example of captioning exactly)
 * Could including more functional categories could get a better score and less functional categories would get a poorer score? Would that improve equity or reduce it in practice? 
-* How can we make the usability of the guidelines equitable across user needs (a blind person being able to caption or judge color contrast).  Guidelines should be implementable by people with disabilities.  (A variant of "Nothing About Us Without Us)
+* How can we make the usability of the guidelines equitable across user needs (a blind person being able to caption or judge color contrast). Guidelines should be implementable by people with disabilities. (A variant of "Nothing About Us Without Us)
 * In a guideline specification, how far can we go to support socioeconomic impact on people with disabilities? 
 
