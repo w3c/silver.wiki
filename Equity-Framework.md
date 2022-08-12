@@ -46,6 +46,15 @@ It is not requiring all content providers to implement every known accessibility
 
 Equity is the goal as the W3C evaluates documented guidelines. This requires evaluating through a variety of lenses from disability through socio-economic characteristics to consider impact on equity. Equity is the "perfect" and we are unlikely to fully attain it since technology is introduced and evolves so quickly, though that should not stop our efforts to deliver equitable outcomes.
 
+### Draft definition from Jeanne: 
+Equity is the process that the AGWG follows to develop guidelines that:
+1. Are based on user needs
+1. Do not prioritize measurability over user needs
+1. Has a way to add new user needs
+1. Does not prioritize one disability need over another
+1. Considers the impact of Intersectional UX when developing guidance
+
+
 ## Use Cases
 As we discussed, we wanted to capture some of the edge cases that need to be considered as part of equity.  This is a parking area for the ideas, they are not developed.  
 * Cognitive and Deaf needs having many of their needs be optional.
