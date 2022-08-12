@@ -77,4 +77,5 @@ As we discussed, we wanted to capture some of the edge cases that need to be con
 * Could including more functional categories could get a better score and less functional categories would get a poorer score? Would that improve equity or reduce it in practice? 
 * How can we make the usability of the guidelines equitable across user needs (a blind person being able to caption or judge color contrast). Guidelines should be implementable by people with disabilities. (A variant of "Nothing About Us Without Us)
 * In a guideline specification, how far can we go to support socioeconomic impact on people with disabilities? 
+* How can we insure that we are in alignment with the various international civil rights legislation? 
 
