@@ -24,7 +24,7 @@ We are looking at definitions of "equity" that are accepted in different areas. 
 * [Merriam-Webster 'Equity' and 'Equality'](https://www.merriam-webster.com/words-at-play/equality-vs-equity-difference) — "Sameness or equal distribution are the principal denotations of equality." This aligns with the working definition of accessibility, that those have access. Equity adds "justice, fairness, and impartiality, the principal denotations of equity." With equity we aim to restore justice.
 * "Equality is equal access, while 'equity' is equal outcomes." - Antoinette Carroll, [Creative Reaction Lab](https://crxlab.org) Founder 
 * Consider **equity** not so much as an outcome but as a process that we consistently engage in to ensure that people with disabilities are not marginalized, excluded, or deprived from an equitable outcome. It is a lens and filter. 
-* Disability groups are not disadvantaged by the conformance model, e.g., some groups relegated to AAA or Gold or whatever we call it.
+* Disability groups are not disadvantaged by the conformance model, e.g., if needs of some groups are only addressed at higher conformance levels.
 * Usability for a site at a given conformance level is approximately **equivalent** across disability groups.
 ** NOTE: not sure how to measure that and added it to the Known Challenges section. 
 * Groups are not “forgotten about” during the development process.
