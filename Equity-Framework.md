@@ -31,8 +31,6 @@ We are looking at definitions of "equity" that are accepted in different areas. 
 * Awareness of and efforts to resolve issues caused by barriers to participation in the AG, such as culture, language, tools, and time zone.
 * Guidance is not omitted because of measurability concerns, instead we come up with realistic ways to measure all guidance.
 ** NOTE: There has been concern how that can fit in a regulatory environment. We may not be able to do all of it, but can help regulators make choices with more guidance. 
-* **Equity** is more than fairness and justice in the way people are treated. It describes something deeper and more complex. It is about people getting what they need to succeed: beyond just access, but to comparable opportunity, resources, and support, etc.  
-** **NOTE:** In the past, there has been a resistance to scope broadening of talking about "access to opportunity, resources, and support"
 * For people with disabilities paired with other socio-economic characteristics, marginalization's effect on the intersectional becomes even more impactful. Consider Veterans with disabilities on tribal lands, People of Color sexual assault survivors that develop PTSD or TBI.
 
 
@@ -54,6 +52,12 @@ Equity is the process that the AGWG follows to develop guidelines that:
 1. Does not prioritize one disability need over another
 1. Considers the impact of Intersectional UX when developing guidance
 
+### Draft definition from Laura: 
+
+Equity is more than fairness and justice in the way people are treated. It describes something deeper and more complex. It is about people getting what they need to succeed: beyond just access, but to comparable opportunity, resources, and support, etc.  **Notes and Considerations:** 
+* In the past, there has been a resistance to scope broadening of talking about "access to opportunity, resources, and support".
+* A danger of broadening the scope of the definition of equity is that discussions can quickly degenerate and lose focus, rather than addressing the use cases needed by people with disabilities.
+* Access for people with disabilities is essential. This does not mean that things should be omitted if not all users can fully make use of them but rather that alternative/equivalent mechanisms must be provided where needed. People with disabilities face some unique challenges and barriers (and are only too often systemically excluded). 
 
 ## Use Cases
 As we discussed, we wanted to capture some of the edge cases that need to be considered as part of equity.  This is a parking area for the ideas, they are not developed.  
