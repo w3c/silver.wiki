@@ -41,7 +41,7 @@ We are looking at definitions of "equity" that are accepted in different areas. 
 
 It is not requiring all content providers to implement every known accessibility markup, because some of these will be edge cases inappropriate to certain user groups. It does require that basic functional needs will be met so that any user with average web skills can interact successfully with content. Also, it requires that any user requiring additional content for those edge cases will have a clear mechanism to obtain that additional markup in a timely manner.
 
-### Equity note from Jennifer:
+### Draft definition from Jennifer:
 
 Equity is the goal as the W3C evaluates documented guidelines. This requires evaluating through a variety of lenses from disability through socio-economic characteristics to consider impact on equity. Equity is the "perfect" and we are unlikely to fully attain it since technology is introduced and evolves so quickly, though that should not stop our efforts to deliver equitable outcomes.
 
