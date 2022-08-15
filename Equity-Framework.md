@@ -43,7 +43,7 @@ It is not requiring all content providers to implement every known accessibility
 
 ### Draft definition from Jennifer:
 
-Equity is the outcome(s) of processes and actions that ensure the spectrum of human reality obtains what is needed to participate, not solely access. As equity relates to WCAG it is about the impact the standards/guidelines have on people with disabilities.
+Equity is the outcome(s) of processes and actions that ensure the spectrum of human reality obtains what is needed to participate, not solely access. As equity relates to WCAG it is about the impact the standards/guidelines have on people with disabilities, including actually including PWD in the work.
 
 #### Note
 Equity is the goal as the W3C evaluates documented guidelines. This requires evaluating through a variety of lenses from disability through socio-economic characteristics to consider impact on equity. Equity is the "perfect" and we are unlikely to fully attain it since technology is introduced and evolves so quickly, though that should not stop our efforts to deliver equitable outcomes.
