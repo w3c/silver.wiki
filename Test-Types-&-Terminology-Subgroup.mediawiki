@@ -39,5 +39,6 @@ A [https://docs.google.com/document/d/1crGP5tfsVj_CTgWsImrLqPHsNvrIH9m5bBVmW7Vt8
 
 == Meeting Minutes ==
 
+* [https://lists.w3.org/Archives/Public/w3c-wai-gl/2022JulSep/0202.html Notes from August 15 2022]
 * [https://lists.w3.org/Archives/Public/w3c-wai-gl/2022JulSep/0163.html Notes from August 9 2022]
 * [https://lists.w3.org/Archives/Public/w3c-wai-gl/2022JulSep/0075.html Notes from July 18 2022]
