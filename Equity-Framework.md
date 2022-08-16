@@ -70,6 +70,14 @@ Equity is more than fairness and justice in the way people are treated. It descr
 * A danger of broadening the scope of the definition of equity is that discussions can quickly degenerate and lose focus, rather than addressing the use cases needed by people with disabilities.
 * Access for people with disabilities is essential. This does not mean that things should be omitted if not all users can fully make use of them but rather that alternative/equivalent mechanisms must be provided where needed. People with disabilities face some unique challenges and barriers (and are only too often systemically excluded). 
 
+### MC definition notes
+* “Usability for a site at a given conformance level is approximately equivalent across disability groups.” seems to be the central definition, the rest seems like explanation of that.
+*  I see descriptions of equity as a state, and as a process. I would like to define equity as a state, the hypothetical perfect state towards which we strive. Since we won’t achieve perfection, we’ll need to set a landmark somewhere on the path that is “equitable enough”. I would move the process descriptions to other resources that describe how we will work to achieve the state of equity.   
+   * GV: +1  Equity doesn’t sound like a process - but a state - or goal.
+   * GV: Also - the illustrations are of an outcome or state - not a process.
+
+
+
 ## Use Cases
 As we discussed, we wanted to capture some of the edge cases that need to be considered as part of equity.  This is a parking area for the ideas, they are not developed.  
 * Cognitive and Deaf needs having many of their needs be optional.
