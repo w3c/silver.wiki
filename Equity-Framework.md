@@ -39,8 +39,6 @@ We are looking at definitions of "equity" that are accepted in different areas. 
 * Guidance is not omitted because of measurability concerns, instead we come up with realistic ways to measure all guidance.
 ** NOTE: There has been concern how that can fit in a regulatory environment. We may not be able to do all of it, but can help regulators make choices with more guidance. 
 * For people with disabilities paired with other socio-economic characteristics, marginalization's effect on the intersectional becomes even more impactful. Consider Veterans with disabilities on tribal lands, People of Color sexual assault survivors that develop PTSD or TBI.
-
-
 ### Draft Definition from Janina:
 
 **Equity** is the continual process of providing and enhancing the web technologies people need to succeed.
@@ -76,6 +74,14 @@ Equity is more than fairness and justice in the way people are treated. It descr
    * GV: +1  Equity doesn’t sound like a process - but a state - or goal.
    * GV: Also - the illustrations are of an outcome or state - not a process.
 
+### GV: Alternate Suggested Definition of Equity
+* Equity is when everyone has the same opportunity and access in spite of differences in how that is achieved.
+   * Jennifer:  I’m curious about the use of state or outcome. I lean more towards outcome, because we are focused on the impact / consequences.
+      * From Oxford Languages: https://languages.oup.com/google-dictionary-en
+      * State: the particular condition that someone or something is in at a specific time.
+      * Outcome: the way a thing turns out; a consequence.
+### Jennifer suggests the following definition:
+* Equity is the outcome of processes and actions that ensure the spectrum of human reality obtains what is needed to participate, not solely access. As  equity relates to WCAG it is about the impact the standards/guidelines have on people with disabilities, along with actually including PWD in the work.
 
 
 ## Use Cases
