@@ -1,8 +1,14 @@
 # Equity Framework Draft
 Return to [[Equity Subgroup]]
 
-This is the draft document.  It is just a placeholder at the moment.  We will figure out an outline and where we are going with it.  
-
+This is the draft document for the work being done by the WCAG3 [[Equity Subgroup]].  
+* [Research and Prototypes](#research-and-prototypes)
+* [Definition Description](#)
+* [Use Cases](#)
+* [Known Challenges](#)
+* [Outstanding Questions](#)
+* [Recommendations](#)
+* [Future Topics to Address]
 ## Research and Prototypes
 * [Improving Equity research summary slide deck](https://docs.google.com/presentation/d/1hm68EMWdL3KT85vy3VoJ_w7f5mWeAwfeON8ZFgghpvY) slide deck summarizing the research and prototypes as of Q3 2022
 * [Meaningful Involvement research and proposals](https://docs.google.com/document/d/1gO18asnYpl-Ue4cA_-v7NVKM9bZC8QEux-HpSiIr09Y/) - Proposal to extend Silver to cover requirements for involving people with disabilities in the digital authoring process. Based on 11 September 2018 meeting.
