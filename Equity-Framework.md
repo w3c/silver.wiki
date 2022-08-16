@@ -91,6 +91,10 @@ As we discussed, we wanted to capture some of the edge cases that need to be con
 * A site that teaches ASL being accessible to screen readers. The site should not assume that screen reader users cannot see, for example. Providing descriptions can support learning ASL for those who have vision considerations.
 * Music site that offers audio recordings that aren’t meaningfully captionable. 
 * **Intersectionality**: Many people with disabilities also have socioeconomic challenges that result in slower older equipment and bandwidth. Progressive enhancement is a technical solution that could potentially be included in guidelines.  
+### Notes on Use Cases
+MC: The wording of the use cases are so brief, it’s unclear if they are problem descriptions, descriptions of what could happen if there is equity, etc. I think I know what they’re about, but someone not working in this group might now. I think we need to either clarify the use cases, or omit them from the first presentation to the group.
+
+MC: The issue of socioeconomic challenges is out of scope for web accessibility guidelines. The resulting impacts on equipment, bandwidth, training, etc. are in scope but are in my opinion an accessibility support problem. That means complicated things for equity goals, as a lot of equity efforts will require newer technological solutions. Progressive enhancement can reduce but not eliminate those equity costs. The description of how to set a reasonable accessibility support level will need to take this into consideration.
 
 ## Known Challenges
 * Because some guidelines are more resource intensive than others, there is a natural tendency to want to remove the most resource intensive guidelines, which decreases equity.  Support for Sign Language, Plain Language, and Good Design are examples of this. 
