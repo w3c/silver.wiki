@@ -1,6 +1,6 @@
-{|
-|-
-! Milestone || [https://github.com/w3c/silver/wiki/Equity Equity Main Page]
+<table>
+<tr>
+<th> Milestone </th><td> [https://github.com/w3c/silver/wiki/Equity Equity Main Page]</td></tr>
 |-
 ! Issues || [https://github.com/w3c/silver/milestone/20 Foundation: Equity]
 |-
@@ -11,7 +11,7 @@
 ! Meeting Time || Monday, 8 ET
 |- 
 ! IRC channel || irc.w3.org channel: #wcag3-equity 
-|}
+</table>
 
 # Equity Subgroup
 
