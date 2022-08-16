@@ -1,8 +1,8 @@
 <table>
 <tr>
-<th> Milestone </th><td> [https://github.com/w3c/silver/wiki/Equity Equity Main Page]</td></tr>
-|-
-! Issues || [https://github.com/w3c/silver/milestone/20 Foundation: Equity]
+<th> Milestone </th><td> [Equity Main Page](https://github.com/w3c/silver/wiki/Equity) </td></tr>
+<tr>
+<th>Issues</th> <td> [Foundation: Equity](https://github.com/w3c/silver/milestone/20) </td></tr>?
 |-
 ! Start Date || July 18, 2022
 |-
