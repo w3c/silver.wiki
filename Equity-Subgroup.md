@@ -37,10 +37,10 @@
 
 ## Documents
 * [[Equity-Framework]]
-* [https://github.com/w3c/silver/wiki/Equity-Subgroup Wiki page]
-* [https://docs.google.com/document/d/1esfSksGbTYTwdk0QI3fR5wsd7_9Boa9Gkv5dY-rj7pM/ Agenda & notes]
-* [https://docs.google.com/presentation/d/1hm68EMWdL3KT85vy3VoJ_w7f5mWeAwfeON8ZFgghpvY/ Slide Deck of Silver Research and Prototypes]
-* [https://drive.google.com/drive/folders/1fjpqHDqFZKtd16FpQ37edM8BkJSGVhEn Google Drive Folder]
+* <a href="https://github.com/w3c/silver/wiki/Equity-Subgroup">Equity Subgroup Wiki page</a>
+* <a href="https://docs.google.com/document/d/1esfSksGbTYTwdk0QI3fR5wsd7_9Boa9Gkv5dY-rj7pM/"> Agenda & notes</a>
+* <a href="https://docs.google.com/presentation/d/1hm68EMWdL3KT85vy3VoJ_w7f5mWeAwfeON8ZFgghpvY/"> Slide Deck of Silver Research and Prototypes</a>
+* <a href="https://drive.google.com/drive/folders/1fjpqHDqFZKtd16FpQ37edM8BkJSGVhEn"> Google Drive Folder</a>
 
 ## Meeting Minutes
 
