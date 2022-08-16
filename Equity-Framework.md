@@ -7,8 +7,8 @@ This is the draft document for the work being done by the WCAG3 [[Equity Subgrou
 * [Use Cases](#use-cases)
 * [Known Challenges](#known-challenges)
 * [Outstanding Questions](#outstanding-questions)
-* [Recommendations](#)
-* [Future Topics to Address]
+* [Recommendations](#recommendations)
+* [Future Topics to Address](#future-topics-to-address)
 ## Research and Prototypes
 * [Improving Equity research summary slide deck](https://docs.google.com/presentation/d/1hm68EMWdL3KT85vy3VoJ_w7f5mWeAwfeON8ZFgghpvY) slide deck summarizing the research and prototypes as of Q3 2022
 * [Meaningful Involvement research and proposals](https://docs.google.com/document/d/1gO18asnYpl-Ue4cA_-v7NVKM9bZC8QEux-HpSiIr09Y/) - Proposal to extend Silver to cover requirements for involving people with disabilities in the digital authoring process. Based on 11 September 2018 meeting.
