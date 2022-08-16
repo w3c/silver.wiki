@@ -3,10 +3,10 @@ Return to [[Equity Subgroup]]
 
 This is the draft document for the work being done by the WCAG3 [[Equity Subgroup]].  
 * [Research and Prototypes](#research-and-prototypes)
-* [Definition Description](#)
-* [Use Cases](#)
-* [Known Challenges](#)
-* [Outstanding Questions](#)
+* [Definition Description](#definition-description)
+* [Use Cases](#use-cases)
+* [Known Challenges](#known-challenges)
+* [Outstanding Questions](#outstanding-questions)
 * [Recommendations](#)
 * [Future Topics to Address]
 ## Research and Prototypes
@@ -103,3 +103,6 @@ As we discussed, we wanted to capture some of the edge cases that need to be con
 * In a guideline specification, how far can we go to support socioeconomic impact on people with disabilities? 
 * How can we insure that we are in alignment with the various international civil rights legislation? 
 
+## Recommendations
+
+## Future Topics to Address
