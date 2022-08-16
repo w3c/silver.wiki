@@ -1,16 +1,16 @@
 <table>
 <tr>
-<th> Milestone </th><td> [Equity Main Page](https://github.com/w3c/silver/wiki/Equity) </td></tr>
+<th> Milestone </th><td><a href="https://github.com/w3c/silver/wiki/Equity">Equity Main Page</a></td></tr>
 <tr>
-<th>Issues</th> <td> [Foundation: Equity](https://github.com/w3c/silver/milestone/20) </td></tr>?
-|-
-! Start Date || July 18, 2022
-|-
-! End Date || September 5, 2022
-|-
-! Meeting Time || Monday, 8 ET
-|- 
-! IRC channel || irc.w3.org channel: #wcag3-equity 
+<th>Issues</th> <td> <a href="https://github.com/w3c/silver/milestone/20">Foundation: Equity</a></td></tr>
+<tr>
+<th>Start Date </th><td>July 18, 2022</td></tr>
+<tr>
+<th>End Date</th><td>September 5, 2022</td></tr>
+<tr>
+<th>Meeting Time</th><td>Monday, 8 ET</td></tr>
+<tr>
+<th>IRC channel</th><td>irc.w3.org channel: #wcag3-equity </td></tr>
 </table>
 
 # Equity Subgroup
