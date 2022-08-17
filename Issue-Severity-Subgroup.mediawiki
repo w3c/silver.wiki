@@ -32,6 +32,7 @@ Members:
 
 == Working documents ==
 * [https://docs.google.com/document/d/138l-fn_JuKl_lOX90JhywLbz9BK1KmjlLLyUjkoouyM/edit?usp=sharing Issue Severity Worksheet]
+* [https://docs.google.com/document/d/138l-fn_JuKl_lOX90JhywLbz9BK1KmjlLLyUjkoouyM/edit#heading=h.u4q2bwx7l0f0 Issue Severity Document]
 
 == Meeting Minutes ==
 
