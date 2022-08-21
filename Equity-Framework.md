@@ -122,5 +122,7 @@ MC: The issue of socioeconomic challenges is out of scope for web accessibility 
 * How can we insure that we are in alignment with the various international civil rights legislation? 
 
 ## Recommendations
+* Achieve AGWG consensus on a clear definition of equity scoped for WCAG 3. 
+* Achieve AGWG consensus on the actions and process needed for WCAG 3 to attain equitable outcomes for all disability groups including those who may have previously been marginalized. 
 
 ## Future Topics to Address
