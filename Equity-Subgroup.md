@@ -48,5 +48,5 @@
 * <a href="https://www.w3.org/2022/07/25-wcag3-equity-minutes.html"> Minutes for 25 July 2022</a> Scribe: jeanne
 * <a href="https://www.w3.org/2022/08/01-wcag3-equity-minutes.html"> Minutes for 1 August 2022</a> Scribe: jeanne
 * <a href="https://www.w3.org/2022/08/08-wcag3-equity-minutes.html"> Minutes for 8 August 2022</a> Scribe: jeanne, Jen
-* <a href="https://www.w3.org/2022/15/08-wcag3-equity-minutes.html"> Minutes for 15 August 2022</a> Scribe: Laura
-* <a href="https://www.w3.org/2022/22/08-wcag3-equity-minutes.html"> Minutes for 22 August 2022</a> Scribe: Michael
+* <a href="https://www.w3.org/2022/08/15-wcag3-equity-minutes.html"> Minutes for 15 August 2022</a> Scribe: Laura
+* <a href="https://www.w3.org/2022/08/22-wcag3-equity-minutes.html"> Minutes for 22 August 2022</a> Scribe: Michael
