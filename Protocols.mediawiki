@@ -67,4 +67,3 @@ TBD
 * Chuck Adams
 * Rachael Bradley-Montgomery
 * Michael Cooper
-* Shawn Thompson
