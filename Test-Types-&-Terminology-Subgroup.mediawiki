@@ -35,9 +35,9 @@ Members:
 
 == Collaboration ==
 
-- [https://docs.google.com/document/d/1crGP5tfsVj_CTgWsImrLqPHsNvrIH9m5bBVmW7Vt8W4/edit# Google Doc page] for common notes
-- [https://docs.google.com/document/d/1KOk3iPXWzBYnNRPgzm6IvyIAiY-y8BjoZ50Aku0RxPk/edit#heading=h.unawrbqrgq5f Draft work for the editor's draft]
-- [https://docs.google.com/presentation/u/1/d/1KhuTdTemRjjJIFViftKYPXc1nKhcJ4LqrQum0qOJLBI/edit#slide=id.gfe3effe5fb_0_6 Slides for the week 6 presentation to AGWG & Silver]
+* [https://docs.google.com/document/d/1crGP5tfsVj_CTgWsImrLqPHsNvrIH9m5bBVmW7Vt8W4/edit# Google Doc page] for common notes
+* [https://docs.google.com/document/d/1KOk3iPXWzBYnNRPgzm6IvyIAiY-y8BjoZ50Aku0RxPk/edit#heading=h.unawrbqrgq5f Draft work for the editor's draft]
+* [https://docs.google.com/presentation/u/1/d/1KhuTdTemRjjJIFViftKYPXc1nKhcJ4LqrQum0qOJLBI/edit#slide=id.gfe3effe5fb_0_6 Slides for the week 6 presentation to AGWG & Silver]
 
 == Meeting Minutes ==
 
