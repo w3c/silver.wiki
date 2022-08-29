@@ -44,10 +44,10 @@
 * <a href="https://drive.google.com/drive/folders/1fjpqHDqFZKtd16FpQ37edM8BkJSGVhEn"> Google Drive Folder</a>
 
 ## Meeting Minutes
-
 * <a href="https://www.w3.org/2022/07/18-wcag3-equity-minutes.html"> Minutes for 18 July 2022</a> Scribe: jeanne
 * <a href="https://www.w3.org/2022/07/25-wcag3-equity-minutes.html"> Minutes for 25 July 2022</a> Scribe: jeanne
 * <a href="https://www.w3.org/2022/08/01-wcag3-equity-minutes.html"> Minutes for 1 August 2022</a> Scribe: jeanne
 * <a href="https://www.w3.org/2022/08/08-wcag3-equity-minutes.html"> Minutes for 8 August 2022</a> Scribe: jeanne, Jen
 * <a href="https://www.w3.org/2022/08/15-wcag3-equity-minutes.html"> Minutes for 15 August 2022</a> Scribe: Laura
 * <a href="https://www.w3.org/2022/08/22-wcag3-equity-minutes.html"> Minutes for 22 August 2022</a> Scribe: Michael
+* <a href="https://www.w3.org/2022/08/29-wcag3-equity-minutes.html"> Minutes for 29 August meeting</a> Scribe: Laura
