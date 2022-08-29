@@ -37,6 +37,7 @@
 
 ## Documents
 * [[Equity-Framework]]
+* <a href="https://raw.githack.com/w3c/silver/equity-proposal/requirements/index.html#equity">Github Pull Request against the WCAG3 Requirements document on Equity</a> - This is a  temporary link that will be deleted once the group votes to include it in the Requirements. 
 * <a href="https://github.com/w3c/silver/wiki/Equity-Subgroup">Equity Subgroup Wiki page</a>
 * <a href="https://docs.google.com/document/d/1esfSksGbTYTwdk0QI3fR5wsd7_9Boa9Gkv5dY-rj7pM/"> Agenda & notes</a>
 * <a href="https://docs.google.com/presentation/d/1hm68EMWdL3KT85vy3VoJ_w7f5mWeAwfeON8ZFgghpvY/"> Slide Deck of Silver Research and Prototypes</a>
