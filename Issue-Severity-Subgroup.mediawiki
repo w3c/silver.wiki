@@ -40,5 +40,6 @@ Members:
 * [https://www.w3.org/2022/08/03-wcag3-scoring-minutes.html Minutes for August 3rd, 2022]. Scribe: Todd
 * [https://www.w3.org/2022/08/10-wcag3-scoring-minutes.html Minutes for August 10th, 2022]. Scribe: Alastair
 * [https://www.w3.org/2022/08/17-wcag3-scoring-minutes.html Minutes for August 17th, 2022]. Scribe: Shawn
+* [https://www.w3.org/2022/08/31-wcag3-scoring-minutes.html Minutes for August 31st, 2022]. Scribe: Alastair
 
 
