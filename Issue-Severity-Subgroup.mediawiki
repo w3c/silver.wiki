@@ -19,7 +19,6 @@ Members:
 * Todd Libby
 * Sarah Horton
 * Shawn Thompson
-* Shadi Abou-Zahra
 
 == Core Questions ==
 
