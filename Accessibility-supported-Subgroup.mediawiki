@@ -44,6 +44,8 @@ Members:
 * [https://www.w3.org/2022/08/09-wcag3-supported-minutes.html Minutes for 9th August 2022].  Scribe; Bruce Bailey
 * [https://www.w3.org/2022/08/16-wcag3-supported-minutes.html Minutes for 16th August 2022].  Scribe; Bruce Bailey
 * [https://www.w3.org/2022/08/23-wcag3-supported-minutes.html Minutes for 23rd August 2022].  Scribe; Bruce Bailey
+* [https://www.w3.org/2022/08/30-wcag3-supported-minutes.html Minutes for 30th August 2022].  Scribe; Bruce Bailey
+* [https://www.w3.org/2022/09/06-wcag3-supported-minutes.html Minutes for 6th September 2022].  Scribe; Bruce Bailey
 
 <!-- 
 * Minutes for {date}. Scribe; {name}
