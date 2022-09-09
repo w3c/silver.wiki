@@ -53,3 +53,6 @@ Members:
 
 == Deliverables ==
 Please see "[https://docs.google.com/document/d/1XxzwsgWZSDh2EDqTag-nYfrqAT3b6Glpu8DGbVpTd9M/edit#heading=h.e4mhedjt87bl 10-2. Pull Request]" in our document.
+
+== Presentation at TPAC 2022 ==
+[https://docs.google.com/presentation/d/1Oo7A6B44guvYaBkaFSBVaeSW1qCAglReaYqxSSsksNw/edit?usp=sharing Accessibility Supported Subgroup Presentation (Google Slides)]
