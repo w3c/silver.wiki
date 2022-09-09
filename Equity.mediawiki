@@ -8,7 +8,8 @@ Current Subgroup: [https://github.com/w3c/silver/wiki/Equity-Subgroup Pre-TPAC E
 Previous Subgroups: None
 ----
 == Current Work ==
-
+* [https://docs.google.com/document/d/1esfSksGbTYTwdk0QI3fR5wsd7_9Boa9Gkv5dY-rj7pM/edit?pli=1#heading=h.u7zlzzn7vna8 Equity Agenda] working document
+* [https://github.com/w3c/silver/wiki/Equity-Framework Equity Framework] working document
 
 == Minutes == 
 * [https://www.w3.org/WAI/GL/WCAG3/minutes/?channel_id=wcag3-equity Minutes for Equity Subgroups]
