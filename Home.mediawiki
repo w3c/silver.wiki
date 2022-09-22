@@ -104,6 +104,5 @@ WCAG 3 subgroups are small and temporary groups within the Accessibility Guideli
 
 * [[Accessibility-supported Subgroup]]
 * [[Issue Severity Subgroup]]
-* [[Scoping Subgroup]]
 * [[Test Types & Terminology Subgroup]]
 * [[Equity Subgroup]]
