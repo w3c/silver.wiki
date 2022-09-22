@@ -1,0 +1,29 @@
+{|
+|-
+! Milestone || [https://github.com/w3c/silver/milestone/16 Foundation: Test types and terminology]
+|-
+! Start Date || Not started
+|-
+! End Date || 8 Weeks after start date
+|-
+! Meeting Time || TBD
+|-
+! Meeting info || TBD
+|}
+
+
+Members:
+* ... (facilitator)
+* ...
+
+
+== Goals ==
+
+This group building on work of the [[Test Types & Terminology subgroup]]. They will further explore test types and test requirements. The goal is to create draft example methods for each test requirement, which will include different test types.
+
+== Meeting Minutes ==
+
+None, group has not yet met.
+<!-- 
+* Minutes for {date}. Scribe; {name}
+-->
