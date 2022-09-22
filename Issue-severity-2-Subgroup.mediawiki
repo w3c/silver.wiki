@@ -1,0 +1,29 @@
+{|
+|-
+! Milestone || [https://github.com/w3c/silver/milestone/25 Scoring: Aggregate]
+|-
+! Start Date || Not started
+|-
+! End Date || 8 Weeks after start date
+|-
+! Meeting Time || TBD
+|-
+! Meeting info || TBD
+|}
+
+
+Members:
+* ... (facilitator)
+* ...
+
+
+== Goals ==
+
+This group building on work of the [[Issue Severity subgroup]]. The goal is to further explore the ideas of issue severity in context, and of defining issue severity at a test level.
+
+== Meeting Minutes ==
+
+None, group has not yet met.
+<!-- 
+* Minutes for {date}. Scribe; {name}
+-->
