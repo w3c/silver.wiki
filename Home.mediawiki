@@ -95,10 +95,10 @@ WCAG 3 subgroups are small and temporary groups within the Accessibility Guideli
 
 === Current Subgroups ===
 
-* [[Test requirements as Methods Subgroup]]
-* [[Issue severity 2 Subgroup]]
+* [[Test Requirements as Methods Subgroup]]
+* [[Issue Severity 2 Subgroup]]
 * [[Conformance Approaches Subgroup]]
-* [[Outcomes as user need Subgroup]]
+* [[Outcomes as User Need Subgroup]]
 
 === Previous Subgroups ===
 
