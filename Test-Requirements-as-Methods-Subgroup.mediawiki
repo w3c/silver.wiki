@@ -25,7 +25,7 @@ This group building on work of the [[Test Types & Terminology subgroup]]. They w
 
 None, group has not yet met.
 
-[Minutes index for Test Requirements as Methods Subgroup](https://www.w3.org/WAI/GL/WCAG3/minutes/?channel_id=wcag3-test-method).
+[https://www.w3.org/WAI/GL/WCAG3/minutes/?channel_id=wcag3-test-method Minutes index for Test Requirements as Methods Subgroup].
 <!-- 
 * Minutes for {date}. Scribe; {name}
 -->
