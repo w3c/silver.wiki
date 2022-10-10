@@ -1,0 +1,32 @@
+# WCAG3 Design and IA
+## Basic Information
+Primary Point of Contact: <a href="mailto:jspellman@spellmanconsulting.com">Jeanne Spellman</a> and <a href="mailto:group-ag-plan@w3.org">Accessibility Guidelines Working Group Planning </a>
+
+Assigned to: [subgroup-uri WCAG3 Design & IA] 
+
+
+IRC channel: <a href="https://irc.w3.org/">irc.w3.org</a> channel: #wcag3-design 
+
+Mondays 3:00pm ET 1 hour
+
+***
+
+## Current Work
+* <a href="https://docs.google.com/presentation/d/1BmDMiiGai1-jScOn_KUozGyEd_Kmmnd0tgj1yG5B2yg/">WCAG3 Architecture and Vocabulary Presentation from TPAC 2022</a>
+* <a href="https://github.com/w3c/silver/labels/usability%20issues">Github Issues on Usability </a>
+## Minutes
+* first meeting 10 October 2022
+## Issues and Comments
+* <a href="https://github.com/w3c/silver/labels/usability%20issues">Github Issues on Usability </a>
+
+## Referenced Research
+
+## Key Decisions Agreed On with Date
+none
+## Working Document History
+none
+## Participants
+* Marie Bergeron
+* Jaunita George
+* Michelle Lana
+* Jeanne Spellman
