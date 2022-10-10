@@ -2,19 +2,24 @@
 |-
 ! Milestone || [https://github.com/w3c/silver/milestone/25 Scoring: Aggregate]
 |-
-! Start Date || Not started
+! Start Date || 12th October 2022
 |-
-! End Date || 8 Weeks after start date
+! End Date || 30th November 2022
 |-
-! Meeting Time || TBD
+! Meeting Time || 8am US Eastern / 5am US Pacific / 1pm UK
 |-
 ! Meeting info || TBD
 |}
 
 
 Members:
+
+* Shadi Abou-Zahra
+* Alastair Campbell
+* Azlan Cuttilan
+* Sarah Horton
 * Francis Storr (facilitator)
-* ...
+* Shawn Thompson
 
 
 == Goals ==
