@@ -28,7 +28,4 @@ This group building on work of the [[Issue Severity subgroup]]. The goal is to f
 
 == Meeting Minutes ==
 
-None, group has not yet met.
-<!-- 
-* Minutes for {date}. Scribe; {name}
--->
+1. [https://www.w3.org/2022/10/12-wcag3-scoring-minutes.html Minutes for 12th October 2022]. Scribes: Sarah, Francis
