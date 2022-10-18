@@ -6,7 +6,7 @@
 |-
 ! End Date || 30th November 2022
 |-
-! Meeting Time || 8am US Eastern / 5am US Pacific / 12pm UK
+! Meeting Time || 8am US Eastern / 5am US Pacific / 1pm UK
 |-
 ! Meeting info || TBD
 |}
