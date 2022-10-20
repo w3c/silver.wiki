@@ -16,8 +16,10 @@ Mondays 3:00pm ET 1 hour
 * <a href="https://github.com/w3c/silver/labels/usability%20issues">Github Issues on Usability </a>
 * <a href="https://github.com/w3c/silver/tree/main/methods/template">Github Method template</a> 
 * <a href="https://github.com/w3c/silver/blob/main/outcomes/template.html">Github How-To template</a>
-* <a href="">Sample Method</a>
-* <a href="">Sample How-To</a>
+* <a href="https://www.w3.org/WAI/GL/WCAG3/2020/methods/images-of-text/">Sample Method</a>
+* <a href="https://www.w3.org/WAI/GL/WCAG3/2021/how-tos/text-alternatives/">Sample How-To</a>
+* <a href="https://www.w3.org/WAI/GL/WCAG3/2021/outcomes/text-alternative-available
+">Sample Outcome</a>
 ## Minutes
 * first meeting 10 October 2022
 ## Issues and Comments
