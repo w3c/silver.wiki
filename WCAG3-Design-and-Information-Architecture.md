@@ -19,6 +19,10 @@ Mondays 3:00pm ET 1 hour
 ## Issues and Comments
 * <a href="https://github.com/w3c/silver/labels/usability%20issues">Github Issues on Usability </a>
 
+##  Goals
+* Improve the design of Methods and How-To so the location of information is more clear
+* Address the Github Issues
+
 ## Referenced Research
 
 ## Key Decisions Agreed On with Date
