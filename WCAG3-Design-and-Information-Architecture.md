@@ -14,6 +14,10 @@ Mondays 3:00pm ET 1 hour
 ## Current Work
 * <a href="https://docs.google.com/presentation/d/1BmDMiiGai1-jScOn_KUozGyEd_Kmmnd0tgj1yG5B2yg/">WCAG3 Architecture and Vocabulary Presentation from TPAC 2022</a>
 * <a href="https://github.com/w3c/silver/labels/usability%20issues">Github Issues on Usability </a>
+* <a href="https://github.com/w3c/silver/tree/main/methods/template">Github Method template</a> 
+* <a href="https://github.com/w3c/silver/blob/main/outcomes/template.html">Github How-To template</a>
+* <a href="">Sample Method</a>
+* <a href="">Sample How-To</a>
 ## Minutes
 * first meeting 10 October 2022
 ## Issues and Comments
