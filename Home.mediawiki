@@ -95,9 +95,9 @@ WCAG 3 subgroups are small and temporary groups within the Accessibility Guideli
 
 === Current Subgroups ===
 
+* [[Accessibility-supported 2 Subgroup]]
 * [[Test Requirements as Methods Subgroup]]
 * [[Issue Severity 2 Subgroup]]
-* [[Accessibility-supported 2 Subgroup]]
 
 === Previous Subgroups ===
 
