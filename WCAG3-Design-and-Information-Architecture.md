@@ -40,3 +40,6 @@ none
 * Jaunita George
 * Michelle Lana
 * Jeanne Spellman
+
+## Mintues
+- [Minutes October 24, 2022](https://www.w3.org/2022/10/24-wcag3-design-minutes.html)
