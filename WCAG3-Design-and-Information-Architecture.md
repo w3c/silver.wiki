@@ -20,8 +20,7 @@ Mondays 3:00pm ET 1 hour
 * <a href="https://www.w3.org/WAI/GL/WCAG3/2021/how-tos/text-alternatives/">Sample How-To</a>
 * <a href="https://www.w3.org/WAI/GL/WCAG3/2021/outcomes/text-alternative-available
 ">Sample Outcome</a>
-## Minutes
-* first meeting 10 October 2022
+
 ## Issues and Comments
 * <a href="https://github.com/w3c/silver/labels/usability%20issues">Github Issues on Usability </a>
 
