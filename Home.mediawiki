@@ -97,7 +97,7 @@ WCAG 3 subgroups are small and temporary groups within the Accessibility Guideli
 
 * [[Test Requirements as Methods Subgroup]]
 * [[Issue Severity 2 Subgroup]]
-* [Design & Information Architecture Subgroup](https://github.com/w3c/silver/wiki/WCAG3-Design-and-Information-Architecture)
+* [https://github.com/w3c/silver/wiki/WCAG3-Design-and-Information-ArchitectureDesign & Information Architecture Subgroup]
 * [[Conformance Models Subgroup]] (Starts November 28, 2022)
 * [[Accessibility-supported 2 Subgroup]] (Starts January 2023)
 
