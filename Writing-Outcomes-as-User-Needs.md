@@ -12,6 +12,7 @@ Friday 10:00AM ET - <a href="https://www.w3.org/2017/08/telecon-info_silver-fri"
 ----
 == Current Work ==
 * <a href="https://docs.google.com/document/d/1zLOSUWkXDkT_uyVVKpuidtOF_LLEhaAXJ8v88oM1Wn4/">Alt Text - Writing Outcomes as User Needs</a>
+* <a href="https://docs.google.com/document/d/1ExW-rY7K00un18z3Z243LvmznQ2YRCHNKAO6TDHKIiM/">Alt Text Flows Organized into 7 categories</a>
 
 == Minutes == 
 
