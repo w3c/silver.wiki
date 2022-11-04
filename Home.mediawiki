@@ -91,7 +91,7 @@ Note that these are placeholder guidelines.  They were developed by the Silver T
 
 == Subgroups ==
 
-WCAG 3 subgroups are small and temporary groups within the Accessibility Guidelines Working Group (AGWG), which are set up to work on proposals for specific topics or issues. Each subgroup has 4 to 6 members, including a facilitator, and will work for 8 weeks to come up with a proposal for AGWG. For details, read the [https://docs.google.com/document/d/1_caRiZaTQDmsd2Vq415sz4AIullNse-GeGtohUfg_5M/edit#heading=h.cfunxknz0g9h subgroup handbook].
+WCAG 3 subgroups are small and temporary groups within the Accessibility Guidelines Working Group (AGWG), which are set up to work on proposals for specific topics or issues. Each subgroup has 4 to 6 members, including a facilitator, and will work for 8 weeks to come up with a proposal for AGWG. For details, read the [https://docs.google.com/document/d/12O-1BKwlx4iR43GvFzmScejq2xU9V-rehrlxN42st5M/ subgroup handbook].
 
 === Current Subgroups ===
 
