@@ -14,7 +14,6 @@
 
 Members:
 
-* Shadi Abou-Zahra
 * Alastair Campbell
 * Azlan Cuttilan
 * Sarah Horton
@@ -31,6 +30,7 @@ This group building on work of the [[Issue Severity subgroup]]. The goal is to f
 # [https://www.w3.org/2022/10/19-wcag3-scoring-minutes.html Minutes for 19th October 2022]. Scribe: Francis
 # [https://www.w3.org/2022/10/26-wcag3-scoring-minutes.html Minutes for 26th October 2022].
 # [https://www.w3.org/2022/11/02-wcag3-scoring-minutes.html Minutes for 2nd November 2022]. Scribe: Francis
+# [https://www.w3.org/2022/11/09-wcag3-scoring-minutes.html Minutes for 9th November 2022]. Scribe: Francis
 
 
 
