@@ -10,6 +10,7 @@ Previous Subgroups: [https://github.com/w3c/silver/wiki/Equity-Subgroup Pre-TPAC
 ----
 == Current Work ==
 * [https://docs.google.com/document/d/1esfSksGbTYTwdk0QI3fR5wsd7_9Boa9Gkv5dY-rj7pM/edit?pli=1#heading=h.u7zlzzn7vna8 Equity Agenda] working document
+* [https://drive.google.com/drive/folders/1fjpqHDqFZKtd16FpQ37edM8BkJSGVhEn Equity Google Drive Folder]
 * [https://github.com/w3c/silver/wiki/Equity-Framework Equity Framework] working document
 * [https://github.com/w3c/silver/pull/654 Pull request] to the requirements document to use an equity-centered process
 * [https://www.w3.org/2002/09/wbs/35422/equity-tpac/ TPAC Equity Survey]
