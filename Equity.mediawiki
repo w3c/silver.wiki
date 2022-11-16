@@ -11,6 +11,9 @@ Previous Subgroups: None
 * [https://docs.google.com/document/d/1esfSksGbTYTwdk0QI3fR5wsd7_9Boa9Gkv5dY-rj7pM/edit?pli=1#heading=h.u7zlzzn7vna8 Equity Agenda] working document
 * [https://github.com/w3c/silver/wiki/Equity-Framework Equity Framework] working document
 * [https://github.com/w3c/silver/pull/654 Pull request] to the requirements document to use an equity-centered process
+* [https://www.w3.org/2002/09/wbs/35422/equity-tpac/ TPAC Equity Survey]
+* [https://docs.google.com/presentation/d/1H1UQshlV6MJqPiOYDlus1J-NuoRCP3JFTc74c12NBnI/ TPAC 2022 Equity Update presentation] 
+* [https://github.com/w3c/silver/wiki/Equity Equity subgroup page] - work of the Subgroup during Q3 2022
 
 == Minutes == 
 * [https://www.w3.org/WAI/GL/WCAG3/minutes/?channel_id=wcag3-equity Minutes for Equity Subgroups]
