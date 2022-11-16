@@ -16,7 +16,8 @@ Previous Subgroups: None
 * [https://github.com/w3c/silver/wiki/Equity Equity subgroup page] - work of the Subgroup during Q3 2022
 
 == Minutes == 
-* [https://www.w3.org/WAI/GL/WCAG3/minutes/?channel_id=wcag3-equity Minutes for Equity Subgroups]
+* [https://www.w3.org/2022/09/12-ag-minutes#t10 Minutes from TPAC 2022 Equity Presentation and discussion]
+* [https://www.w3.org/WAI/GL/WCAG3/minutes/?channel_id=wcag3-equity Minutes for Equity Subgroup Q3 2022]
 
 
 == Issues and Comments ==
