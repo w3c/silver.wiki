@@ -9,6 +9,7 @@ Current Subgroup: ???
 Previous Subgroups: [https://github.com/w3c/silver/wiki/Equity-Subgroup Pre-TPAC Equity Subgroup]
 ----
 == Current Work ==
+* [https://docs.google.com/document/d/1Px1Aaf_LrXSJl2L7Hb00n7nMKWXlD4jPjGJiBSSUHpA/ Equity Group and W3C Structure]
 * [https://drive.google.com/drive/folders/1fjpqHDqFZKtd16FpQ37edM8BkJSGVhEn Equity Google Drive Folder]
 * [https://github.com/w3c/silver/wiki/Equity-Framework Equity Framework] working document
 * [https://github.com/w3c/silver/pull/654 Pull request] to the requirements document to use an equity-centered process
