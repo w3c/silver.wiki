@@ -12,6 +12,7 @@ Mondays 3:00pm ET 1 hour
 ***
 
 ## Current Work
+* <a href="https://wilcofiers.github.io/wcag3-docs-wireframes/">HTML version of Wireframe</a>
 * <a href="https://xd.adobe.com/view/881f7bc1-6660-40b9-8681-80b169d9213f-dd4c/screen/8292bd30-78f7-4360-880c-d7060fa2d2b5">Wireframe of architecture design presented to AG</a> on 29 November 2022 (limited accessibility. Will be replaced by an HTML version by 15 December). 
 * <a href="https://docs.google.com/presentation/d/1BmDMiiGai1-jScOn_KUozGyEd_Kmmnd0tgj1yG5B2yg/">WCAG3 Architecture and Vocabulary Presentation from TPAC 2022</a>
 * <a href="https://github.com/w3c/silver/labels/usability%20issues">Github Issues on Usability </a>
