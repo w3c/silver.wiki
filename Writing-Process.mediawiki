@@ -11,6 +11,7 @@ Friday at 10:00 am US Eastern Time [https://www.w3.org/2017/08/telecon-info_silv
 
 ----
 == Current Work ==
+* [https://docs.google.com/document/d/1zW-UubALQOCokCoLnIuQrnGNKLm2uHi36S8yhAojrIE/ Process for Writing Guidelines using Maturity Levels] - draft of a document merging previous work on the writing process with the new maturity level process
 * [https://docs.google.com/document/d/1iu3-vr2vMoDxr0YjwSEQsuOMjTzQxh1ODgRd57Ea-i8/ Overview of WCAG3 Writing Process by Maturity Levels]
 == Previous Work ==
 * Draft [https://docs.google.com/presentation/d/1-V6svcPVxBve3_5lBeDvks7xOMJCFSNcuSUpnmBTzws/ How to Write Guidelines for Silver] - presentation. 
