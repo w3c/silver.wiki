@@ -21,6 +21,7 @@ Friday at 10:00 am US Eastern Time [https://www.w3.org/2017/08/telecon-info_silv
 * '''[https://docs.google.com/document/d/1l8iM8QSfzSkeRwJ6X9iArakrlYRc7oPKVfg1GxvCJ6Y/ Revised Method Template]''' from the work done in Test Reliability group with ACT approved by AG 3 August 2021. 
 * [https://docs.google.com/document/d/1sInhvjkvq5WASlOrEMfshAZSVQB8kM1clRWfGXfVEFI/ Draft WCAG Style Guide] - google doc merging three older documents related to style guide. This is where to go for the little questions on styling, plain language, grammar, and how to decide where to put information.  
 * [https://drive.google.com/drive/folders/15u5P_VwQUu--1NXSzu2Wwsj-QalDCt_W Google drive folder with drafts of Silver content]
+* [https://drive.google.com/drive/folders/1t9H47G5gIUUSONx-Aly3UGCfQ7G0NI_V Joint SC Breakdown Exercise] - a folder of each document created by people who worked on this migration exercise to classify existing WCAG2 Success Criteria
 
 == Minutes == 
 * This group meets on Fridays at 10:00am ET
