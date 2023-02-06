@@ -12,7 +12,7 @@ Mondays 3:00pm ET 1 hour
 ***
 
 ## Current Work
-* <a href="https://docs.google.com/document/d/11XhRgHUBhETJo8voQUB2ny43gEiqluIgDBgGoGuSY5I/"Placeholder Guideline Map</a>
+* <a href="https://docs.google.com/document/d/11XhRgHUBhETJo8voQUB2ny43gEiqluIgDBgGoGuSY5I/">Placeholder Guideline Map</a>
 * <a href="https://wilcofiers.github.io/wcag3-docs-wireframes/">HTML version of Wireframe</a>
 * <a href="https://www.w3.org/2002/09/wbs/35422/agwg-wcag3-design/results">Survey Results from AGWG</a>
 * <a href="https://www.w3.org/2023/01/24-ag-minutes.html#t02">Minutes from the meeting where AG discussed the Clickthru</a>
