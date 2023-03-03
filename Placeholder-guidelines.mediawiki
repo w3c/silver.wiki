@@ -1,6 +1,6 @@
 = Placeholder Guidelines =
 == Basic Information ==
-Primary Point of Contact: Name [mailto:email@address] and Accessibility Guidelines Working Group Planning [mailto:group-ag-plan@w3.org]
+Primary Point of Contact: Accessibility Guidelines Working Group Planning [mailto:group-ag-plan@w3.org]
 
 Assigned to: [https://www.w3.org/WAI/GL/task-forces/silver/wiki/Guideline_Placeholders#Schedule Placeholder] 
 
@@ -11,7 +11,9 @@ Call Day and Time - Ad Hoc
 
 ----
 == Current Work ==
-[https://www.w3.org/WAI/GL/task-forces/silver/wiki/Guideline_Placeholders#Schedule Wiki Page]
+* <a href="https://docs.google.com/document/d/1EsNS1z_WBt3Ey30m-At8V87jYeM65KoWSR7L3SRR3T4/">Proposal 2 - Organizing Guidelines by Use</a> - a proposal to organize guidelines by topics so we can recruit expertise in the topic. 2023 March
+* <a href="https://docs.google.com/spreadsheets/d/1_ST_9DwFsqjHIWtABcL0LmtAUiFMP1xDy-agjehqk9k/">Spreadsheet of guidelines with short names</a> 2023 March
+* [https://www.w3.org/WAI/GL/task-forces/silver/wiki/Guideline_Placeholders#Schedule Wiki Page] - March 2022
 
 == Minutes == 
 * [https://www.w3.org/WAI/GL/WCAG3/minutes/?group_id=wcag3-protocols Protocols Minutes]
