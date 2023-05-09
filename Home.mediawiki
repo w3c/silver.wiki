@@ -96,7 +96,7 @@ WCAG 3 subgroups are small and temporary groups within the Accessibility Guideli
 
 === Current Subgroups ===
 
-None, new subgroups starting soon.
+* [[Guidance for policy makers Subgroup]]
 
 === Previous Subgroups ===
 
