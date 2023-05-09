@@ -18,7 +18,7 @@ Members:
 
 == Goals ==
 
-Explore the [Use cases for WCAG 3.0](https://w3c.github.io/silver/use-cases/) to extract potential considerations for designing the conformance section, and for further informative guidance for policy makers wanting to adopt WCAG. 
+Explore the [https://w3c.github.io/silver/use-cases/ Use cases for WCAG 3.0] to extract potential considerations for designing the conformance section, and for further informative guidance for policy makers wanting to adopt WCAG. 
 
 == Meeting Minutes ==
 
