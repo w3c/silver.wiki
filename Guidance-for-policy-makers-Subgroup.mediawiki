@@ -28,7 +28,7 @@ Explore the [https://w3c.github.io/silver/use-cases/ Use cases for WCAG 3.0] to 
 
 == Meeting Minutes ==
 
-None, group has not yet met.
+* [https://www.w3.org/2023/05/15-wcag3-policy-minutes.html 15 May 2023]
 
 [https://www.w3.org/WAI/GL/WCAG3/minutes/?channel_id=wcag3-policy Minutes index for Guidance for policy makers Subgroup].
 <!-- 
