@@ -34,3 +34,13 @@ None, group has not yet met.
 <!-- 
 * Minutes for {date}. Scribe; {name}
 -->
+
+== Scribe List ==
+
+* Bruce Bailey
+* Laura L Carlson
+* John Kirkwood
+* Mike Gifford
+* Wendy Reid
+* Jennifer Strickland
+* Cybele S
