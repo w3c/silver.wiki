@@ -27,6 +27,9 @@
 * Wendy Reid
 * Jennifer Strickland
 * Cybele S
+* Luis Garcia
+* Jason Khurdan
+* Susi Pallero
 
 == Goals ==
 
@@ -50,3 +53,6 @@ Explore the [https://w3c.github.io/silver/use-cases/ Use cases for WCAG 3.0] to 
 * Wendy Reid
 * Jennifer Strickland
 * Cybele S
+* Luis Garcia
+* Jason Khurdan
+* Susi Pallero
