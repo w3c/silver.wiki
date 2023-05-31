@@ -57,38 +57,30 @@ All documentation is organized the same way:
 == Guidelines ==
 ''' [https://github.com/w3c/silver/projects/9 Guidelines Github Project]''' - Information pages for each of the following milestones: 
 Note that these are placeholder guidelines.  They were developed by the Silver Task Force in 2018 based on common user needs of WCAG 2.1 success criteria. '''They have not been approved or finalized.''' They are included for project planning purposes.  
-* Additional Content
-* Alternatives for Audio
-* Alternatives for Video
-* Assistive Technology Access
-* Augment Text
-* Avoid Interruptions
-* Avoid Movement
-* Captions
-* Clear Words
-* Color Contrast
-* Complimentary Information Conveyed
-* Consistent Paths and Interactions
-* Context of Interactions
-* Error Prevention
-* Give Users Time
-* In-context Navigation
-* Input Mechanisms
-* Interaction Customizations
-* Motor Control
-* Multi-part Interactions
-* Multiple Modalities
-* Multiple Ways
-* Name-based Interactions
-* Physical Reactions
-* Predictable Context
-* Structured Content
-* Switching Input Modalities
-* Text Alternatives
-* Text Rendering Customization
-* Use Technologies Correctly
-* Viewport Rendering Customization
-* Visual Contrast of Text
+* Aid navigation
+* Audio and video alternatives
+* Clear language
+* Clear purpose
+* Color and contrast
+* Consistent design
+* Content order
+* Control and focus appearance
+* Control semantics
+* Error notification
+* Error prevention
+* Flexible views
+* Harm from motion
+
+* Keyboard support
+* Mobile and pointer support
+* Non-visual alternatives
+* Prevent harm
+* Process cognitive load
+* Provide help
+* Structured content
+* Text appearance and semantics
+* Timing and interruptions
+* User control
 
 == Subgroups ==
 
