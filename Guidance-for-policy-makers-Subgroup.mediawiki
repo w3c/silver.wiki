@@ -41,6 +41,7 @@ Explore the [https://w3c.github.io/silver/use-cases/ Use cases for WCAG 3.0] to 
 * [https://www.w3.org/2023/05/15-wcag3-policy-minutes.html 15 May 2023]
 * [https://www.w3.org/2023/05/22-wcag3-policy-minutes.html 22 May 2023]
 * [https://www.w3.org/2023/05/29-wcag3-policy-minutes.html 29 May 2023]
+* [https://www.w3.org/2023/06/12-wcag3-policy-minutes.html 12 June 2023]
 
 [https://www.w3.org/WAI/GL/WCAG3/minutes/?channel_id=wcag3-policy Minutes index for Guidance for policy makers Subgroup].
 <!-- 
@@ -49,7 +50,6 @@ Explore the [https://w3c.github.io/silver/use-cases/ Use cases for WCAG 3.0] to 
 
 == Scribe List ==
 
-* Bruce Bailey
 * Laura L Carlson
 * John Kirkwood
 * Mike Gifford
@@ -60,4 +60,5 @@ Explore the [https://w3c.github.io/silver/use-cases/ Use cases for WCAG 3.0] to 
 * Susi Pallero
 * Luis Garcia, 22 May 2023
 * Azlan Cuttilan, 29 May 2023
+* Bruce Bailey, 12 June 2023
 * (Wilco Fiers, 15 May 2023)
