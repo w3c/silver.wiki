@@ -38,11 +38,11 @@ Explore the [https://w3c.github.io/silver/use-cases/ Use cases for WCAG 3.0] to 
 
 == Meeting Minutes ==
 
-* [https://www.w3.org/2023/06/19-wcag3-policy-minutes.html 19 June 2023]
+* [https://www.w3.org/2023/06/19-wcag3-policy-minutes.html 19 June 2023 (US holiday)]
 * [https://www.w3.org/2023/06/12-wcag3-policy-minutes.html 12 June 2023]
 * (5 June 2023, no meeting)
-* [https://www.w3.org/2023/05/29-wcag3-policy-minutes.html 29 May 2023]
-* [https://www.w3.org/2023/05/22-wcag3-policy-minutes.html 22 May 2023]
+* [https://www.w3.org/2023/05/29-wcag3-policy-minutes.html 29 May 2023 (US & EU holiday)]
+* [https://www.w3.org/2023/05/22-wcag3-policy-minutes.html 22 May 2023 (CA holiday)]
 * [https://www.w3.org/2023/05/15-wcag3-policy-minutes.html 15 May 2023]
 
 [https://www.w3.org/WAI/GL/WCAG3/minutes/?channel_id=wcag3-policy Minutes index for Guidance for policy makers Subgroup].
