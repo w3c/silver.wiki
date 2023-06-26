@@ -30,6 +30,7 @@
 * Jason Khurdan
 * Susi Pallero
 * Azlan Cuttilan
+* Jaunita George
 
 == Goals ==
 
@@ -37,6 +38,7 @@ Explore the [https://w3c.github.io/silver/use-cases/ Use cases for WCAG 3.0] to 
 
 == Meeting Minutes ==
 
+* [https://www.w3.org/2023/06/26-wcag3-policy-minutes.html 26 June 2023]
 * [https://www.w3.org/2023/06/19-wcag3-policy-minutes.html 19 June 2023 (US holiday)]
 * [https://www.w3.org/2023/06/12-wcag3-policy-minutes.html 12 June 2023]
 * (5 June 2023, no meeting)
@@ -54,11 +56,12 @@ Explore the [https://w3c.github.io/silver/use-cases/ Use cases for WCAG 3.0] to 
 * Laura L Carlson
 * John Kirkwood
 * Mike Gifford
-* Wendy Reid
 * Cybele Sack
 * Susi Pallero
+* Jaunita George
 * Luis Garcia, 22 May 2023
 * Azlan Cuttilan, 29 May 2023
 * Bruce Bailey, 12 June 2023
 * Jason Khurdan, 19 June 2023
+* Wendy Reid, 26 June 2023
 * (Wilco Fiers, 15 May 2023)
