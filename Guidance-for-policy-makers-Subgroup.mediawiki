@@ -65,5 +65,5 @@ Explore the [https://w3c.github.io/silver/use-cases/ Use cases for WCAG 3.0] to 
 * Jason Khurdan, 19 June 2023
 * Wendy Reid, 26 June 2023
 * Jaunita George, 3 July 2023
-* Laura L Carlson, 10 July 2013
+* Laura L Carlson, 10 July 2024
 * (Wilco Fiers, 15 May 2023)
