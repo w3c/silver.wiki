@@ -36,6 +36,11 @@
 
 Explore the [https://w3c.github.io/silver/use-cases/ Use cases for WCAG 3.0] to extract potential considerations for designing the conformance section, and for further informative guidance for policy makers wanting to adopt WCAG. 
 
+== Working Documents ==
+
+* [https://docs.google.com/document/d/1B-qfTrPxnhIa0AxhPEF6SIDTLAGnneoauBRHGzS5q7U/edit?usp=drive_link Scratchpad document]
+* [https://docs.google.com/document/d/14J2ok2hJutcsVfkqn6eoN0nyC9TKVj5vnMjeWzXizl4/edit?usp=sharing Draft proposal]
+
 == Meeting Minutes ==
 
 * [https://www.w3.org/2023/07/10-wcag3-policy-minutes.html 10 July 2023]
