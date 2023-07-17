@@ -43,6 +43,7 @@ Explore the [https://w3c.github.io/silver/use-cases/ Use cases for WCAG 3.0] to 
 
 == Meeting Minutes ==
 
+* [https://www.w3.org/2023/07/17-wcag3-policy-minutes.html 17 July 2023]
 * [https://www.w3.org/2023/07/10-wcag3-policy-minutes.html 10 July 2023]
 * [https://www.w3.org/2023/07/03-wcag3-policy-minutes.html 3 July 2023]
 * [https://www.w3.org/2023/06/26-wcag3-policy-minutes.html 26 June 2023]
@@ -67,8 +68,8 @@ Explore the [https://w3c.github.io/silver/use-cases/ Use cases for WCAG 3.0] to 
 * Luis Garcia, 22 May 2023
 * Azlan Cuttilan, 29 May 2023
 * Bruce Bailey, 12 June 2023
-* Jason Khurdan, 19 June 2023
 * Wendy Reid, 26 June 2023
 * Jaunita George, 3 July 2023
 * Laura L Carlson, 10 July 2024
+* Jason Khurdan, 19 June 2023, 17 July 2023
 * (Wilco Fiers, 15 May 2023)
