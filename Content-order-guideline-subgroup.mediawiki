@@ -1,9 +1,5 @@
 {|
 |-
-! Milestone || [https://github.com/w3c/silver/wiki/Accessibility-Supported Accessibility Supported Main Page]
-|-
-! Issues || None currently
-|-
 ! Start Date || July 24, 2023
 |-
 ! End Date || September 15, 2023
@@ -26,6 +22,8 @@ Write an exploratory version of the guideline and outcomes for content order gui
 * [https://docs.google.com/document/d/14sEcj507b5sJ5WZZBjPtxUfm_NQRW7gSg8GW7dNRptc/edit#heading=h.61pne4u03l1w Google Docs scratchpad]
 
 == Meeting minute ==
+
+Coming after the first meeting.
 
 <!-- 
 * Minutes for {date}. Scribe; {name}
