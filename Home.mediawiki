@@ -88,6 +88,9 @@ WCAG 3 subgroups are small and temporary groups within the Accessibility Guideli
 
 === Current Subgroups ===
 
+* [[Content order guideline subgroup]]
+* [[Harm from motion guideline subgroup]]
+* [[Timing and interruptions guideline subgroup]]
 * [[Guidance for policy makers Subgroup]]
 
 === Previous Subgroups ===
