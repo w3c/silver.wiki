@@ -1,0 +1,32 @@
+{|
+|-
+! Start Date || July 24, 2023
+|-
+! End Date || September 15, 2023
+|-
+! Meeting Time || Monday, 12pm ET
+|}
+
+
+Members:
+* Rain Michaels (facilitator)
+* Jeanne Spellman
+* ...
+
+== Goals ==
+
+Write an exploratory version of the guideline and outcomes for '''Harm from motion''' guideline. This work does not include writing How-to pages or methods.
+
+== Documents ==
+
+* [https://docs.google.com/document/d/1u_9JGeFFR51ql_yET1Y7zvajArr7QOHDWK2aIqdhpHk/edit?usp=drive_link Google Docs scratchpad]
+
+== Meeting minute ==
+
+Coming after the first meeting.
+
+<!-- 
+* Minutes for {date}. Scribe; {name}
+-->
+
+
