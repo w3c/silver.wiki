@@ -2,7 +2,7 @@
 |-
 ! Milestone || [https://github.com/w3c/silver/wiki/Accessibility-Supported Accessibility Supported Main Page]
 |-
-! Issues || []
+! Issues || None currently
 |-
 ! Start Date || July 24, 2023
 |-
