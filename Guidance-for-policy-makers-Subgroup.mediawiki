@@ -13,24 +13,7 @@
 ! IRC info || https://irc.w3.org/?channels=#wcag3-policy
 |-
 ! Zoom info || https://www.w3.org/2017/08/telecon-info_silver-fri
-|-
-! Scratchpad || https://docs.google.com/document/d/1B-qfTrPxnhIa0AxhPEF6SIDTLAGnneoauBRHGzS5q7U/edit#
 |}
-
-== Members ==
-
-* Shadi Abou-Zahra (facilitator)
-* Bruce Bailey
-* Laura L Carlson
-* John Kirkwood
-* Mike Gifford
-* Wendy Reid
-* Cybele Sack
-* Luis Garcia
-* Jason Khurdan
-* Susi Pallero
-* Azlan Cuttilan
-* Jaunita George
 
 == Goals ==
 
@@ -38,8 +21,11 @@ Explore the [https://w3c.github.io/silver/use-cases/ Use cases for WCAG 3.0] to 
 
 == Working Documents ==
 
-* [https://docs.google.com/document/d/1B-qfTrPxnhIa0AxhPEF6SIDTLAGnneoauBRHGzS5q7U/edit?usp=drive_link Scratchpad document]
-* [https://docs.google.com/document/d/14J2ok2hJutcsVfkqn6eoN0nyC9TKVj5vnMjeWzXizl4/edit?usp=sharing Draft proposal]
+* [https://docs.google.com/document/d/14J2ok2hJutcsVfkqn6eoN0nyC9TKVj5vnMjeWzXizl4/edit# Draft proposal (group outcome)]
+* [https://docs.google.com/document/d/1B-qfTrPxnhIa0AxhPEF6SIDTLAGnneoauBRHGzS5q7U/edit# Scratchpad document]
+* AGWG presentations:
+** [https://docs.google.com/presentation/d/1aKV1IvHoqlUkJekki2STa6CrS9jiTJfy0bHukbMMXYc/edit# 25 July 2023 Final report]
+** [https://docs.google.com/presentation/d/1y_uNtKFOrvVmtVgDmqWTHe_vsLwTfXYBJQ39un6UKNE/edit# 20 June 2023 Interim report]
 
 == Meeting Minutes ==
 
@@ -73,3 +59,18 @@ Explore the [https://w3c.github.io/silver/use-cases/ Use cases for WCAG 3.0] to 
 * Laura L Carlson, 10 July 2024
 * Jason Khurdan, 19 June 2023, 17 July 2023
 * (Wilco Fiers, 15 May 2023)
+
+== Members ==
+
+* Shadi Abou-Zahra (facilitator)
+* Bruce Bailey
+* Laura L Carlson
+* John Kirkwood
+* Mike Gifford
+* Wendy Reid
+* Cybele Sack
+* Luis Garcia
+* Jason Khurdan
+* Susi Pallero
+* Azlan Cuttilan
+* Jaunita George
