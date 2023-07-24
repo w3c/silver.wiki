@@ -4,17 +4,21 @@
 |-
 ! End Date || September 15, 2023
 |-
-! Meeting Time || Monday, 8am ET
+! IRC Channel || #wcag3-motion
+|-
+! Meeting Time || Monday, 9am ET
 |}
 
 
 Members:
 * Rain Michaels (facilitator)
 * Alastair Campbell
+* Andrew Summers
 * Eric Hind
 * Jeanne Spellman
 * Jedi Lin
 * Makoto Ueki
+* Murray Moss
 * Sheri Bryne-Haber
 
 == Goals ==
