@@ -4,7 +4,7 @@
 |-
 ! End Date || September 15, 2023
 |-
-! IRC Channel || #wcag3-motion
+! IRC Channel || [https://irc.w3.org/?channels=#wcag3-motion wcag3-motion]
 |-
 ! Meeting Time || Monday, 9am ET
 |}
