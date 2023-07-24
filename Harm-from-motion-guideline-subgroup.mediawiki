@@ -31,10 +31,8 @@ Write an exploratory version of the guideline and outcomes for '''Harm from moti
 
 == Meeting minute ==
 
-Coming after the first meeting.
 
-<!-- 
-* Minutes for {date}. Scribe; {name}
--->
+* [https://www.w3.org/2023/07/24-wcag3-motion-minutes.html Minutes for 2023-07-24. Scribe; Wilco]
+
 
 
