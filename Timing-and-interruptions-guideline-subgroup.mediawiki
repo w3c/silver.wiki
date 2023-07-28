@@ -11,7 +11,7 @@
 
 Members:
 * Francis Storr (facilitator)
-* Andy Summers
+* Andy Somers
 * Jeanne Spellman
 * Rachael Bradley Montgomery
 * Shawn Lauriat
