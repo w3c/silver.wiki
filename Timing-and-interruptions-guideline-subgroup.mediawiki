@@ -27,7 +27,5 @@ Write an exploratory version of the guideline and outcomes for '''timing and int
 
 == Meeting minute ==
 
-Coming after the first meeting.
-
 # [https://www.w3.org/2023/07/24-wcag3-timing-minutes.html Minutes for 24th July 2023]. Scribe: Rachael
-
+# [https://www.w3.org/2023/07/31-wcag3-timing-minutes.html Minutes for 31st July 2023]. Scribe: Wilco
