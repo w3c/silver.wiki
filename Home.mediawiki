@@ -1,6 +1,6 @@
-= WCAG3 Project Plan =
+= WCAG3 Project Plan (Historic) =
 
-This wiki provides project planning milestones for the W3C Accessibility Guidelines (WCAG) 3.0.  
+This wiki provided project planning milestones for the W3C Accessibility Guidelines (WCAG) 3.0.  This repository has been retired. Please see the [https://github.com/w3c/wcag3/wiki Project Plan in the new repository].
 
 == Documents ==
 * [https://www.w3.org/WAI/GL/wiki/WCAG_3_Timeline WCAG 3 Timeline]
