@@ -8,7 +8,8 @@ This wiki provides project planning milestones for the W3C Accessibility Guideli
 * [https://www.w3.org/WAI/GL/wiki/Maturity_Labeling_Process WCAG 3.0 Maturity Labelling Process] - decision policy for approving and publishing parts of WCAG3
 * [https://w3c.github.io/silver/guidelines/ WCAG3 Editors Draft]
 * [https://www.w3.org/TR/wcag-3.0/ WCAG3 Latest Working Draft]
-* [https://github.com/w3c/silver Github repository] - the main Github repository for WCAG3 documents and archival prototypes
+* [https://github.com/w3c/wcag3 Github repository] - the main Github repository for WCAG3 documents and archival prototypes
+* [https://github.com/w3c/silver Previous Github repository] - the historical Github repository for WCAG3 documents and archival prototypes
 * This Wiki - the information for each milestone including point of contact, IRC channel, minutes, issues, research, key decisions, and archival documents
 All documentation is organized the same way:
 # Projects 
