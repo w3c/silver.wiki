@@ -16,6 +16,7 @@ Members:
 * Rachael Bradley Montgomery
 * Shawn Lauriat
 * Todd Libby
+* Chuck Adams
 
 == Goals ==
 
