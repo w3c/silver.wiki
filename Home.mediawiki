@@ -91,7 +91,6 @@ WCAG 3 subgroups are small and temporary groups within the Accessibility Guideli
 
 * [[Harm from motion guideline subgroup]]
 * [[Timing and interruptions guideline subgroup]]
-* [[Guidance for policy makers Subgroup]]
 
 === Upcoming Subgroups ===
 
@@ -99,6 +98,7 @@ WCAG 3 subgroups are small and temporary groups within the Accessibility Guideli
 
 === Previous Subgroups ===
 
+* [[Guidance for policy makers Subgroup]]
 * [[Test Requirements as Methods Subgroup]]
 * [[Issue Severity 2 Subgroup]]
 * [https://github.com/w3c/silver/wiki/WCAG3-Design-and-Information-Architecture Design & Information Architecture Subgroup]
