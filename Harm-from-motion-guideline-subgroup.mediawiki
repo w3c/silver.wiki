@@ -2,7 +2,7 @@
 |-
 ! Start Date || July 24, 2023
 |-
-! End Date || September 15, 2023
+! End Date || October 6, 2023
 |-
 ! IRC Channel || [https://irc.w3.org/?channels=#wcag3-motion wcag3-motion]
 |-
