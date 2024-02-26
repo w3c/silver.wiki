@@ -2,7 +2,7 @@
 Conformance Options Work Summer 2022
 * [https://drive.google.com/drive/u/0/folders/1X3Paz3WuK4yn09_ZN99P5IFl2-5yn5U9 Google Drive]
 * [https://docs.google.com/presentation/d/15ZoKbczXw3JIoyDxAxKtBG0sWMKnB6lqAnV4V9xVsoM/edit#slide=id.g165c944dd8c_0_11 Possible Conformance Models]
-* [Explore Conformance Models https://docs.google.com/presentation/d/1CvtUu-3h0wx-j-p3MHTsTAuEC3imTU936yDLrLVwISs/edit#slide=id.g17b55e5217a_0_0]
+* [https://docs.google.com/presentation/d/1CvtUu-3h0wx-j-p3MHTsTAuEC3imTU936yDLrLVwISs/edit#slide=id.g17b55e5217a_0_0 Explore Conformance Models ]
 
 == 2020 ==
 === 2020 Conformance Support documents ===
