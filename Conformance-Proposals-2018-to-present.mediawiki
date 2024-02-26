@@ -3,8 +3,10 @@
 == 2023 ==
 * <a href="https://docs.google.com/presentation/d/1o4zEiTWsjXpAGmzv6VX3tWf0UuGlKWNi_h5fLV9fdmI/">Conformance Options presentation from CSUN Meeting of March 2023</a> 
 * <a href="https://docs.google.com/document/d/11nYPYXWtUkLMYfM4YMtGKF0W7sdhcnnO28slbm3y4q0/">Assembling Good Ideas</a>: Google doc comparing Structure, Tests, Scoring, Levels for 5 different proposals.
-* 
+* <a href="https://docs.google.com/document/d/1GdcEQUfmJUdmT0QfJZs6YyODhpRuvCzvsgG5Fh97uAM/">Revised Conformance Options</a> - fall 2023 - a comparison of the two main conformance options
 == 2022 ==
+TPAC 2022
+* <a href="https://docs.google.com/document/d/1WcOWm75D5ocd6gUhfsnSz-XK7lcNKW4EnOiHADTq-fI/">TPAC Summary</a> google doc
 Conformance Options Work Summer 2022
 * [https://drive.google.com/drive/u/0/folders/1X3Paz3WuK4yn09_ZN99P5IFl2-5yn5U9 Google Drive]
 * [https://docs.google.com/presentation/d/15ZoKbczXw3JIoyDxAxKtBG0sWMKnB6lqAnV4V9xVsoM/edit#slide=id.g165c944dd8c_0_11 Possible Conformance Models]
