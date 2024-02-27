@@ -1,5 +1,5 @@
 == 2024 ==
-* <a href="https://docs.google.com/document/d/1uetP7czj1bnWEs3uVgEM_4vAGtOzKPaccqCrtq5V4FU/edit">Analyzing Conformance Options</a>
+* TBD
 == 2023 ==
 * <a href="https://docs.google.com/presentation/d/1o4zEiTWsjXpAGmzv6VX3tWf0UuGlKWNi_h5fLV9fdmI/">Conformance Options presentation from CSUN Meeting of March 2023</a> 
 * <a href="https://docs.google.com/document/d/11nYPYXWtUkLMYfM4YMtGKF0W7sdhcnnO28slbm3y4q0/">Assembling Good Ideas</a>: Google doc comparing Structure, Tests, Scoring, Levels for 5 different proposals.
